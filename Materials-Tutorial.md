@@ -18,7 +18,7 @@
 
 ![Step9](https://i.imgur.com/vUKqqzq.jpeg)
 
-![Step10](https://i.imgur.com/l57dHKk.jpeg)
+![Step10](https://i.imgur.com/6afXISi.jpg)
 
 ![Step11](https://i.imgur.com/lEPouLw.jpeg)
 
