@@ -1,5 +1,5 @@
 ### Flagrum Wiki
-[Home](Home)
+[Home](/)
 
 ### Flagrum Tutorials
 [Interface Tutorial](Interface-Tutorial)
