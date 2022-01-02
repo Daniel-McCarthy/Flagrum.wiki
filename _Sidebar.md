@@ -4,9 +4,9 @@
 ### Flagrum Tutorials
 [Interface Tutorial](Interface-Tutorial)
 
-[Materials Tutorial](Materials-Tutorial)
-
 [General Usage Tutorial](General-Usage-Tutorial)
+
+[Materials Tutorial](Materials-Tutorial)
 
 [Custom Model Replacements Tutorial](Custom-Model-Replacements-Tutorial)
 
