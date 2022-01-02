@@ -1,5 +1,5 @@
 ### Flagrum Wiki
-[Home](/)
+[Home](https://github.com/Kizari/Flagrum/wiki)
 
 ### Flagrum Tutorials
 [Interface Tutorial](Interface-Tutorial)
