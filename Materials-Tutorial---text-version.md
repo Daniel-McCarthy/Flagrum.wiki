@@ -111,7 +111,7 @@ in order to get the same look and reduce seams. For example:
 
 				Prompto:  1.5, 1.5, 1.5
 
-				Gladio: 0.8, 0.8, 0.8
+				Gladio: 1.5, 1.5, 1.5
 
 				Ignis: 1.5, 1.5, 1.5
 
