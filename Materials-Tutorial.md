@@ -1,4 +1,5 @@
 **By ImpatientTraveler**
+## [text version of this tutorial](https://github.com/Kizari/Flagrum/wiki/Materials-Tutorial---text-version)
 
 ![Step1](https://i.imgur.com/TmGvQm5.jpeg)
 
