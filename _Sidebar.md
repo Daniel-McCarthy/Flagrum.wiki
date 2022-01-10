@@ -16,3 +16,6 @@
 [Metalness/Roughness/Specularity (MRS)](Metalness-Roughness-Specularity-(MRS)-Tutorial)
 
 [Vertex Colours Tutorial](Vertex-Colours-Tutorial)
+
+### Documentation
+[Vertex Weight Limitations](Vertex-Weight-Limitations)
