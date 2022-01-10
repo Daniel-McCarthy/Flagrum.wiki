@@ -2,7 +2,7 @@
 
 ## What are the limitations and why do they exist?
 
-Prior to Flagrum, binmods have been limited to a maximum of 4 vertex weights per vertex due to limitations built into the old modding system. This has caused many issues for the community over the years as rigging would always appear differently in-game than it did in the modelling software used to create the mod. It would also make rigging areas with high vertex density very difficult due to having a lot of overlapping weight groups.
+Prior to Flagrum, binmods have been limited to a maximum of 4 vertex weights per vertex due to limitations built into the old modding system. The old tooling handled this by throwing away all but four of the weights on each vertex, which has caused many issues for the community over the years as rigging would always appear differently in-game than it did in the modelling software used to create the mod. It would also make rigging areas with high vertex density very difficult due to having a lot of overlapping weight groups.
 
 Flagrum improved upon this by ensuring that the 4 weights that were retained per vertex were the 4 with the highest influence. However, Flagrum 1.1.3 now introduces an increase to this limit on materials that are able to support more than 4 weights per vertex. The game engine itself never supports more than 8 weights per vertex, so this is the highest any Flagrum material can support.
 <br><br>
