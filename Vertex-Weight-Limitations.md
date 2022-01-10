@@ -22,6 +22,6 @@ Please keep in mind that these limits are set by the shader binaries and the gam
 
 ## How can I ensure what I see in Blender is what I will see in game?
 
-Quite simply! We have updated the "Normalise Weights" function on the Flagrum tool panel in Blender to handle this scenario. This function cuts the weights of the selected meshes back to the limits defined on their selected Flagrum materials (in the exact same manner as the FMD exporter) and normalises the remaining weights. If the button is greyed out, make sure you have selected Flagrum materials for each mesh you are trying to normalise, and make sure you have selected the meshes themselves.
+Quite simply! We have updated the "Normalise Weights" function on the Flagrum tool panel in Blender to handle this scenario. This function cuts the weights of the selected meshes back to the limits defined on their selected Flagrum materials, prioritising the most influential weights (in the exact same manner as the FMD exporter) and normalises the remaining weights. If the button is greyed out, make sure you have selected Flagrum materials for each mesh you are trying to normalise, and make sure you have selected the meshes themselves.
 
 This process is performed by the exporter to ensure the model is compatible with the game engine, but by activating it manually during the modelling process, you can ensure that the posing you see in Blender is true to what will appear in-game.
