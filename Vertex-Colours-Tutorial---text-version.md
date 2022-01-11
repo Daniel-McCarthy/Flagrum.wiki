@@ -63,7 +63,7 @@ up like so, with the color set to about 70% brightness gray:
 
 And prepare your bake settings like so:
 
-![](https://i.imgur.com/1kbxXIz.jpg)
+![](https://i.imgur.com/7VVXqmJ.jpg)
 
 Finally, you will want to take the resulting texture into your
 image editor and use a gradient overlay to adjust the brightness
