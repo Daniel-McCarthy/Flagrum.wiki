@@ -17,4 +17,14 @@ This page lists the materials currently integrated into Flagrum along with their
 | --- | --- | --- | --- | --- |
 | ![Flagrum](https://i.imgur.com/6J7Gc1f.png) | Named Human Outfit | 6 per vertex | Outfits, Model Replacements | Weapons, Comrades Mods |
 | ![Flagrum](https://i.imgur.com/6J7Gc1f.png) | Named Human Skin | 8 per vertex | Outfits, Model Replacements | Weapons, Comrades Mods |
+| ![Flagrum](https://i.imgur.com/6J7Gc1f.png) | Named Human Hair | 8 per vertex | Outfits, Model Replacements | Weapons, Comrades Mods |
 | ![Flagrum](https://i.imgur.com/6J7Gc1f.png) | Named Human Eye | 4 per vertex | Outfits, Model Replacements | Weapons, Comrades Mods |
+| ![Flagrum](https://i.imgur.com/6J7Gc1f.png) | Named Human Glass | 8 per vertex | Outfits, Model Replacements | Weapons, Comrades Mods |
+| ![Flagrum](https://i.imgur.com/6J7Gc1f.png) | Avatar Outfit | 4 per vertex | Comrades Styles | Weapons, Comrades Weapons, Outfits, Model Replacements |
+| ![Flagrum](https://i.imgur.com/6J7Gc1f.png) | Avatar Skin | 4 per vertex | Comrades Styles | Weapons, Comrades Weapons, Outfits, Model Replacements |
+| ![Flagrum](https://i.imgur.com/6J7Gc1f.png) | Avatar Cloth | 4 per vertex | Comrades Styles | Weapons, Comrades Weapons, Outfits, Model Replacements |
+| ![Flagrum](https://i.imgur.com/6J7Gc1f.png) | Avatar Hair | 4 per vertex | Comrades Styles | Weapons, Comrades Weapons, Outfits, Model Replacements |
+| ![Flagrum](https://i.imgur.com/6J7Gc1f.png) | Avatar Eye | 4 per vertex | Comrades Styles | Weapons, Comrades Weapons, Outfits, Model Replacements |
+| ![Flagrum](https://i.imgur.com/6J7Gc1f.png) | Avatar Glass | 4 per vertex | Comrades Styles | Weapons, Comrades Weapons, Outfits, Model Replacements |
+| ![Flagrum](https://i.imgur.com/6J7Gc1f.png) | Basic Material | 4 per vertex | Weapons, Comrades Weapons | Outfits, Model Replacements, Comrades Styles |
+| ![Flagrum](https://i.imgur.com/6J7Gc1f.png) | Glass Material | 4 per vertex | Weapons, Comrades Weapons | Outfits, Model Replacements, Comrades Styles |
