@@ -24,6 +24,7 @@ For information on what the "Vertex Weights" under each material means, please s
 
 <details>
 <summary>All known currently supported mod types</summary>
+<br>
 <table>
 <tr>
 <td colspan="2"><b>Supported</b></td>
@@ -37,3 +38,42 @@ Outfit, Named Human Model Replacements
 Comrades Styles, Weapons, Comrades Weapons
 </td>
 </tr>
+</table>
+</details>
+
+<br>
+<table>
+<tr>
+<td rowspan="3"> ----- I M A G E ----- </td>
+<td colspan="3"><h3>Named Human Skin</h4></td>
+</tr>
+<tr>
+<td><b>Surface Types</b></td>
+<td><b>Vertex Weights</b></td>
+<td><b>Intended For</b></td>
+</tr>
+<tr>
+<td>Skin, Nails, Mouth, etc</td>
+<td>8 per vertex</td>
+<td>Outfit mods and model replacements targeting named humans</td>
+</tr>
+</table>
+
+<details>
+<summary>All known currently supported mod types</summary>
+<br>
+<table>
+<tr>
+<td colspan="2"><b>Supported</b></td>
+<td><b>Unsupported</b></td>
+</tr>
+<tr>
+<td colspan="2">
+Outfit, Named Human Model Replacements
+</td>
+<td>
+Comrades Styles, Weapons, Comrades Weapons
+</td>
+</tr>
+</table>
+</details>
