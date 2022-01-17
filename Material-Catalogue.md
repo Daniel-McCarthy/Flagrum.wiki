@@ -7,7 +7,7 @@ For information on what the "Vertex Weights" under each material means, please s
 
 <table>
 <tr>
-<td rowspan="4"> -------- I M A G E -------- </td>
+<td rowspan="3"> ----- I M A G E ----- </td>
 <td colspan="3"><h3>Named Human Outfit</h4></td>
 </tr>
 <tr>
@@ -20,19 +20,20 @@ For information on what the "Vertex Weights" under each material means, please s
 <td>6 per vertex</td>
 <td>Outfit mods and model replacements targeting named humans</td>
 </tr>
-<tr>
-<td colspan="3">
-<details>
-<summary>All known supported mod types</summary>
-<br>
-<table>
-<tr><td><b>Supports</b></td><td><b>Does not Support</b></td></tr>
-<tr>
-<td>Outfit, Named Human Model Replacements</td>
-<td>Comrades Styles, Weapons, Comrades Weapons</td>
-</tr>
 </table>
-</details>
+
+<details>
+<summary>All known currently supported mod types</summary>
+<table>
+<tr>
+<td colspan="2"><b>Supported</b></td>
+<td><b>Unsupported</b></td>
+</tr>
+<tr>
+<td colspan="2">
+Outfit, Named Human Model Replacements
+</td>
+<td>
+Comrades Styles, Weapons, Comrades Weapons
 </td>
 </tr>
-</table>
