@@ -3,6 +3,7 @@ This page lists the materials currently integrated into Flagrum along with their
 
 | Key | Description |
 | --- | --- |
+| **Appearance** | An example of what the material may look like in game |
 | **Material** | Name of the material preset as displayed in Blender |
 | **Vertex Weights** | The maximum number of weights supported per-vertex by the material |
 | **Works On** | The currently known mod types that the material works on |
