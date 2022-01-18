@@ -151,3 +151,113 @@ Comrades Styles, Weapons, Comrades Weapons
 </tr>
 </table>
 </details>
+
+<br>
+<table>
+<tr>
+<td rowspan="3"><img width="192" src="https://imgur.com/4u6y1x6.png" /></td>
+<td colspan="3"><img width="690" height="1"/><h3>Basic Material</h4></td>
+</tr>
+<tr>
+<td><b>Surface Types</b></td>
+<td><b>Vertex Weights</b></td>
+<td><b>Intended For</b></td>
+</tr>
+<tr>
+<td>Opaque surfaces,<br>Emissive surfaces</td>
+<td>4 per vertex</td>
+<td>Weapons,<br>Comrades Weapons</td>
+</tr>
+</table>
+
+<details>
+<summary>All known currently supported mod types</summary>
+<br>
+<table>
+<tr>
+<td colspan="2"><b>Supported</b></td>
+<td><b>Unsupported</b></td>
+</tr>
+<tr>
+<td colspan="2">
+Weapons, Comrades Weapons
+</td>
+<td>
+
+</td>
+</tr>
+</table>
+</details>
+
+<br>
+<table>
+<tr>
+<td rowspan="3"><img width="192" src="https://imgur.com/iOtM9AI.png" /></td>
+<td colspan="3"><img width="690" height="1"/><h3>Glass Material</h4></td>
+</tr>
+<tr>
+<td><b>Surface Types</b></td>
+<td><b>Vertex Weights</b></td>
+<td><b>Intended For</b></td>
+</tr>
+<tr>
+<td>Translucent surfaces,<br>Translucent emissive surfaces</td>
+<td>4 per vertex</td>
+<td>Weapons,<br>Comrades Weapons</td>
+</tr>
+</table>
+
+<details>
+<summary>All known currently supported mod types</summary>
+<br>
+<table>
+<tr>
+<td colspan="2"><b>Supported</b></td>
+<td><b>Unsupported</b></td>
+</tr>
+<tr>
+<td colspan="2">
+Weapons, Comrades Weapons
+</td>
+<td>
+
+</td>
+</tr>
+</table>
+</details>
+
+<br>
+<table>
+<tr>
+<td rowspan="3"><img width="192" src="https://imgur.com/AE35rJ9.png" /></td>
+<td colspan="3"><img width="690" height="1"/><h3>Lucii Phantom</h4></td>
+</tr>
+<tr>
+<td><b>Surface Types</b></td>
+<td><b>Vertex Weights</b></td>
+<td><b>Intended For</b></td>
+</tr>
+<tr>
+<td>Opaque Surfaces</td>
+<td>4 per vertex</td>
+<td>Model replacements</td>
+</tr>
+</table>
+
+<details>
+<summary>All known currently supported mod types</summary>
+<br>
+<table>
+<tr>
+<td colspan="2"><b>Supported</b></td>
+<td><b>Unsupported</b></td>
+</tr>
+<tr>
+<td colspan="2">
+Weapons, Model Replacements
+</td>
+<td>
+</td>
+</tr>
+</table>
+</details>
