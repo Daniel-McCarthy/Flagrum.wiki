@@ -16,9 +16,9 @@ For information on what the "Vertex Weights" under each material means, please s
 <td><b>Intended For</b></td>
 </tr>
 <tr>
-<td>Leather, Cloth, Armour, Worn Equipment</td>
+<td>Leather, Cloth, Armour,<br>Worn Equipment</td>
 <td>6 per vertex</td>
-<td>Outfit mods and model replacements targeting named humans</td>
+<td>Outfit Mods,<br>Model replacements targeting named humans</td>
 </tr>
 </table>
 
@@ -55,7 +55,7 @@ Comrades Styles, Weapons, Comrades Weapons
 <tr>
 <td>Skin, Nails, Mouth, Flesh</td>
 <td>8 per vertex</td>
-<td>Outfit mods and model replacements targeting named humans</td>
+<td>Outfit mods,<br>Model replacements targeting named humans</td>
 </tr>
 </table>
 
