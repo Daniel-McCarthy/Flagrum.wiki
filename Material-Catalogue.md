@@ -82,7 +82,7 @@ Comrades Styles, Weapons, Comrades Weapons
 <table>
 <tr>
 <td rowspan="3"><img width="192" src="https://imgur.com/QJe3NYB.png" /></td>
-<td colspan="3"><h3>Named Human Hair</h4></td>
+<td colspan="3"><img width="690" height="1"/><h3>Named Human Hair</h4></td>
 </tr>
 <tr>
 <td><b>Surface Types</b></td>
@@ -119,7 +119,7 @@ Comrades Styles, Weapons, Comrades Weapons
 <table>
 <tr>
 <td rowspan="3"><img width="192" src="https://imgur.com/Z7X5BHk.png" /></td>
-<td colspan="3"><h3>Named Human Eye</h4></td>
+<td colspan="3"><img width="690" height="1"/><h3>Named Human Eye</h4></td>
 </tr>
 <tr>
 <td><b>Surface Types</b></td>
