@@ -16,7 +16,7 @@ For information on what the "Vertex Weights" under each material means, please s
 <td><b>Intended For</b></td>
 </tr>
 <tr>
-<td>Leather, Cloth, Armour</td>
+<td>Leather, Cloth, Armour, Worn Equipment</td>
 <td>6 per vertex</td>
 <td>Outfit mods and model replacements targeting named humans</td>
 </tr>
@@ -53,9 +53,83 @@ Comrades Styles, Weapons, Comrades Weapons
 <td><b>Intended For</b></td>
 </tr>
 <tr>
-<td>Skin, Nails, Mouth, etc</td>
+<td>Skin, Nails, Mouth, Flesh</td>
 <td>8 per vertex</td>
 <td>Outfit mods and model replacements targeting named humans</td>
+</tr>
+</table>
+
+<details>
+<summary>All known currently supported mod types</summary>
+<br>
+<table>
+<tr>
+<td colspan="2"><b>Supported</b></td>
+<td><b>Unsupported</b></td>
+</tr>
+<tr>
+<td colspan="2">
+Outfit, Named Human Model Replacements
+</td>
+<td>
+Comrades Styles, Weapons, Comrades Weapons
+</td>
+</tr>
+</table>
+</details>
+
+<br>
+<table>
+<tr>
+<td rowspan="3"><img src="https://imgur.com/QJe3NYB.png" /></td>
+<td colspan="3"><h3>Named Human Hair</h4></td>
+</tr>
+<tr>
+<td><b>Surface Types</b></td>
+<td><b>Vertex Weights</b></td>
+<td><b>Intended For</b></td>
+</tr>
+<tr>
+<td>Hair</td>
+<td>8 per vertex</td>
+<td>Model replacements targeting named humans</td>
+</tr>
+</table>
+
+<details>
+<summary>All known currently supported mod types</summary>
+<br>
+<table>
+<tr>
+<td colspan="2"><b>Supported</b></td>
+<td><b>Unsupported</b></td>
+</tr>
+<tr>
+<td colspan="2">
+Outfit, Named Human Model Replacements
+</td>
+<td>
+Comrades Styles, Weapons, Comrades Weapons
+</td>
+</tr>
+</table>
+</details>
+
+<br>
+<table>
+<tr>
+<td rowspan="3"><img src="https://imgur.com/Z7X5BHk.png" /></td>
+<td colspan="3"><h3>Named Human Eye</h4></td>
+</tr>
+<tr>
+<td><b>Surface Types</b></td>
+<td><b>Vertex Weights</b></td>
+<td><b>Intended For</b></td>
+</tr>
+<tr>
+<td>Eyes</td>
+<td>4 per vertex</td>
+<td>Model replacements targeting named humans</td>
 </tr>
 </table>
 
