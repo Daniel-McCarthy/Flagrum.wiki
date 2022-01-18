@@ -53,7 +53,7 @@ Comrades Styles, Weapons, Comrades Weapons
 <td><b>Intended For</b></td>
 </tr>
 <tr>
-<td>Skin, Nails, Mouth, Flesh</td>
+<td>Skin, Nails, Mouth,<br>Flesh</td>
 <td>8 per vertex</td>
 <td>Outfit mods,<br>Model replacements targeting named humans</td>
 </tr>
