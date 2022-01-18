@@ -8,7 +8,7 @@ For information on what the "Vertex Weights" under each material means, please s
 <table>
 <tr>
 <td rowspan="3"><img width="192" src="https://imgur.com/txN8Izw.png" /></td>
-<td colspan="3"><h3>Named Human Outfit</h4></td>
+<td colspan="3"><img width="690" height="1"/><h3>Named Human Outfit</h3></td>
 </tr>
 <tr>
 <td><b>Surface Types</b></td>
@@ -45,7 +45,7 @@ Comrades Styles, Weapons, Comrades Weapons
 <table>
 <tr>
 <td rowspan="3"><img width="192" src="https://imgur.com/Emxay1d.png" /></td>
-<td colspan="3"><h3>Named Human Skin</h4></td>
+<td colspan="3"><img width="690" height="1"/><h3>Named Human Skin</h3></td>
 </tr>
 <tr>
 <td><b>Surface Types</b></td>
