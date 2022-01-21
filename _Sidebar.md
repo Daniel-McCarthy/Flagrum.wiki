@@ -18,4 +18,5 @@
 [Vertex Colours Tutorial](Vertex-Colours-Tutorial)
 
 ### Documentation
+[Material Catalogue](Material-Catalogue)
 [Vertex Weight Limitations](Vertex-Weight-Limitations)
