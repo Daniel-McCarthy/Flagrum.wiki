@@ -19,4 +19,5 @@
 
 ### Documentation
 [Material Catalogue](Material-Catalogue)
+
 [Vertex Weight Limitations](Vertex-Weight-Limitations)
