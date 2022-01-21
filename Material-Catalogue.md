@@ -1,4 +1,4 @@
-**W.I.P.**
+*Special thanks to Elisa for the images used on this page*
 
 This page lists the materials currently integrated into Flagrum along with their known use-cases. Due to the large number of possibilities, there may be use-cases for certain materials that are not currently known. If a particular use-case is not listed under "All known supported mod types," please assume it has not been tested yet. If you have tested any types that do not appear in this table, please let us know in the [Exineris Discord](https://discord.gg/7cNNwwJKsJ) or post your additions as an "Enhancement" under "Issues" so we can update the catalogue accordingly.
 
