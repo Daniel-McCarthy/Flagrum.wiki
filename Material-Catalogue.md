@@ -54,7 +54,7 @@ Comrades Styles, Weapons, Comrades Weapons
 </tr>
 <tr>
 <td>Skin, Nails, Mouth,<br>Flesh</td>
-<td>8 per vertex</td>
+<td>6 per vertex</td>
 <td>Outfit mods,<br>Model replacements targeting named humans</td>
 </tr>
 </table>
@@ -91,7 +91,7 @@ Comrades Styles, Weapons, Comrades Weapons
 </tr>
 <tr>
 <td>Hair</td>
-<td>8 per vertex</td>
+<td>6 per vertex</td>
 <td>Model replacements targeting named humans</td>
 </tr>
 </table>
