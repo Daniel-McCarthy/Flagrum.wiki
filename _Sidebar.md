@@ -8,8 +8,6 @@
 
 [Materials Tutorial](Materials-Tutorial)
 
-[Custom Model Replacements Tutorial](Custom-Model-Replacements-Tutorial)
-
 ### 3D Modelling Tutorials
 [Ambient Occlusion (AO) and Texture Baking](Ambient-Occlusion-(AO)-and-Texture-Baking-Tutorial)
 
