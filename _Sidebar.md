@@ -8,6 +8,8 @@
 
 [Materials Tutorial](Materials-Tutorial)
 
+[Environment Exporter](Environment-Exporter)
+
 ### 3D Modelling Tutorials
 [Ambient Occlusion (AO) and Texture Baking](Ambient-Occlusion-(AO)-and-Texture-Baking-Tutorial)
 
