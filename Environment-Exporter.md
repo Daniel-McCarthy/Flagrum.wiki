@@ -13,7 +13,8 @@
 ## Introduction
 
 As of Flagrum 1.1.9 and Flagrum Blender 1.0.9, environments can now be exported from Flagrum and imported into Blender.
-While this does not currently have any applications for directly modding environments at this stage, it can be useful for exploring the world and creating renders.
+
+While this does not currently have any applications for directly modding environments at this stage, it can be useful for exploring the world, seeing how it is put together, and creating renders.
 
 _A huge thanks to **Katelynn Kittaly** for her assistance with the shader setups, testing, and debugging of this tool._
 <p><br></p>
