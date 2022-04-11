@@ -1,13 +1,13 @@
+![Galdin Quay](https://i.imgur.com/T2Lq7PI.jpg)
+<p align="center"><em>Environment render by <strong>Katelynn Kittaly</strong></em></p>
+<p><br></p>
+
 ## Table of Contents
 
 * [Introduction](#introduction)  
 * [Exporting an Environment](#exporting-an-environment)  
 * [Importing an Environment](#importing-an-environment)  
 * [Caveats](#caveats)
-<p><br></p>
-
-![Galdin Quay](https://i.imgur.com/T2Lq7PI.jpg)
-<p align="center"><em>Environment render by <strong>Katelynn Kittaly</strong></em></p>
 <p><br></p>
 
 ## Introduction
