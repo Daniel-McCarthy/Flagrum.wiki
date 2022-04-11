@@ -2,6 +2,11 @@ As of Flagrum 1.1.9 and Flagrum Blender 1.0.9, environments can now be exported 
 
 _A huge thanks to **Katelynn Kittaly** for her assistance with the shader setups, testing, and debugging of this tool._
 
+## Table of Contents
+* [Exporting an Environment](#exporting-an-environment)
+* [Importing an Environment](#importing-an-environment)
+* [Caveats](#caveats)
+
 ## Exporting an Environment
 
 Environments in FFXV are stored as EXML files. However, not all EXML files are environments. Generally, you will want to search for environments in the `level` or `environment` folders, but feel free to explore as not everything is currently known about the game files.
