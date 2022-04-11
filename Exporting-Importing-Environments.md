@@ -6,13 +6,13 @@ _A huge thanks to **Katelynn Kittaly** for her assistance with the shader setups
 
 Environments in FFXV are stored as EXML files. However, not all EXML files are environments. Generally, you will want to search for environments in the `level` or `environment` folders, but feel free to explore as not everything is currently known about the game files.
 
-Start by launching Flagrum and going to the Asset Explorer tab. Navigate the game files to find an environment you would like to export. Right-click on the environment file, and select "Export as Environment." Save this file wherever you like.
+Start by launching Flagrum and going to the `Asset Explorer` tab. Navigate the game files to find an environment you would like to export. Right-click on the environment file, and select `Export as Environment`. Save this file wherever you like.
 
 **NOTE: Some environments will take a very long time to export (potentially minutes to hours) depending on the size. This is because Flagrum must process and export thousands of models, textures, and materials. Please simply wait until the export is complete. Also note that because not all EXML files are environments, you may end up with an empty environment file following this process.**
 
 ## Importing an Environment
 
-Open Blender, and go to `File > Import > Flagrum > Flagrum Environment`. Select the FED file you exported in the previous step and click "Import."
+Open Blender, and go to `File > Import > Flagrum > Flagrum Environment`. Select the FED file you exported in the previous step and click `Import`.
 
 **NOTE: Some environments will take a very long time to import (potentially minutes to hours) depending on the size. Blender will lock-up until the import is done, so please wait patiently for it to finish.**
 
