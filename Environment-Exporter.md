@@ -1,4 +1,4 @@
-![Galdin Quay](https://i.imgur.com/T2Lq7PI.jpg)
+![Galdin Quay](https://i.imgur.com/YNKrvr4.png)
 <p align="center"><em>Environment render by <strong>Katelynn Kittaly</strong></em></p>
 <p><br></p>
 
