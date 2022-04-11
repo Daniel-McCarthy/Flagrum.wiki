@@ -45,6 +45,7 @@ Open Blender, and go to `File > Import > Flagrum > Flagrum Environment`. Select 
 
 * Some environments may not import at the world origin. In the Scene Panel, select one of the imported meshes and hit `numpad .` to move the camera to the scene.
 * Larger environments will be difficult to explore on default settings. In the 3D viewport, hit `N` to bring up the toolbar. Navigate to the `View` tab and increase the `Clip End` value to see more of the scene.
+* While terrain features such as cliffs and rocks may appear in the environments, the terrain itself is not part of these files and is handled by a different system. Unfortunately there is no tooling available for handling terrain at this stage.
 * Renders have a separate clipping distance to the viewport, so if you are rendering, consider increasing the clip distance on the camera as well.
 * You may find random pieces of hotel furniture floating around the scene. These come from part of the EXML hierarchy and will need to be deleted manually.
 * You may find multiple sets of furniture stacked on top of each other in rest areas. This is because the game has multiple different configurations for the end-of-day cutscenes. These will be separated into collections so you can hide (or delete) the ones you don't want.
