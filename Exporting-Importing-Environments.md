@@ -18,7 +18,7 @@ Open Blender, and go to `File > Import > Flagrum > Flagrum Environment`. Select 
 
 ## Caveats
 
-* Some environments may not import at the world origin. In the Scene Panel, select one of the imported meshes and hit numpad . to move the camera to the scene.
+* Some environments may not import at the world origin. In the Scene Panel, select one of the imported meshes and hit `numpad .` to move the camera to the scene.
 * Larger environments will be difficult to explore on default settings. In the 3D viewport, hit `N` to bring up the toolbar. Navigate to the `View` tab and increase the "Clip End" value to see more of the scene.
 * Renders have a separate clipping distance to the viewport, so if you are rendering, consider increasing the clip distance on the camera as well.
 * You may find random pieces of hotel furniture floating around the scene. These come from part of the EXML hierarchy and will need to be deleted manually.
