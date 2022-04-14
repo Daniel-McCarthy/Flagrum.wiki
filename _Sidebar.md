@@ -21,3 +21,8 @@
 [Material Catalogue](Material-Catalogue)
 
 [Vertex Weight Limitations](Vertex-Weight-Limitations)
+
+### Research
+[Game File List by Elisa](https://docs.google.com/spreadsheets/d/1V6658j_cD8xtDaJGpmyrhsrBbO0DPQ9Y7WTDULvvZBc/edit#gid=0)
+
+[Environment List by Rinual](https://docs.google.com/spreadsheets/d/1MtMrsWByfaDW6QtflKV1SdDimSRREZv1rOiKOdhSF4I/edit#gid=0)
