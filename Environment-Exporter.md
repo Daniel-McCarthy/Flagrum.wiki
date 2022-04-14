@@ -45,7 +45,7 @@ Open Blender, and go to `File > Import > Flagrum > Flagrum Environment`. Select 
 ## Tips and Tricks
 
 **Can't see the environment after the import has finished?**  
-Some environments may not import at the world origin. In the Scene Panel, select one of the imported meshes and hit `numpad .` to move the camera to the scene.
+Some environments may not import at the world origin. In the Scene Panel, select a mesh and hit `numpad .` to move the camera to the scene.
 
 **Want to see more of the environment?**  
 Larger environments will be difficult to explore on default settings. In the 3D viewport, hit `N` to bring up the toolbar. Navigate to the `View` tab and increase the `Clip End` value to see more of the scene. For rendering, you may also want to increase the clipping distance on the camera itself.
