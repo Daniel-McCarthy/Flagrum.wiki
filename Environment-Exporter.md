@@ -7,6 +7,7 @@
 * [Introduction](#introduction)  
 * [Exporting an Environment](#exporting-an-environment)  
 * [Importing an Environment](#importing-an-environment)  
+* [Tips and Tricks](#tips-and-tricks)
 * [Caveats](#caveats)
 <p><br></p>
 
@@ -41,13 +42,34 @@ Open Blender, and go to `File > Import > Flagrum > Flagrum Environment`. Select 
 **NOTE: Some environments will take a very long time to import (potentially minutes to hours) depending on the size. Blender will lock-up until the import is done, so please wait patiently for it to finish.**
 <p><br></p>
 
+## Tips and Tricks
+
+**Can't see the environment after the import has finished?**  
+Some environments may not import at the world origin. In the Scene Panel, select one of the imported meshes and hit `numpad .` to move the camera to the scene.
+
+**Want to see more of the environment?**  
+Larger environments will be difficult to explore on default settings. In the 3D viewport, hit `N` to bring up the toolbar. Navigate to the `View` tab and increase the `Clip End` value to see more of the scene. For rendering, you may also want to increase the clipping distance on the camera itself.
+
+**Struggling to navigate around the world?**  
+You may find it easier to use the fly navigation camera. Hit `Shift + ~` to enable this mode, then you can steer with the mouse and move with `W`, `A`, `S`, and `D`.
+<p><br></p>
+
 ## Caveats
 
-* Some environments may not import at the world origin. In the Scene Panel, select one of the imported meshes and hit `numpad .` to move the camera to the scene.
-* Larger environments will be difficult to explore on default settings. In the 3D viewport, hit `N` to bring up the toolbar. Navigate to the `View` tab and increase the `Clip End` value to see more of the scene.
-* While terrain features such as cliffs and rocks may appear in the environments, the terrain itself is not part of these files and is handled by a different system. Unfortunately there is no tooling available for handling terrain at this stage.
-* Renders have a separate clipping distance to the viewport, so if you are rendering, consider increasing the clip distance on the camera as well.
-* You may find random pieces of hotel furniture floating around the scene. These come from part of the EXML hierarchy and will need to be deleted manually.
-* You may find multiple sets of furniture stacked on top of each other in rest areas. This is because the game has multiple different configurations for the end-of-day cutscenes. These will be separated into collections so you can hide (or delete) the ones you don't want.
-* Very rarely, a model may be missing. It is currently unknown why this occurs.
-* Some models have slightly incorrect rotations. It is currently unknown why this occurs.
+**Interactions with Modded Game**  
+Certain environments may fail to export if your game files have been modded. This is because the environment exporter reads the ebex files as their original format (XMB2) while most mods that affect ebex files replace them with XML. It may also fail if any files have been removed after Flagrum was installed - to resolve this, go to the Asset Explorer, click the `Cog Icon` at the top of the folder list, and click `Regenerate Index`. This will cause Flagrum to rebuild its file index so it knows what files you have and where to find them.
+
+**Broken Shading (Normals)**  
+Unfortunately there is an issue with Blender 3.1 where some objects in an environment will have broken shading. If this is an issue for you, you will need to use Blender 3.0 instead.
+
+**Terrain**  
+While terrain features such as cliffs and rocks may appear in the environments, the terrain itself is not part of these files and is handled by a different system. Unfortunately there is no tooling available for handling terrain at this stage. 
+
+**Floating Entities**  
+You may find random objects floating around the scene. This is simply how those objects are positioned in the ebex files. One such reason this may occur is because certain entities are loaded off-screen and later moved into position by the game when required. You will need to either move these objects where you want them, or remove them if they are unwanted.
+
+**Stacked Furniture at Rest Sites**    
+You may find multiple sets of furniture stacked on top of each other in rest areas. This is because the game has multiple different configurations for the end-of-day cutscenes. These will be separated into collections so you can hide (or delete) the ones you don't want.
+
+**Missing Models**  
+Certain models that you expect to be in a specific environment may not be there. This is most likely because it will be stored in a different ebex file that is not referenced in the hierarchy of the ebex you exported. You will need to find where the missing features are located and export those separately.
