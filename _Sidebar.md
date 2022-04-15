@@ -1,4 +1,6 @@
-[Flagrum Wiki](https://github.com/Kizari/Flagrum/wiki)
+### Flagrum Wiki
+
+[Home](https://github.com/Kizari/Flagrum/wiki)
 
 ### Important Resources
 
