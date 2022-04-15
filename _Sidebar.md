@@ -1,22 +1,22 @@
-[**Flagrum Wiki**](https://github.com/Kizari/Flagrum/wiki)
-<br><br>
-**Important Resources**
+[Flagrum Wiki](https://github.com/Kizari/Flagrum/wiki)
+
+### Important Resources
 
 [Game File List by Elisa](https://docs.google.com/spreadsheets/d/1V6658j_cD8xtDaJGpmyrhsrBbO0DPQ9Y7WTDULvvZBc/edit#gid=0)
 
 [Flagrum Material Catalogue](Material-Catalogue)
 
 [Environment List by Rinual](https://docs.google.com/spreadsheets/d/1MtMrsWByfaDW6QtflKV1SdDimSRREZv1rOiKOdhSF4I/edit#gid=0)
-<br><br>
-**Getting Started**
+
+### Getting Started
 
 [The Flagrum Interface](Interface-Tutorial)
 
 [Preparing an Existing Mod](General-Usage-Tutorial)
 
 [Importing Environments into Blender](Environment-Exporter)
-<br><br>
-**Advanced Guides**
+
+### Advanced Guides
 
 [Setting up Flagrum Materials](Materials-Tutorial)
 
@@ -25,7 +25,7 @@
 [Metallic/Roughness/Specular (MRS)](Metalness-Roughness-Specularity-(MRS)-Tutorial)
 
 [Character Effects (Vertex Colours)](Vertex-Colours-Tutorial)
-<br><br>
-**Documentation**
+
+### Documentation
 
 [Vertex Weight Limitations](Vertex-Weight-Limitations)
