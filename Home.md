@@ -12,7 +12,8 @@ We regularly update this Wiki with more information, so please check back from t
 
 ### New to FFXV Modding?
 
-<p>Take a look at the <a href="https://github.com/Kizari/Flagrum/wiki/Creating-An-Outfit-Mod">Creating an Outfit Mod from Start to Finish</a> guide. This guide is a gentle introduction into making Flagrum mods for complete beginners.<br><br>
+<p>Take a look at the <a href="https://github.com/Kizari/Flagrum/wiki/Creating-An-Outfit-Mod">Creating an Outfit Mod from Start to Finish</a> guide.<br>  
+This guide is a gentle introduction to making Flagrum mods for complete beginners.<br><br>
 If you get stuck, we are more than happy to provide assistance over at the <a href="https://discord.gg/7cNNwwJKsJ">Exineris Discord</a>, but please respect our time by making sure you have read through the guides in this Wiki and given it your best shot.
 <br><br></p>
 
