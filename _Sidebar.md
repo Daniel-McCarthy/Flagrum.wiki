@@ -16,7 +16,7 @@
 
 [Preparing an Existing Mod](General-Usage-Tutorial)
 
-[Importing Game Models into Blender](Importing-Game-Models-into-Blender)
+[Importing Individual Models into Blender](Importing-Game-Models-into-Blender)
 
 [Importing Environments into Blender](Environment-Exporter)
 
