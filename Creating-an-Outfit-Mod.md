@@ -1,6 +1,6 @@
 ## Introduction
 
-This guide will cover the *entire* process of creating an outfit mod from start-to-finish. You may use any outfit of your choice, but for the purpose of this guide we will cover porting Prompto's Episode Prompto outfit onto Noctis to create a winter outfit for Noctis. If this is your first time, consider following along as these outfit choices are simple enough that they don't require any advanced rigging techniques to get working.
+This guide will cover the *entire* process of creating an outfit mod from start-to-finish. Since this is an introductory guide, it is tailored towards beginners and will not cover more advanced aspects like physics. Because of this, it is highly recommended that you choose a simple outfit without any loose parts like coats or capes. For the purpose of this guide we will cover porting Prompto's Episode Prompto outfit onto Noctis to create a winter outfit for Noctis.
 
 ![Imgur](https://i.imgur.com/YHCYx3p.jpg)
 
@@ -8,9 +8,9 @@ This guide will cover the *entire* process of creating an outfit mod from start-
 
 * [Setting Up](#setting-up)
 * [Importing the Models](#importing-the-models)
+* [Preparing the Outfit](#preparing-the-outfit)
 * [Fitting the Outfit](#fitting-the-outfit)
 * [Rigging the Outfit](#rigging-the-outfit)
-* [Tidying Up](#tidying-up)
 * [Assigning Flagrum Materials](#assigning-flagrum-materials)
 * [Exporting the Model](#exporting-the-model)
 * [Creating the Mod](#creating-the-mod)
@@ -35,13 +35,15 @@ For this project we are going to need two models.
 1. Noctis' unreleased Summer Outfit (nh00_067), which we will use for his proportions and animations.
 2. Prompto's Episode Prompto Outfit (nh02_041), which we will be transferring onto Noctis.
 
-![Imgur](https://i.imgur.com/H87gLhL.jpg?1)
+![Imgur](https://i.imgur.com/CPWX7DI.jpg)
+
+Start by importing both models into Blender.
 
 If you are unsure on how to get these models out of the game files and into Blender, refer to [this guide](Importing-Individual-Models-into-Blender).
 
-**Do not move these models from the position they imported in, as they need to be overlapping for certain parts of this process. If you need to view them separately, click the `Eye Icon` next to the collection in the `Scene Overview` panel to hide the one you aren't working with.**
-
 ![Imgur](https://i.imgur.com/mi4Th8j.jpg)
+
+**Do not move these models from the position they imported in, as they need to be overlapping for certain parts of this process. If you need to view them separately, click the `Eye Icon` next to the collection in the `Scene Overview` panel to hide the one you aren't working with.**
 
 ## Preparing the Outfit
 
@@ -69,7 +71,7 @@ Select the armature from the Episode Prompto outfit, and hit `S` to start scalin
 
 Since Noctis and Prompto have different armatures, we need to copy the rigging (vertex weights) from Noctis' Summer Outfit to the Episode Prompto outfit so that it will animate correctly when Noctis wears it.
 
-*We have chosen the Summer Outfit for this task as it is a very basic outfit with no physics to worry about and so will provide a clean and easy transfer. It is recommended to always use the summer outfits for weight transfers as they provide a cleaner and more consistent result than other models from the game.*
+*We have chosen the Summer Outfit for this task as it is a very basic outfit with no physics to worry about and so will provide a clean and easy transfer. It is generally recommended to use the summer outfits for weight transfers as they provide a cleaner and more consistent result than other models from the game, however, there are exceptions to this rule.*
 
 **NOTE: At this point in the process, if you are using your own outfit, you may want to assign blank materials to each mesh on that outfit so they can be separated again after the weight transfer. If you have imported the outfits from the guide, you won't need to do this as they will have materials assigned from Flagrum's importer.**
 
