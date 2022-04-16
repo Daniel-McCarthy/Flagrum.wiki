@@ -1,6 +1,6 @@
 ## Introduction
 
-This guide will cover the *entire* process of creating an outfit mod from start-to-finish. Since this is an introductory guide, it is tailored towards beginners and will not cover more advanced aspects like physics. Because of this, it is highly recommended that you choose a simple outfit without any loose parts like coats or capes. For the purpose of this guide we will cover porting Prompto's Episode Prompto outfit onto Noctis to create a winter outfit for Noctis.
+This guide will cover the *entire* process of creating an outfit mod from start-to-finish. Since this is an introductory guide, it is tailored towards beginners and will not cover more advanced aspects like clothing physics. Because of this, it is highly recommended that you choose a simple outfit without any loose parts like coats or capes. For the purpose of this guide we will cover porting Prompto's Episode Prompto outfit onto Noctis to create a winter outfit for Noctis.
 
 ![Imgur](https://i.imgur.com/YHCYx3p.jpg)
 
