@@ -4,7 +4,7 @@
 
 ---
 
-<p align="center">The goal of this Wiki is to become a central knowledgebase for FFXV modding.<br>
+<p align="center">The goal of this Wiki is to provide a central knowledgebase for FFXV modding.<br>
 We regularly update this Wiki with more information, so please check back from time-to-time.</p>
 
 ---
