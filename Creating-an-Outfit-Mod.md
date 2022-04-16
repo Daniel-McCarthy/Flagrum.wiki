@@ -38,17 +38,25 @@ If you are unsure on how to get these models out of the game files and into Blen
 
 **Do not move these models from the position they imported in, as they need to be overlapping for certain parts of this process. If you need to view them separately, click the `Eye Icon` next to the collection in the `Scene Overview` panel to hide the one you aren't working with.**
 
+## Preparing the Outfit
+
+You will notice the Summer Outfit does not have a head. This is because the head is loaded separately to the outfit in most cases (including for outfit mods). We don't need Prompto's head from the Winter Outfit, so we will remove that. Hide the collection with the Summer Outfit so we can see that the correct parts are being removed. Select EyeShape, FaceShape, HiarAShape, HiarBShape, and ToungShape, then delete them.
+
+The hat won't work with Noctis either as his hair will clip through it. However, you will notice that you can't simply delete it because it is part of the main outfit mesh. Switch to `Edit Mode` and deselect all vertices. Select a vertex on the hat, then hit `Ctrl + L` to select all linked vertices. There are three separate pieces to the hat, so repeat this again until the whole hat is gone. Switch back to `Object Mode`. You should now have the Winter Outfit with no head or hat.
+
 ## Fitting the Outfit
 
 Next we need to adjust the winter outfit to fit on Noctis' body.
 
 *For this example, we will only need to scale the outfit as Noctis and Prompto have similar enough proportions. However, if you are working with more different outfits, it is suggested you learn how to use "Proportional Editing" in Blender to shape the outfit closer to your target character.*
 
+Unhide the Summer Outfit collection now so you can see how things line up.
+
+Hit `Numpad 1` to switch to Front View (Orthographic). This will allow you to get a more accurate view on how things are lining up. The goal is to get as much of the model lined up as possible. A good measure for these models is that the hands are in the same position.
+
 Select the armature from the Episode Prompto outfit, and hit `S` to start scaling. Move the mouse until the outfit and arms line up as closely as possible to Noctis' Summer Outfit, then click to stop scaling.
 
 ## Rigging the Outfit
-
-Rigging is the process of creating a relationship between the meshes and the armature to enable animation.
 
 Since Noctis and Prompto have different armatures, we need to copy the rigging (vertex weights) from Noctis' Summer Outfit to the Episode Prompto outfit so that it will animate correctly when Noctis wears it.
 
@@ -58,27 +66,52 @@ Since Noctis and Prompto have different armatures, we need to copy the rigging (
 
 Next we need to join the meshes together for each outfit so we can transfer the weights all at once. This will make sure the weights are consistent where they meet at the edge of each mesh. Select each mesh that is part of the Summer Outfit and hit `Ctrl + J` to join them. Deselect the Summer Outfit and then do the same to join the Winter Outfit.
 
-Now with the Winter Outfit still selected, navigate to the `Modifier Properties` tab and click `Add Modifier > Data Transfer`. Set the `Source` in this new modifier to the Summer Outfit, as that's the mesh we're transferring the weights from. Check the `Vertex Data` checkbox, as vertex weights are part of the vertex information. Finally, click `Generate Data Layers` to complete the transfer.
+Since we are rigging the Winter Outfit to Noctis' armature, we need to unparent it from Prompto's armature and reparent it to Noctis' armature. Select the Winter Outfit mesh and hit `Alt + P > Clear Parent and Keep Transformations`. It is important to keep the transformations, otherwise the scaling we did in the "Fitting the Outfit" section will be undone.
+
+To make sure none of Prompto's original rigging interferes with the new mod, we need to do some cleanup. Go to the `Modifier Properties` tab, click the dropdown arrow to the right of the Armature Modifier, and click `Apply`.
+
+Go to the `Object Data Properties` tab, click the dropdown next to the `Vertex Groups` list, and select `Delete all Groups`. The Winter Outfit is now cleared of any armature data and rigging data from the original. We no longer need Prompto's armature, so delete it.
+
+Now to reparent the Winter Outfit to Noctis' armature, first select the Winter Outfit mesh, then hold `Ctrl` and select Noctis' armature so both are selected at the same time. Hit `Ctrl + P > Armature Deform`. We use the armature deform setting as moving the bones will deform the mesh to produce the movements of the character.
+
+Drag the Winter Outfit mesh up to the same collection as the Summer Outfit and delete the leftover empty collection. This is purely organisational, but will make it easier to work with things as we go.
+
+Select the Winter Outfit mesh and navigate to the `Modifier Properties` tab. You'll notice there's an armature modifier here again now. This has come from parenting to Noctis' armature, you can leave this as-is. Click `Add Modifier > Data Transfer`. Set the `Source` in this new modifier to the Summer Outfit, as that's the mesh we're transferring the weights from. Check the `Vertex Data` checkbox, then click the `Vertex Groups` button beneath it. All the weight information (rigging) is stored in the vertex groups, which is why that's what we are transferring. Finally, click `Generate Data Layers` to complete the transfer. After this, you must apply the Data Transfer modifier.
 
 ---
 
-It is important to check at this point that the weight transfer was successful to save a lot of time finding out later once your mod is in-game. To do this, select the armature from Noctis' Summer Outfit, then switch to `Pose Mode`. You want to rotate one of the core bones to check that the body moves in the way you would expect. You are looking to make sure that the **Winter Outfit** is now moving correctly when you move **Noctis' armature**. A good example would be to select `L_UpperLeg` (you can use the search box at the top of the `Scene Panel` to locate this easier), and then hit `R` to rotate it. The whole leg should move around with your mouse. Right-click to cancel this as we do NOT want to alter the pose.
+It is important to check at this point that the weight transfer was successful to save a lot of time finding out later once your mod is in-game. First, hide the Summer Outfit mesh as we are only interested in checking the Winter Outfit. Next, select the armature, then switch to `Pose Mode`. You want to rotate one of the core bones to check that the body moves in the way you would expect. You are looking to make sure that the **Winter Outfit** is now moving correctly when you move **Noctis' armature**. A good example would be to select `L_UpperLeg` (you can use the search box at the top of the `Scene Panel` to locate this easier), and then hit `R` to rotate it. The whole leg should move around with your mouse. Right-click to cancel this as we do NOT want to alter the pose.
 
 ---
 
 While it is beyond the scope of this guide, this is the point where you would want to clean up the rigging if you wanted to perfect things. The general process would be to go through each vertex group and blur the weights to smooth out the transferred rigging, and also to add or remove any weights that were pulling certain things in the wrong directions if this was occurring in pose mode. There are plenty of guides on weight painting out there, so if this is something you wish to do, feel free to learn and apply these techniques here.
 
-## Tidying Up
-
-With the proportions done and the weights transferred, we can now trim things down to just what is needed for the mod. We only need the Winter Outfit and Noctis' armature as our mod is just a Winter Outfit for Noctis, so you can delete the Prompto armature from the Winter Outfit, move the mesh into the collection with the Summer Outfit, delete the now-empty Winter Outfit collection, and delete the Summer Outfit mesh.
+With the proportions done and the weights transferred, the Summer Outfit mesh is no longer needed, so delete it.
 
 ## Assigning Flagrum Materials
 
 Next we need to assign the Flagrum Materials that will be used to apply textures and shaders to the mod once it is put into the game.
 
--- Placeholder for the materials I'll be setting up for the Winter Outfit --
+Start by separating the Winter Outfit back into its original meshes. To do this, select the Winter Outfit, switch to `Edit Mode`, hit `P > By Material`. We want the meshes separate as they will need different material setups for the game.
 
-For a more in-depth guide on setting up materials for your own projects, check out [this guide](Materials-Tutorial).
+Select the main outfit piece, then navigate to the `Material Properties` tab. Under the `Flagrum` heading, change the `Material` to `Named Human Outfit`. For other outfits, the material should be selected based on what is most appropriate for the selected mesh. For example, a mesh that was just exposed bare arms would use `Named Human Skin`.
+
+Flagrum sets sensible defaults for all of the material values, so we only need to fill out the texture slots. Because this outfit was imported with Flagrum, we can check which textures the meshes use by looking at the Blender materials. Go to the `Shading` tab along the top menu. You will need to spread the nodes out yourself to see them all. The orange nodes are the texture nodes, and you can see each of the textures written on the header of each of these nodes. Take note of these, then go back to the `Layout` tab.
+
+Fill out each of the texture slots that we have textures for. The textures were exported automatically when exporting the model from Flagrum. Prefer textures from the `highimages` folder, as these are higher resolution versions of the same textures. Likewise, prefer textures with the `_$h` suffix as they are higher resolution than those without the suffix. For the Winter Outfit, none of the outfit pieces have any `highimages` textures, so all of the textures will come from the `sourceimages` folder.
+
+Putting this all together, you would set:
+
+* BaseColor0_Texture to nh02_040_cloth_10_b_$h.png
+* Occlusion0_Texture to nh02_041_cloth_10_o_$h.png
+* MRS0_Texture to nh02_040_cloth_10_mrs_$h.png
+* Normal0_Texture to nh02_040_cloth_10_n_$h.png
+
+As there is no OpacityMask0_Texture for this mesh, we will leave the texture slot empty.
+
+Repeat this process for the other mesh. You will notice that it has an extra texture that the first mesh didn't (nh02_040_cloth_01_a_$h). This is the opacity mask and provides the transparency for the fur effect. Make sure to set this in the `OpacityMask0_Texture` slot.
+
+For a more in-depth guide on setting up materials and textures for custom projects, check out [this guide](Materials-Tutorial).
 
 ## Exporting the Model
 
