@@ -32,7 +32,7 @@ First we must import the desired models into Blender so we can modify them.
 For this project we are going to need two models.
 
 1. Noctis' unreleased Summer Outfit (nh00_067), which we will use for his proportions and animations.
-2. Prompto's Episode Prompto Outfit (nh02_41), which we will be transferring onto Noctis.
+2. Prompto's Episode Prompto Outfit (nh02_041), which we will be transferring onto Noctis.
 
 If you are unsure on how to get these models out of the game files and into Blender, refer to [this guide](Importing-Individual-Models-into-Blender).
 
