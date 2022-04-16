@@ -49,7 +49,7 @@ If you are unsure on how to get these models out of the game files and into Blen
 
 You will notice the Summer Outfit does not have a head. This is because the head is loaded separately to the outfit in most cases (including for outfit mods). We don't need Prompto's head from the Winter Outfit, so we will remove that. Hide the collection with the Summer Outfit so we can see that the correct parts are being removed. Select EyeShape, FaceShape, HiarAShape, HiarBShape, and ToungShape, then delete them.
 
-The hat won't work with Noctis either as his hair will clip through it. However, you will notice that you can't simply delete it because it is part of the main outfit mesh. Switch to `Edit Mode` and deselect all vertices. Select a vertex on the hat, then hit `Ctrl + L` to select all linked vertices. There are three separate pieces to the hat, so repeat this again until the whole hat is gone. Switch back to `Object Mode`. You should now have the Winter Outfit with no head or hat.
+The hat won't work with Noctis either as his hair will clip through it. However, you will notice that you can't simply delete it because it is part of the main outfit mesh. Switch to `Edit Mode` and deselect all vertices. Select a vertex on the hat, hit `Ctrl + L` to select all linked vertices, then hit `X > Vertices` to delete them. There are three separate pieces to the hat, so repeat this again until the whole hat is gone. Switch back to `Object Mode`. You should now have the Winter Outfit with no head or hat.
 
 ![Imgur](https://i.imgur.com/51VwNbb.jpg)
 
