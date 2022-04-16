@@ -13,7 +13,7 @@ You will need a full installation of Final Fantasy XV, Blender 2.93+, Flagrum, a
 
 3. Navigate the game files to the model you wish to export. If you are unsure where to find the model you are looking for, go to the `Game File List` under `Important Resources` on the right-menu of this Wiki. Note that there are multiple sheets (tabs) along the bottom of the list to choose from. For this example we will export Noctis' default outfit (nh00_010), so navigate to `data://characters/nh/nh00`.
 
-4. First we will export the armature (skeleton) for the model. Some models that don't move such as props won't have an armature, so you may skip this step if your chosen model does not. For our example, right-click on `nh00.amdl` and select `Export File`.
+4. First we will export the armature (skeleton) for the model. Some models that don't move such as props won't have an armature. If the armature is required and you have not exported it the import will fail, so be sure to check for this `amdl` file. For our example, right-click on `nh00.amdl` and select `Export File`.
 
 5. Navigate to the place you wish to store your exported models and create a new folder. Make sure this folder shares the same name as the armature, so in this case, `nh00`. Open this new folder and click `Save`.
 
