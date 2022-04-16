@@ -20,6 +20,10 @@
 
 [Importing Environments into Blender](Environment-Exporter)
 
+### Full Tutorials
+
+[Creating an Outfit Mod from Start to Finish](Creating-An-Outfit-Mod)
+
 ### Advanced Guides
 
 [Setting up Flagrum Materials](Materials-Tutorial)
