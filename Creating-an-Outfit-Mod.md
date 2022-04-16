@@ -107,9 +107,7 @@ First select the Winter Outfit mesh. Switch to `Weight Paint` mode. Back under t
 
 ![Imgur](https://i.imgur.com/L2p4DRy.jpg)
 
-For example, you can see a hole in L_FemorisA in the left-hand image above which could potentially cause for that part of the leg to be left behind. For issues like this, you can select the `Blur Tool` on the left-side of the screen and run it over the hole until it becomes consistent as shown in the right-hand image.
-
-The blur tool is very good in general for smoothing out the imperfections in the weight transfer process. Consider going through all of the vertex groups on each mesh and smoothing them for a more consistent result.
+For example, you can see a hole in L_FemorisA in the left-hand image above which could potentially cause for that part of the leg to be left behind. For issues like this, select the `Sample Weight` tool at the left side of the screen and click on the green near the hole. Then select the `Draw Tool`, make sure it is set to the `Draw` brush with a `Strength` of 1, then colour in the hole.
 
 ![Imgur](https://i.imgur.com/pjwCKrE.jpg)
 
