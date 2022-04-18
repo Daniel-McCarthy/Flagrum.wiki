@@ -59,7 +59,7 @@ You may find it easier to use the fly navigation camera. Hit `Shift + ~` to enab
 **Interactions with Modded Game**  
 Certain environments may fail to export if your game files have been modded. This is because the environment exporter reads the ebex files as their original format (XMB2) while most mods that affect ebex files replace them with XML. It may also fail if any files have been removed after Flagrum was installed - to resolve this, go to the Asset Explorer, click the `Cog Icon` at the top of the folder list, and click `Regenerate Index`. This will cause Flagrum to rebuild its file index so it knows what files you have and where to find them.
 
-**Performance**
+**Performance**  
 Blender may really struggle with some of the larger environments, especially if materials are enabled. This will also depend on your hardware as to how much it can handle. If your performance is unusable, consider deleting some meshes, disabling materials, or exporting smaller chunks of the environment at a time.
 
 **Broken Shading (Normals)**  
