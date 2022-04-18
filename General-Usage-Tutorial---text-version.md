@@ -51,7 +51,8 @@ put them in the correct channels of one texture.
 Metalness goes into red, roughness into green, and
 specular into blue. Remember to invert your roughness
 from MO mods as those used reflectiveness instead!)
-Then there’s the parametersYou’ll notice BaseColor0 has values above 1. That means the
+Then there’s the parameters.
+You’ll notice BaseColor0 has values above 1. That means the
 skin will have a more intense look, a bit brighter and more 
 saturated. You will have to match that setting to each character.
 ***
