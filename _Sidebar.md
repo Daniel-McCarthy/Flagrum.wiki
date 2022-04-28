@@ -8,8 +8,6 @@
 
 [Flagrum Material Catalogue](Material-Catalogue)
 
-[Environment List by Rinual](https://docs.google.com/spreadsheets/d/1MtMrsWByfaDW6QtflKV1SdDimSRREZv1rOiKOdhSF4I/edit#gid=0)
-
 ### Getting Started
 
 [The Flagrum Interface](Interface-Tutorial)
