@@ -35,3 +35,7 @@
 ### Documentation
 
 [Vertex Weight Limitations](Vertex-Weight-Limitations)
+
+### Developer Resources
+
+[Binary Templates](https://github.com/Kizari/FFXVTemplates)
