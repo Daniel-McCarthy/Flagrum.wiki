@@ -44,9 +44,9 @@ Materials will be set up for you automatically by Flagrum, so you can also switc
 
 ## Caveats
 
-**Interactions with Modded Game**
+**Interactions with Modded Game**  
 The exporter may fail if your game files have been modded in a way that makes the file you're trying to export unreadable. You can mitigate this by using Flagrum's new Mod Manager functionality. This functionality also enables you to disable and enable mods in a single click, so if a mod is interfering with your export, you can always disable it temporarily.
 
-**Cliffs, Rocks, Foliage and Ground Cover**
+**Cliffs, Rocks, Foliage and Ground Cover**  
 These are not part of the terrain and therefore won't be imported with this tool. Cliffs, rocks, and trees are usually found in environments. See our documentation on the [Environment Exporter](Environment-Exporter) for help with exporting these. Unfortunately foliage and ground cover does not currently have any tooling available, so you will need to improvise.
 
