@@ -16,7 +16,7 @@ To use this exporter, you will need [Flagrum 1.2+](https://github.com/Kizari/Fla
 
 Terrain tile information is one of many types of data stored in EXML files. You can therefore attempt to export terrain from any EXML file, but you will only get terrain if it is contained within the file.
 
-Files primarily concerned with terrain often have the `_h` suffix. For example, you can find `area_leide_h.xml` in `data://environment/world/ebex/heightmap` which contains all of the terrain tiles for Leide.
+Files primarily concerned with terrain often have the `_h` suffix. For example, you can find `area_leide_h.exml` in `data://environment/world/ebex/heightmap` which contains all of the terrain tiles for Leide.
 
 Once you have selected the file you wish to export, simply right-click it and hit `Export as Terrain`.
 
