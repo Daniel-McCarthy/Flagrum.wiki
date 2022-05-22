@@ -3,6 +3,10 @@
 After a lot of hard work, the terrain exporter is now live with Flagrum 1.2. A huge thanks to *Katelynn Kittaly* for help with developing the terrain shaders and testing the exporter/importer. Thanks also to *NightysWolf* for assisting in the development of the terrain shader.
 
 To use this exporter, you will need [Flagrum 1.2+](https://github.com/Kizari/Flagrum/releases/latest). To use the importer, you will need [Blender 3.0+](https://blender.org), and [Flagrum's Companion Blender Add-on](https://github.com/Kizari/Flagrum-Blender/releases/latest).
+<p><br></p>
+
+![Ravatogh Render](https://i.imgur.com/XbwRgUK.png)
+<p align="center"><em>Terrain render by <strong>Katelynn Kittaly</strong></em></p>
 <p><br/></p>
 
 ## Table of Contents
