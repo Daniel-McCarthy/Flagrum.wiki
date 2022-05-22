@@ -1,3 +1,13 @@
+### Introducing Final Fantasy XV's first Mod Manager!
+
+Flagrum 1.2 now has the ability to install, manage, and create EARC mods for FFXV.  
+A huge thanks to *Rinual* for providing feedback and helping test the Mod Manager functionality.
+
+EARC mods can now be created in a single click without the tedium of backing up the original EARC, repacking the file with another external program like Scout, then replacing the original file. This is especially powerful for testing and experimentation, as minor changes now only take a second to apply to the game.
+
+This functionality is also great for players, as mods can be turned on/off individually at will for an easily customisable FFXV experience.
+<p><br/></p>
+
 ## Table of Contents
 
 * [Getting Mods](#getting-mods)
