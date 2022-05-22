@@ -14,7 +14,7 @@ This functionality is also great for players, as mods can be turned on/off indiv
 
 * [Getting Mods](#getting-mods)
 * [Installing Mods](#installing-mods)
-* [Turning Mods On/Off](#turning-mods-on-off)
+* [Turning Mods On/Off](#turning-mods-onoff)
 * [Uninstalling Mods](#uninstalling-mods)
 * [Creating Mods](#creating-mods)
 * [Editing Your Mods](#editing-your-mods)
