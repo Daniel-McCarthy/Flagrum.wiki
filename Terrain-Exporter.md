@@ -20,12 +20,16 @@ Files primarily concerned with terrain often have the `_h` suffix. For example, 
 
 Once you have selected the file you wish to export, simply right-click it and hit `Export as Terrain`.
 
+![Export Terrain](https://i.imgur.com/hae4HER.jpg)
+
 **NOTE: Be careful exporting terrain from any top-level EXML files, such as those with the `area_` prefix (besides the ones with the `_h` suffix). You are very likely to get the entire continent if you do that, which Blender will struggle with immensely.**
 <p><br/></p>
 
 ## Importing Terrain
 
 Inside Blender, click `File > Import > Flagrum > Import Flagrum Terrain`. Select the FTD file you exported in the previous step, then shift your attention to the Import Options on the right.
+
+![Import Options](https://i.imgur.com/FWWm5fg.jpg)
 
 By default, the mesh resolution is set to 512x512 quads. This is the highest possible resolution, but beware it is very expensive. For example, importing `area_leide_h.exml` at this resolution produces a file with over **20 million** vertices. If you are concerned about performance, select a lower resolution.
 
@@ -34,6 +38,8 @@ Once you have selected your mesh resolution, hit `Import`. The time this takes w
 Now that the import is done, select a mesh from the scene viewer and hit `Numpad .` to move to where it has loaded. It will be loaded at the exact position it would be in the game world. You may also want to hit `N`, go to the `View` tab, and increase `Clip End` to a higher value so you can see more of the terrain at once.
 
 Materials will be set up for you automatically by Flagrum, so you can also switch to material view or rendered view to see how those look.
+
+![Material View](https://i.imgur.com/c1ImxwH.jpg)
 <p><br/></p>
 
 ## Tips and Tricks
