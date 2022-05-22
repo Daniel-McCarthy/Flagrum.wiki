@@ -8,6 +8,8 @@ A huge thanks to *Rinual* for providing feedback and helping test the Mod Manage
 EARC mods can now be created in a single click without the tedium of backing up the original EARC, repacking the file with another external program like Scout, then replacing the original file. This is especially powerful for testing and experimentation, as minor changes now only take a second to apply to the game.
 
 This functionality is also great for players, as mods can be turned on/off individually at will for an easily customisable FFXV experience.
+
+**WARNING: There is always potential for things to go wrong when modding your game, so either backup your game before starting, or be prepared to redownload it if something goes wrong.**
 <p><br/></p>
 
 ## Table of Contents
