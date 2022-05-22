@@ -11,14 +11,15 @@
 [Flagrum Material Catalogue](Material-Catalogue)
 
 ### Getting Started
-
-[The Flagrum Interface](Interface-Tutorial)
-
-[Preparing an Existing Mod](General-Usage-Tutorial)
+[Using the Mod Manager](Mod-Manager)
 
 [Importing Individual Models into Blender](Importing-Individual-Models-into-Blender)
 
 [Importing Environments into Blender](Environment-Exporter)
+
+[Importing Terrain into Blender](Terrain-Exporter)
+
+[Porting an old MO Mod](General-Usage-Tutorial)
 
 ### Full Tutorials
 
