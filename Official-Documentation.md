@@ -106,3 +106,18 @@
 ### [REAL-TIME TECHNOLOGIES OF FINAL FANTASY XV BATTLES](https://www.youtube.com/watch?v=xvMgGGMPzFU&t=1214s) (Video)
 ### [Visual effects of Final Fantasy XV: concept, environment and implementation](https://dl.acm.org/doi/10.1145/2897839.2927427) (Video)
 ### [The Universe of Final Fantasy XV](https://dl.acm.org/doi/10.1145/2897841.2936770) (Video—promotional only)
+# SIGGRAPH 2017 (English)
+### A Fantasy based on Reality: The Art of Final Fantasy XV
+*    [Video](https://dl.acm.org/doi/10.1145/3084363.3085082) 
+*    [PDF abstract](https://drive.google.com/file/d/1nTY5J2DyHAMBtVYUYfiBkq--o1n4EpCb/view?usp=sharing)
+### How to Build a Fantasy World based on Reality: A case study of FINAL FANTASY XV
+*    [In-depth article](https://game.watch.impress.co.jp/docs/news/1095385.html) (website—Japanese)
+*    [Part 1](https://drive.google.com/file/d/1iHsJGFdpEw5EAaiMhTlhQoTAE8Hrb547/view?usp=sharing) (Slides)
+*    [Part 2](https://drive.google.com/file/d/1GoNm83qYM3WFj9ElnHJpdcFI6MSLxEEW/view?usp=sharing) (Slides)
+*    [Part 3](https://drive.google.com/file/d/1UBiedRdmaVtz8XWemBIsVRPVwhUVlgy7/view?usp=sharing) (Slides)
+### [CG in Asia: Square Enix Art and Technology](https://www.youtube.com/watch?v=rPwQfxGFYM0) (Video)
+### [Optimizing CPU Performance and Maximizing Data Precision for Velocity-based Animation Data](http://www.jp.square-enix.com/tech/library/pdf/Implementation_Details_20170730_SIGGRAPH%2717_David.pdf) (PDF)
+### [Velocity-based Compression of 3D Animated Rotations](http://www.jp.square-enix.com/tech/library/pdf/Poster_20170730_SIGGRAPH'17_David.pdf) (PDF)
+### Procedural Photograph Generation from Actual Gameplay
+*    [Video](https://dl.acm.org/doi/10.1145/3084363.3085078) 
+*    [PDF abstract](https://drive.google.com/file/d/1tPruhIfAzBYaXmU5sVlz-4zQleDB6K7J/view?usp=sharing)
