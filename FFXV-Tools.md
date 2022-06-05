@@ -79,10 +79,10 @@ A lot of them are freeware, but some require the purchase of a license or a subs
 ## Outdated Tools
 
 **EbexTool by Sai:** https://drive.google.com/file/d/1TJ0gwQ2rwMoAlABV_sy91vbGD0vz8zOa/view  
-<sub>Succeeded by Flagrum. Converts EXML (XMB2) files to XML by dropping them on the EXE.</sub>
+<sub>Succeeded by Flagrum. Converts EXML (XMB2) files to XML by dropping them on the EXE. Useful for files that are not packed into the release game.</sub>
 
 **XMB2 Repacker by Zye:** https://drive.google.com/file/d/1eeEoASigkUajwfry1gZFdgeg1mt2dF_R/view  
-<sub>Succeeded by Flagrum. Converts XML files to EXML (XMB2) by dropping them on the EXE.</sub>
+<sub>Succeeded by Flagrum. Converts XML files to EXML (XMB2) by dropping them on the EXE. Useful for files that are not being built into a Flagrum mod.</sub>
 
 **FFXV Scout:** https://sayhijon.wordpress.com/ffxvscout-3  
 <sub>Succeeded by Flagrum, but may still have niche uses for certain methods of EARC repacking that Flagrum does not yet support.</sub>
