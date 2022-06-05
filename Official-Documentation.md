@@ -8,7 +8,7 @@
 * FINAL FANTASY XV: Facing Traditions at MomoCon 2017 
   * [Video](https://www.youtube.com/watch?v=UAa6cgwpdco)—Japanese and English
   * [Transcript](https://www.reddit.com/r/FFXV/comments/6f4st2/reference_final_fantasy_xv_facing_traditions/)—English
-[Square Enix Library](http://www.jp.square-enix.com/tech/publications.html)
+# [Square Enix Library](http://www.jp.square-enix.com/tech/publications.html)
 * [Automatic verification for node-based visual script notation using model checking](http://www.jp.square-enix.com/tech/library/pdf/vssmv_icfem2019_preprint.pdf) (PDF—English)
 * [Modular Rig System Architecture](http://www.jp.square-enix.com/tech/library/pdf/CGWCC2018_CRAFT.pdf) (Slides—Japanese) モジュラーリギングシステム CRAFT と内製ツールの紹介
   * [CRAFT Video 1: Basic](http://www.jp.square-enix.com/tech/library/mov/CRAFT_1_basic.mp4)
