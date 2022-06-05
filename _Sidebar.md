@@ -6,6 +6,8 @@
 
 [FFXV Mods and Mod Hosting](https://modworkshop.net/game/ffxv)
 
+[FFXV Tools](FFXV-Tools)
+
 [Game File List by Elisa](https://docs.google.com/spreadsheets/d/1V6658j_cD8xtDaJGpmyrhsrBbO0DPQ9Y7WTDULvvZBc/edit#gid=0)
 
 [Flagrum Material Catalogue](Material-Catalogue)
