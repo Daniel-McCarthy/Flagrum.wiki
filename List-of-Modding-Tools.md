@@ -1,61 +1,76 @@
-The following list is an overview of useful applications for the modding of Final Fantasy XV. A lot of them are freeware, but some require the purchase of a license or a subscription: 
+The following list is an overview of useful applications for the modding of Final Fantasy XV.  
+A lot of them are freeware, but some require the purchase of a license or a subscription: 
 
-***
+## Tools for FFXV
 
-_**Tools for 3D:**_
+**Flagrum:** https://github.com/Kizari/Flagrum/releases/latest  
+<sub>An all-in-one tool suite for FFXV. Includes incredibly specialised tools for importing/exporting assets, creating/managing mods, and much more.</sub>
 
-**Blender:** https://www.blender.org/
+**Flagrum Blender Add-on:** https://github.com/Kizari/Flagrum-Blender/releases/latest  
+<sub>A complement to Flagrum that enables certain file types to be imported/exported to/from Blender.</sub>
 
-**Autodesk Maya:**		https://www.autodesk.com/products/maya/
+**Cindy Text Editor:** https://forum.xentax.com/viewtopic.php?f=32&t=19254  
+<sub>Used for altering any of the text that appears in-game.</sub>
 
-**Marvelous Designer:**		https://www.marvelousdesigner.com/
+**FFXV Ansel Block Remover:** http://www.skacikpl.pl/projects#FFXVABR  
+<sub>Allows NVIDIA Ansel to be activated in places it normally can't be.</sub>
 
-**Substance Painter:**		https://www.adobe.com/products/substance3d-painter.html
+**Prompty Snapshot Extractor:**	http://www.skacikpl.pl/projects#PROMPTY  
+<sub>Used for pulling snapshots out of your save files so they can be used elsewhere.</sub>
 
-**Noesis:**			http://www.richwhitehouse.com/index.php?content=inc_projects.php&showproject=91
+**Radio Tuner:** https://steamcommunity.com/sharedfiles/filedetails/?id=1329630729  
+<sub>Used for replacing in-game music files with your own.</sub>
 
-***
+**FFXV Music Swapper:**	https://steamcommunity.com/sharedfiles/filedetails/?id=1329357160  
+<sub>Also used for replacing in-game music files with your own. May be able to handle files that Radio Tuner can't?</sub>
+<p><br/></p>
 
-_**Tools for Graphic & Textures:**_
+## Tools for 3D
 
-**Adobe Photoshop:** 				https://www.adobe.com/products/photoshop.html
+**Blender:** https://www.blender.org  
+<sub>Free software. 3.0+ required for Flagrum. This is our main 3D tool for modding purposes.</sub>
 
-**GIMP:** 					https://www.gimp.org/
+**Marvelous Designer:**	https://www.marvelousdesigner.com  
+<sub>Paid software. Industry standard for creating clothing models.</sub>
 
-***
+**Substance Painter:** https://www.adobe.com/products/substance3d-painter.html  
+<sub>Paid software. Industry standard for creating textures for 3D models.</sub>
+<p><br/></p>
 
-_**Tools for FFXV:**_
+## Tools for Graphic & Textures
 
-**Flagrum Modding Suite:**			https://github.com/Kizari/Flagrum/releases/
+**Adobe Photoshop:** https://www.adobe.com/products/photoshop.html  
+<sub>Paid software. Most of us use this for editing XV textures.</sub>
 
-**BTEX to DDS converter:**			https://sayhijon.wordpress.com/btex-to-dds-bdb/
+**GIMP:** https://www.gimp.org/  
+<sub>Free software. Quite janky to use, but doesn't cost.</sub>
+<p><br/></p>
 
-**Cindy Text Editor:**			https://forum.xentax.com/viewtopic.php?f=32&t=19254
+## Tools for Audio
 
-**FFXV Music Swapper:**			https://steamcommunity.com/sharedfiles/filedetails/?id=1329357160
+**Foobar2000:**	https://www.foobar2000.org/download  
+<sub>Used to play the audio files from the game. Requires the plugin below.</sub>
 
-**FFXV Scout:**				https://sayhijon.wordpress.com/ffxvscout-3/
+**Foobar Plugin:** https://www.foobar2000.org/components/view/foo_gep  
+<sub>Enables Foobar2000 to play the SAB format the game uses.</sub>
+<p><br/></p>
 
-**FFXV Ansel Block Remover:**            http://www.skacikpl.pl/projects#FFXVABR
+## Tools for Video
 
-**Hammerhead EARC Archive:**			https://forum.xentax.com/viewtopic.php?f=10&t=17795
+**RAD Video Tools:** http://www.radgametools.com/binkhlp2.htm  
+<sub>Used to play the video files from the game.</sub>
+<p><br/></p>
 
-**Notepad++:**				https://notepad-plus-plus.org/downloads/
+## Outdated Tools
 
-**Prompty Snapshot Extractor:**			http://www.skacikpl.pl/projects#PROMPTY
+**FFXV Scout:** https://sayhijon.wordpress.com/ffxvscout-3  
+<sub>Succeeded by Flagrum, but may still have niche uses for certain methods of EARC repacking that Flagrum does not yet support.</sub>
 
-**Radio Tuner:** 				https://steamcommunity.com/sharedfiles/filedetails/?id=1329630729
+**Noesis:** http://www.richwhitehouse.com/index.php?content=inc_projects.php&showproject=91  
+<sub>Succeeded by Flagrum, but still has use for exporting animations for renders until such a time that Flagrum implements animation functionality.</sub>
 
-***
+**BTEX to DDS converter:** https://sayhijon.wordpress.com/btex-to-dds-bdb  
+<sub>Succeeded by Flagrum. Cannot handle certain BTEX types, cannot convert to non-DDS formats, cannot convert back to BTEX.</sub>
 
-_**Tools for Audio:**_
-
-**Foobar2000:**				https://www.foobar2000.org/download
-
-**Foobar Plugin:**				https://www.foobar2000.org/components/view/foo_gep
-
-***
-
-_**Tools for Video:**_
-
-**RAD Video Tools:**				http://www.radgametools.com/binkhlp2.htm#START
+**Hammerhead EARC Archive:** https://forum.xentax.com/viewtopic.php?f=10&t=17795  
+<sub>Succeeded by Scout, and later Flagrum.</sub>
