@@ -61,7 +61,28 @@ A lot of them are freeware, but some require the purchase of a license or a subs
 <sub>Used to play the video files from the game.</sub>
 <p><br/></p>
 
+## Tools for Developers
+
+**010 Editor:** https://www.sweetscape.com/010editor  
+<sub>Paid software. Hex editor with powerful templating capabilities. Required to use the FFXV binary templates.</sub>
+
+**HxD Hex Editor:** https://mh-nexus.de/en/hxd  
+<sub>Free alternative to 010 Editor, but cannot run binary templates.</sub>
+
+**Cheat Engine:** https://cheatengine.org  
+<sub>Free software. Powerful tool for observing and modifying values in-memory. Very useful research tool.</sub>
+
+**Notepad++:** https://notepad-plus-plus.org  
+<sub>Fantastic free powerful text editor for things such as XML editing, regex replacements, file comparisons, etc.</sub>
+<p><br/></p>
+
 ## Outdated Tools
+
+**EbexTool by Sai:** https://drive.google.com/file/d/1TJ0gwQ2rwMoAlABV_sy91vbGD0vz8zOa/view  
+<sub>Succeeded by Flagrum. Converts EXML (XMB2) files to XML by dropping them on the EXE.</sub>
+
+**XMB2 Repacker by Zye:** https://drive.google.com/file/d/1eeEoASigkUajwfry1gZFdgeg1mt2dF_R/view  
+<sub>Succeeded by Flagrum. Converts XML files to EXML (XMB2) by dropping them on the EXE.</sub>
 
 **FFXV Scout:** https://sayhijon.wordpress.com/ffxvscout-3  
 <sub>Succeeded by Flagrum, but may still have niche uses for certain methods of EARC repacking that Flagrum does not yet support.</sub>
