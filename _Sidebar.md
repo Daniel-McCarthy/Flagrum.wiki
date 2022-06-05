@@ -37,6 +37,8 @@
 
 ### Documentation
 
+[Official Engine Documentation](Official-Documentation)
+
 [Vertex Weight Limitations](Vertex-Weight-Limitations)
 
 ### Developer Resources
