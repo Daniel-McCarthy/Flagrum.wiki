@@ -79,7 +79,7 @@
 *    [Slides](https://www.gdcvault.com/play/1024688/-Final-Fantasy-A-Challenger) (English Only)
 
 ### [Prompto's Facebook- How a Buddy-AI Auto-Snapshots Your Adventure in FFXV](https://www.gdcvault.com/play/1024023/Prompto-s-Facebook-How-a)
-GDC 2018 (English)
+# GDC 2018 (English)
 ### [Eos is Alive: The AI Systems of 'Final Fantasy XV'](https://www.gdcvault.com/play/1025115/Eos-is-Alive-The-AI)
 ### [NVIDIA GameWorks Technologies in 'FINAL FANTASY XV', Behind the Scenes (Presented by NVIDIA)](https://www.gdcvault.com/play/1024811/NVIDIA-GameWorks-Technologies-in-FINAL)
 ### Walk Tall, My Friends: Giving Life to AI-Buddies in 'Final Fantasy XV'
@@ -89,3 +89,20 @@ GDC 2018 (English)
 ### Can You Make a Good Game Without Good Play Mechanics?
 *    [Video](https://www.gdcvault.com/play/1025983/Can-You-Make-a-Good)
 *    [Slides](https://www.gdcvault.com/play/1026395/Can-You-Make-a-Good)
+# SIGGRAPH 2015 (English)
+### [Physics Simulation R&D at Square Enix](http://www.jp.square-enix.com/tech/library/pdf/SA2015_slides.pdf) (Slides)
+# SIGGRAPH 2016 (English)
+### [Brain and Brawn](https://www.youtube.com/watch?v=ZuF_-aAZmNk) (Video)
+### [Pulse and Traction of Characters](https://drive.google.com/file/d/12-UzQXUcOOI9WYRU_XH8SNgke6wp6nYr/view?usp=sharing) (PDF abstract)
+### Rendering Techniques of Final Fantasy XV
+*    [PDF abstract](http://www.jp.square-enix.com/tech/library/pdf/SEJ-Siggraph2016_Graphics_short.pdf)
+*    [Slides](https://docplayer.net/62461862-2016-square-enix-co-ltd-all-rights-reserved.html)
+### Character Workflow of Final Fantasy XV- SIGGRAPH2016
+*    [Video](https://www.bilibili.com/video/BV1YL4y16738/)
+*    [PDF abstract](https://drive.google.com/file/d/107vZA6g1L-k4hyar3T3GLEgMlWe9axxQ/view?usp=sharing)
+### Environment Workflow of Final Fantasy XV
+*    [Video](https://dl.acm.org/doi/10.1145/2897839.2927444)
+*    [PDF abstract](https://drive.google.com/file/d/1pwsBw5DQvfGEbfuB18E-JPzKtZMhNSnh/view?usp=sharing)
+### [REAL-TIME TECHNOLOGIES OF FINAL FANTASY XV BATTLES](https://www.youtube.com/watch?v=xvMgGGMPzFU&t=1214s) (Video)
+### [Visual effects of Final Fantasy XV: concept, environment and implementation](https://dl.acm.org/doi/10.1145/2897839.2927427) (Video)
+### [The Universe of Final Fantasy XV](https://dl.acm.org/doi/10.1145/2897841.2936770) (Video—promotional only)
