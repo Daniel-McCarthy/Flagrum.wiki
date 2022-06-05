@@ -42,3 +42,50 @@
 *    [Part 2](https://express.adobe.com/page/yolBlKiodzXEh/)
 
 ### [Official ZBrush Summit 2016 Presentation - Square Enix](https://www.youtube.com/watch?v=6EKxeM57T7g) (Video—Japanese and English)
+
+# CEDEC 2015
+### Character AI Decision Making System for FINAL FANTASY XV -EPISODE DUSCAE
+*    [Japanese Slides Part 1](https://gdl.square-enix.com/tech/library/pdf/2015cedec_FFXV_AI_part1.pdf)
+
+*    [Japanese Slides Part 2](https://gdl.square-enix.com/tech/library/pdf/2015cedec_FFXV_AI_part2.pdf)
+
+*    [English Slides Part 1](https://gdl.square-enix.com/tech/library/pdf/2015cedec_FFXV_AI_English_part1.pdf)
+
+*    [English Slides Part 2](https://gdl.square-enix.com/tech/library/pdf/2015cedec_FFXV_AI_English_part2.pdf)
+
+### [CRAFT: Character Rigging and Animation Functional Toolkit (Slides—Japanese)](http://www.jp.square-enix.com/tech/library/pdf/CEDEC2015_CRAFT.pdf) モジュラーリグシステムの アーキテクチャ
+### [FINAL FANTASY XV –EPISODE DUSCAE– のアニメーション ～ 接地感向上のためのとりくみ ～](http://www.jp.square-enix.com/tech/library/pdf/CEDEC2015_Luminous_FFXV_Animation.pdf) (Slides—Japanese, some English, with Japanese comments if downloaded)
+### [FINAL FANTASY XV -EPISODE DUSCAE-の エフェクトはこうして作られた](http://www.jp.square-enix.com/tech/library/pdf/CEDEC2015_Luminous_FFXV_VFX.pdf)～Luminous VFX Editorの紹介～ (Slides—Japanese)
+### [FINAL FANTASY XV -EPISODE DUSCAE-の エフェクトはこうして作られた](http://www.jp.square-enix.com/tech/library/pdf/KYUSHUCEDEC2015_Luminous_FFXV_VFX.pdf)～Luminous VFX Editorの紹介～ (Slides—Japanese, Kyushu version, slightly longer than previous)
+
+# CEDEC 2016
+### [CHARACTER & ENVIRONMENT WORKFLOW](https://www.youtube.com/watch?v=R40lz_xc6YA) (Video—Japanese)
+# CEDEC 2017
+### [リアルな表情を生み出すテクスチャ表現と、豊かなアニメーションを生み出すFACSを使用したリギング](http://www.jp.square-enix.com/tech/library/pdf/CECEC2017_FacialWorkflow.pdf) Facial Workflow (Slides—Japanese, General SE)
+### [FINAL FANTASY XVにおける キャラクターナビゲーションパイプライン ～パス検索とステアリングとアニメーションの連携～](http://www.jp.square-enix.com/tech/library/pdf/CEDEC_Navigation_2017_08_30_final.pdf) Navigation (Slides—Japanese)
+### [目的地までの経路を決める: 地図を入手する 最短経路を探す (カーナビ)](http://www.jp.square-enix.com/tech/library/pdf/CEDEC2017_Kawachi.pdf) Navigation (Slides—Japanese, with Japanese comments if downloaded)
+### [人工知能（メタAI） を用いたゲームデザインの変革](http://www.jp.square-enix.com/tech/library/pdf/CEDEC2017_SQEX_MetaAI.pdf) Meta AI (Slides—Japanese, General SE)
+
+# GDC 2017 (English)
+### [Bringing Fantasy to Life in 'Final Fantasy XV'](https://www.gdcvault.com/play/1024216/Bringing-Fantasy-to-Life-in)
+### Epic AND Interactive Music in FINAL FANTASY XV
+*    [Video](https://www.gdcvault.com/play/1023971/Epic-AND-Interactive-Music-in)
+
+*    [Slides](https://www.gdcvault.com/play/1024486/Epic-AND-Interactive-Music-in)
+
+### Final Fantasy: A Challenger Once Again
+*    [Video](https://www.gdcvault.com/play/1024560/-Final-Fantasy-A-Challenger) (Japanese and English)
+
+*    [Slides](https://www.gdcvault.com/play/1024688/-Final-Fantasy-A-Challenger) (English Only)
+
+### [Prompto's Facebook- How a Buddy-AI Auto-Snapshots Your Adventure in FFXV](https://www.gdcvault.com/play/1024023/Prompto-s-Facebook-How-a)
+GDC 2018 (English)
+### [Eos is Alive: The AI Systems of 'Final Fantasy XV'](https://www.gdcvault.com/play/1025115/Eos-is-Alive-The-AI)
+### [NVIDIA GameWorks Technologies in 'FINAL FANTASY XV', Behind the Scenes (Presented by NVIDIA)](https://www.gdcvault.com/play/1024811/NVIDIA-GameWorks-Technologies-in-FINAL)
+### Walk Tall, My Friends: Giving Life to AI-Buddies in 'Final Fantasy XV'
+*    [Video](https://www.gdcvault.com/play/1025302/Walk-Tall-My-Friends-Giving)
+*    [Slides](https://www.gdcvault.com/play/1025442/Walk-Tall-My-Friends-Giving)
+# GDC 2019 (English)
+### Can You Make a Good Game Without Good Play Mechanics?
+*    [Video](https://www.gdcvault.com/play/1025983/Can-You-Make-a-Good)
+*    [Slides](https://www.gdcvault.com/play/1026395/Can-You-Make-a-Good)
