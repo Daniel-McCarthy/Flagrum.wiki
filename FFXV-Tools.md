@@ -1,4 +1,4 @@
-The following list is an overview of useful applications for the modding of Final Fantasy XV.  
+The following list is an overview of useful applications for interacting with Final Fantasy XV.  
 A lot of them are freeware, but some require the purchase of a license or a subscription: 
 
 ## Tools for FFXV
