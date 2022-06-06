@@ -18,11 +18,8 @@ A lot of them are freeware, but some require the purchase of a license or a subs
 **Prompty Snapshot Extractor:**	http://www.skacikpl.pl/projects#PROMPTY  
 <sub>Used for pulling snapshots out of your save files so they can be used elsewhere.</sub>
 
-**Radio Tuner:** https://steamcommunity.com/sharedfiles/filedetails/?id=1329630729  
-<sub>Used for replacing in-game music files with your own.</sub>
-
-**FFXV Music Swapper:**	https://steamcommunity.com/sharedfiles/filedetails/?id=1329357160  
-<sub>Also used for replacing in-game music files with your own. May be able to handle files that Radio Tuner can't?</sub>
+**AudioMog** https://github.com/Yoraiz0r/AudioMog/releases/latest  
+<sub>Used to unpack, repack, and edit the game's audio files.</sub>
 <p><br/></p>
 
 ## Tools for 3D
@@ -89,6 +86,12 @@ A lot of them are freeware, but some require the purchase of a license or a subs
 
 **Noesis:** http://www.richwhitehouse.com/index.php?content=inc_projects.php&showproject=91  
 <sub>Succeeded by Flagrum, but still has use for exporting animations for renders until such a time that Flagrum implements animation functionality.</sub>
+
+**Radio Tuner:** https://steamcommunity.com/sharedfiles/filedetails/?id=1329630729  
+<sub>Succeeded by AudioMog. Used for replacing in-game music files with your own.</sub>
+
+**FFXV Music Swapper:**	https://steamcommunity.com/sharedfiles/filedetails/?id=1329357160  
+<sub>Succeeded by AudioMog. Used for replacing in-game music files with your own.</sub>
 
 **BTEX to DDS converter:** https://sayhijon.wordpress.com/btex-to-dds-bdb  
 <sub>Succeeded by Flagrum. Cannot handle certain BTEX types, cannot convert to non-DDS formats, cannot convert back to BTEX.</sub>
