@@ -1,7 +1,7 @@
 ## Version 1.2.3 (2022-06-13)
 
 ### Added
-* Additional information has been added to legacy mod installation errors to help the user understand why the mod will not install
+* Additional information has been added to legacy mod installation errors to help understand why the mod will not install
 
 ### Changed
 * XML preview and export will now automatically encode reserved symbols—this fixes issues where certain EXML files would cause the game to crash when put back into the game
