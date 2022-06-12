@@ -13,6 +13,8 @@
 [Flagrum Material Catalogue](Material-Catalogue)
 
 ### Getting Started
+[Updating Flagrum](Updating-Flagrum)
+
 [Using the Mod Manager](Mod-Manager)
 
 [Importing Individual Models into Blender](Importing-Individual-Models-into-Blender)
