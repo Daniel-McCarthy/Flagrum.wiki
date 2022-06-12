@@ -40,6 +40,7 @@
 [Character Effects (Vertex Colours)](Vertex-Colours-Tutorial)
 
 ### Documentation
+[Flagrum Changelog](Flagrum-Changelog)
 
 [Official Engine Documentation](Official-Documentation)
 
