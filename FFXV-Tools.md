@@ -20,6 +20,9 @@ A lot of them are freeware, but some require the purchase of a license or a subs
 
 **AudioMog** https://github.com/Yoraiz0r/AudioMog/releases/latest  
 <sub>Used to unpack, repack, and edit the game's audio files.</sub>
+
+**Dither Patch** https://github.com/drdaxxy/ffxvDitherPatch  
+<sub>Narrows the terrain dithering effect, see the link for screenshots.</sub>
 <p><br/></p>
 
 ## Tools for 3D
