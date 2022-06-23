@@ -31,7 +31,7 @@ First we must import the desired models into Blender so we can modify them.
 
 For this project we are going to need two models.
 
-1. A weapon in which we are wanting to port
+1. A weapon we want added to the game.
 2. A sample weapon to get size and position information from.
 
 ![Imgur](https://i.imgur.com/CvTH5l9.jpg)
