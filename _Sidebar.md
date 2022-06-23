@@ -26,7 +26,9 @@
 [Porting an old MO Mod](General-Usage-Tutorial)
 
 ### Full Tutorials
+
 [Creating a Weapon Mod from Start to Finish](Creating-a-Weapon-Mod)
+
 [Creating an Outfit Mod from Start to Finish](Creating-An-Outfit-Mod)
 
 ### Advanced Guides
