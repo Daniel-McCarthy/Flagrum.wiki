@@ -38,7 +38,7 @@ For this project we are going to need two models.
 
 Start by importing both models into Blender.
 
-If you are unsure on how to get these models out of the game files and into Blender, refer to [this guide](Importing-Individual-Models-into-Blender).
+If you are unsure on how to get models out of the game files and into Blender, refer to [this guide](Importing-Individual-Models-into-Blender).
 
 ![Imgur](https://i.imgur.com/6JHFm4U.png)
 
@@ -47,9 +47,7 @@ If you are unsure on how to get these models out of the game files and into Blen
 
 Next we need to adjust the weapon to fit on a standard sword.
 
-*For this example, we will only need to scale the weapon and rotate it. 
-
-Hit `Numpad 1` to switch to Front View (Orthographic). This will allow you to get a more accurate view on how things are lining up. The goal is to get tip and handle of the model lined up as possible. A good measure for these models is that the grips are in the same position.
+Hotkeys `S` & `R` will scale and rotate the model. The goal is to get tip and handle of the model as lined up as possible. A good measure for these models is that the grips are in the same position with similar width.
 
 
 ![Imgur](https://i.imgur.com/w6KUiGF.png)
@@ -68,12 +66,11 @@ Go to the `Object Data Properties` tab, click the dropdown next to the `Vertex G
 
 ![Imgur](https://i.imgur.com/EWqPdfv.jpg)
 
-Now to reparent the sword, first select the Blazefire Weapon mesh, then hold `Ctrl` and select Noctis' armature so both are selected at the same time. Hit `Ctrl + P > Armature Deform`. 
+Now to reparent the sword, first select the Blazefire Saber mesh, then hold `Ctrl` and select the sample sword's armature so both are selected at the same time. Hit `Ctrl + P > Armature Deform`. 
 
 ![Imgur](https://i.imgur.com/MvLJusq.png)
 
-Finally, select your sample weapon mesh, hold `Ctrl` and select your new weapon mesh. Go to the `Object Mode` tab, click the dropdown next to the `Weight Paint`, and select `Weights` and `Transfer Weights` with the following settings. `Vertex Group(s)` `Nearest Face Interpolated` & `By Name`
-.
+Finally, select your sample weapon mesh, hold `Ctrl` and select your new weapon mesh. Go to the `Object Mode` tab, click the dropdown next to the `Weight Paint`, and select `Weights` and `Transfer Weights` with the following settings. `Vertex Group(s)` `Nearest Face Interpolated` & `By Name`.
 
 ![Imgur](https://i.imgur.com/hi9JgGI.jpg)
 
@@ -88,11 +85,11 @@ Next we need to assign the Flagrum Materials that will be used to apply textures
 
 Select the weapon, then navigate to the `Material Properties` tab. Under the `Flagrum` heading, change the `Material` to `Basic Material`. For other weapons, the material should be selected based on what is most appropriate for the selected mesh. For example, a mesh that has glass would use `Glass Material`.
 
-![Imgur](https://i.imgur.com/WxdSjNe.png)
+![Imgur](https://i.imgur.com/kxaQaK0.jpg)
 
 Flagrum sets sensible defaults for all of the material values, so we only need to fill out the texture slots. Because this weapon was imported with Flagrum, we can check which textures the meshes use by looking at the Blender materials. Go to the `Shading` tab along the top menu. You will need to spread the nodes out yourself to see them all. The orange nodes are the texture nodes, and you can see each of the textures written on the header of each of these nodes. Take note of these, then go back to the `Layout` tab. 
 
-![Imgur](https://i.imgur.com/HzMn28G.jpg)
+![Imgur](https://i.imgur.com/HzMn28G.jpg) 
 
 Fill in each of the texture slots that we have textures for. For help identifying texture types refer to [this guide](Materials-Tutorial).
 
