@@ -49,7 +49,6 @@ Next we need to adjust the weapon to fit on a standard sword.
 
 Hotkeys `S` & `R` will scale and rotate the model. The goal is to get tip and handle of the model as lined up as possible. A good measure for these models is that the grips are in the same position with similar width.
 
-
 ![Imgur](https://i.imgur.com/w6KUiGF.png)
 
 ## Rigging the Weapon
@@ -70,7 +69,7 @@ Now to reparent the sword, first select the Blazefire Saber mesh, then hold `Ctr
 
 ![Imgur](https://i.imgur.com/MvLJusq.png)
 
-Finally, select your sample weapon mesh, hold `Ctrl` and select your new weapon mesh. Change from `Object Mode` to `Weight Paint1` from the dropdown in the top left. Select `Weights` then `Transfer Weights` with the following settings. `Vertex Group(s)` `Nearest Face Interpolated` & `By Name`.
+Finally, select your sample weapon mesh, hold `Ctrl` and select your new weapon mesh. Change from `Object Mode` to `Weight Paint` from the dropdown in the top left. Select `Weights` then `Transfer Weights` with the following settings. `Vertex Group(s)` `Nearest Face Interpolated` & `By Name`.
 
 ![Imgur](https://i.imgur.com/E86GLN3.jpg) 
 
@@ -88,11 +87,11 @@ Select the weapon, then navigate to the `Material Properties` tab. Under the `Fl
 
 ![Imgur](https://i.imgur.com/kxaQaK0.jpg)
 
-Flagrum sets sensible defaults for all of the material values, so we only need to fill out the texture slots. Because this weapon was imported with Flagrum, we can check which textures the meshes use by looking at the Blender materials. Go to the `Shading` tab along the top menu. You will need to spread the nodes out yourself to see them all. The orange nodes are the texture nodes, and you can see each of the textures written on the header of each of these nodes. Take note of these, then go back to the `Layout` tab. 
+Flagrum sets sensible defaults for all of the material values, so we only need to fill in the texture slots. If your model already has textures assigned, you can view them by going to the `Shading` tab along the top menu. The orange nodes are the texture nodes, and you can see each of the textures written on the header of each of these nodes. Refer to these as you fill in the texture inputs. 
 
 ![Imgur](https://i.imgur.com/HzMn28G.jpg) 
 
-Fill in each of the texture slots that we have textures for. For help identifying texture types refer to [this guide](Materials-Tutorial).
+For help identifying texture types refer to [this guide](Materials-Tutorial).
 
 ## Exporting the Model
 
