@@ -47,7 +47,7 @@ If you are unsure on how to get models out of the game files and into Blender, r
 
 Next we need to adjust the weapon to fit on a standard sword.
 
-Hotkeys `S` & `R` will scale and rotate the model. The goal is to get tip and handle of the model as lined up as possible. A good measure for these models is that the grips are in the same position with similar width.
+Hotkeys `S` & `R` will scale and rotate the model. The goal is to get tip and base of the model as lined up as possible. A good measure for these models is that the grips are in the same position with similar width, while also noting which way the blade faces.
 
 ![Imgur](https://i.imgur.com/w6KUiGF.png)
 
