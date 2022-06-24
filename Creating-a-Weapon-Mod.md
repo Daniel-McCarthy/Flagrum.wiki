@@ -69,15 +69,15 @@ Now to reparent the sword, first select the Blazefire Saber mesh, then hold `Ctr
 
 ![Imgur](https://i.imgur.com/MvLJusq.png)
 
-Finally, select your sample weapon mesh, hold `Ctrl` and select your new weapon mesh. Change from `Object Mode` to `Weight Paint` from the dropdown in the top left. Select `Weights` then `Transfer Weights` with the following settings. `Vertex Group(s)` `Nearest Face Interpolated` & `By Name`.
+Finally, select the Blazefire Saber mesh. Change from `Object Mode` to `Edit Mode` from the dropdown in the top left. Select all the vertices of the Blazefire Saber if they were not atomically by hitting `A`. Return to the `Object Data Properties` tab, click the `+` next to the `Vertex Groups`. Rename `Group` to `C_Body`. Adjust the weight slider under the list to 1.0, and finally select `Assign`
 
-![Imgur](https://i.imgur.com/E86GLN3.jpg) 
+![Imgur](https://i.imgur.com/MXjAEBn.jpeg) 
 
-The Blazefire Saber should have turned from Blue to Red, and you should now see `C_Body` listed as the only `Vertex Group`.
+You can double check this by change from `Edit Mode` to `Weight Paint`. The Blazefire Saber should have turned from Blue to Red, and you should now see `C_Body` listed as the only `Vertex Group`.
 
-![Imgur](https://i.imgur.com/IfTkgRY.png)
+![Imgur](https://i.imgur.com/oCqlnA4.jpg)
 
-With the positioning done and the weights transferred, the sample sword mesh is no longer needed and can be deleted.
+With the weights and positioning done, the sample sword mesh is no longer needed and can be deleted.
 
 ## Assigning Flagrum Materials
 
