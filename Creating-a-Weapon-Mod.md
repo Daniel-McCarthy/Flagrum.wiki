@@ -69,7 +69,7 @@ Now to reparent the sword, first select the Blazefire Saber mesh, then hold `Ctr
 
 ![Imgur](https://i.imgur.com/MvLJusq.png)
 
-Finally, select the Blazefire Saber mesh. Change from `Object Mode` to `Edit Mode` from the dropdown in the top left. Select all the vertices of the Blazefire Saber if they were not atomically by hitting `A`. Return to the `Object Data Properties` tab, click the `+` next to the `Vertex Groups`. Rename `Group` to `C_Body`. Adjust the weight slider under the list to 1.0, and finally select `Assign`
+Finally, select the Blazefire Saber mesh. Change from `Object Mode` to `Edit Mode` from the dropdown in the top left. Select all the vertices of the Blazefire Saber if they were not atomically by hitting `A`. Return to the `Object Data Properties` tab, click the `+` next to the `Vertex Groups`. Rename the new `Group` to `C_Body`. Adjust the weight slider under the list to 1.0, and finally select `Assign`
 
 ![Imgur](https://i.imgur.com/MXjAEBn.jpeg) 
 
