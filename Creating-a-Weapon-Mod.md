@@ -73,7 +73,7 @@ Finally, select the Blazefire Saber mesh. Change from `Object Mode` to `Edit Mod
 
 ![Imgur](https://i.imgur.com/MXjAEBn.jpeg) 
 
-You can double check this by change from `Edit Mode` to `Weight Paint`. The Blazefire Saber should have turned from Blue to Red, and you should now see `C_Body` listed as the only `Vertex Group`.
+You can double check this by changing `Edit Mode` to `Weight Paint`. The Blazefire Saber should have turned from Blue to Red, and you should now see `C_Body` listed as the only `Vertex Group`.
 
 ![Imgur](https://i.imgur.com/oCqlnA4.jpg)
 
