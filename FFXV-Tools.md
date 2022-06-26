@@ -21,7 +21,7 @@ A lot of them are freeware, but some require the purchase of a license or a subs
 **AudioMog** https://github.com/Yoraiz0r/AudioMog/releases/latest  
 <sub>Used to unpack, repack, and edit the game's audio files.</sub>
 
-**vgmstream** https://github.com/vgmstream/vgmstream
+**vgmstream** https://github.com/vgmstream/vgmstream  
 <sub>Can be used to convert PS4 audio files that AudioMog cannot handle.</sub>
 
 **Dither Patch** https://github.com/drdaxxy/ffxvDitherPatch  
