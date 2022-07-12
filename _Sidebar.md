@@ -3,7 +3,6 @@
 [Home](https://github.com/Kizari/Flagrum/wiki)
 
 ### Important Resources
-
 [FFXV Mods and Mod Hosting](https://modworkshop.net/game/ffxv)
 
 [FFXV Tools](FFXV-Tools)
@@ -33,14 +32,13 @@
 [Creating an Outfit Mod from Start to Finish](Creating-An-Outfit-Mod)
 
 ### Advanced Guides
-
 [Setting up Flagrum Materials](Materials-Tutorial)
 
 [Ambient Occlusion (AO) and Texture Baking](Ambient-Occlusion-(AO)-and-Texture-Baking-Tutorial)
 
 [Metallic/Roughness/Specular (MRS)](Metalness-Roughness-Specularity-(MRS)-Tutorial)
 
-[Character Effects (Vertex Colours)](Vertex-Colours-Tutorial)
+[Character Effects (Vertex Colours)](Character-Effects)
 
 ### Documentation
 [Flagrum Changelog](Flagrum-Changelog)
@@ -50,5 +48,4 @@
 [Vertex Weight Limitations](Vertex-Weight-Limitations)
 
 ### Developer Resources
-
 [Binary Templates](https://github.com/Kizari/FFXVTemplates)
