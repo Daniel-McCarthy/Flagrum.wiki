@@ -1,51 +1,57 @@
-### Flagrum Wiki
+### [EXINERIS Wiki](https://github.com/Kizari/Flagrum/wiki)
 
-[Home](https://github.com/Kizari/Flagrum/wiki)
+<details open>
+    <summary>Important Resources</summary><br/>
 
-### Important Resources
-[FFXV Mods and Mod Hosting](https://modworkshop.net/game/ffxv)
+* [FFXV Mods and Mod Hosting](https://modworkshop.net/game/ffxv)  
+* [FFXV Tools](FFXV-Tools)  
+* [FFXV Game File List by Elisa](https://docs.google.com/spreadsheets/d/1V6658j_cD8xtDaJGpmyrhsrBbO0DPQ9Y7WTDULvvZBc/edit#gid=0)  
+* [FFXV Save Repository](https://steamcommunity.com/sharedfiles/filedetails/?id=2163938508)  
+<br/>
+</details>
 
-[FFXV Tools](FFXV-Tools)
+<details open>
+    <summary>Flagrum</summary><br/>
 
-[Game File List by Elisa](https://docs.google.com/spreadsheets/d/1V6658j_cD8xtDaJGpmyrhsrBbO0DPQ9Y7WTDULvvZBc/edit#gid=0)
+* [Flagrum Changelog](Flagrum-Changelog)  
+* [Updating Flagrum](Updating-Flagrum)  
+* [Using the Mod Manager](Mod-Manager)  
+<br/>
+</details>
 
-[FFXV Save Repository](https://steamcommunity.com/sharedfiles/filedetails/?id=2163938508)
+<details open>
+    <summary>Asset Management</summary><br/>
 
-[Flagrum Material Catalogue](Material-Catalogue)
+* [Importing Individual Models into Blender](Importing-Individual-Models-into-Blender)  
+* [Importing Environments into Blender](Environment-Exporter)  
+* [Importing Terrain into Blender](Terrain-Exporter)  
+<br/>
+</details>
 
-### Getting Started
-[Updating Flagrum](Updating-Flagrum)
+<details>
+    <summary>Steam Workshop Mods</summary><br/>
 
-[Using the Mod Manager](Mod-Manager)
+&nbsp;&nbsp;&nbsp;**Full Tutorials** 
+* [Creating a Weapon Mod from Start to Finish](Creating-a-Weapon-Mod)  
+* [Creating an Outfit Mod from Start to Finish](Creating-An-Outfit-Mod)
+* [Porting an old MO Mod](General-Usage-Tutorial)  
 
-[Importing Individual Models into Blender](Importing-Individual-Models-into-Blender)
+&nbsp;&nbsp;&nbsp;**Advanced Guides**
+* [Setting up Flagrum Materials](Materials-Tutorial)  
+* [Ambient Occlusion (AO) and Texture Baking](Ambient-Occlusion-(AO)-and-Texture-Baking-Tutorial)  
+* [Metallic/Roughness/Specular (MRS)](Metalness-Roughness-Specularity-(MRS)-Tutorial)  
+* [Character Effects (Vertex Colours)](Character-Effects)  
 
-[Importing Environments into Blender](Environment-Exporter)
+&nbsp;&nbsp;&nbsp;**Documentation**
+* [Flagrum Material Catalogue](Material-Catalogue)  
+* [Vertex Weight Limitations](Vertex-Weight-Limitations)  
+<br/>
+</details>
 
-[Importing Terrain into Blender](Terrain-Exporter)
+<details>
+    <summary>Developer Resources</summary><br/>
 
-[Porting an old MO Mod](General-Usage-Tutorial)
-
-### Full Tutorials
-[Creating a Weapon Mod from Start to Finish](Creating-a-Weapon-Mod)
-
-[Creating an Outfit Mod from Start to Finish](Creating-An-Outfit-Mod)
-
-### Advanced Guides
-[Setting up Flagrum Materials](Materials-Tutorial)
-
-[Ambient Occlusion (AO) and Texture Baking](Ambient-Occlusion-(AO)-and-Texture-Baking-Tutorial)
-
-[Metallic/Roughness/Specular (MRS)](Metalness-Roughness-Specularity-(MRS)-Tutorial)
-
-[Character Effects (Vertex Colours)](Character-Effects)
-
-### Documentation
-[Flagrum Changelog](Flagrum-Changelog)
-
-[Official Engine Documentation](Official-Documentation)
-
-[Vertex Weight Limitations](Vertex-Weight-Limitations)
-
-### Developer Resources
-[Binary Templates](https://github.com/Kizari/FFXVTemplates)
+* [Binary Templates](https://github.com/Kizari/FFXVTemplates)  
+* [Official Engine Documentation](Official-Documentation)  
+<br/>
+</details>
