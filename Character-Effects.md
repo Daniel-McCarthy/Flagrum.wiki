@@ -182,9 +182,6 @@ Once the blue channel is setup correctly it should look something like the image
 ![Blue Channel](Images/CharacterEffects/blue_channel.jpg)
 <p><br/></p>
 
-You may temporarily plug the Color Ramp node into the Base Color of the Principled BSDF to see what this looks like. The idea is to get it looking like the blue channel in the table at the start of this section.
-<p><br/></p>
-
 ### Combining the Channels
 
 The three channels must now be combined to create the final result.
