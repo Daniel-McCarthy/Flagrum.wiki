@@ -1,7 +1,7 @@
 ### [EXINERIS Wiki](https://github.com/Kizari/Flagrum/wiki)
 
 <details open>
-    <summary>Important Resources</summary><br/>
+    <summary><strong>Important Resources</strong></summary><br/>
 
 * [FFXV Mods and Mod Hosting](https://modworkshop.net/game/ffxv)  
 * [FFXV Tools](FFXV-Tools)  
@@ -11,7 +11,7 @@
 </details>
 
 <details open>
-    <summary>Flagrum</summary><br/>
+    <summary><strong>Flagrum</strong></summary><br/>
 
 * [Flagrum Changelog](Flagrum-Changelog)  
 * [Updating Flagrum](Updating-Flagrum)  
@@ -20,7 +20,7 @@
 </details>
 
 <details open>
-    <summary>Asset Management</summary><br/>
+    <summary><strong>Asset Management</strong></summary><br/>
 
 * [Importing Individual Models into Blender](Importing-Individual-Models-into-Blender)  
 * [Importing Environments into Blender](Environment-Exporter)  
@@ -29,7 +29,7 @@
 </details>
 
 <details>
-    <summary>Steam Workshop Mods</summary><br/>
+    <summary><strong>Steam Workshop Mods</strong></summary><br/>
 
 &nbsp;&nbsp;&nbsp;**Full Tutorials** 
 * [Creating a Weapon Mod from Start to Finish](Creating-a-Weapon-Mod)  
@@ -49,7 +49,7 @@
 </details>
 
 <details>
-    <summary>Developer Resources</summary><br/>
+    <summary><strong>Developer Resources</strong></summary><br/>
 
 * [Binary Templates](https://github.com/Kizari/FFXVTemplates)  
 * [Official Engine Documentation](Official-Documentation)  
