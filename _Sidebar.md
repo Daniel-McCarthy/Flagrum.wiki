@@ -7,7 +7,7 @@
 * [FFXV Tools](FFXV-Tools)  
 * [FFXV Game File List by Elisa](https://docs.google.com/spreadsheets/d/1V6658j_cD8xtDaJGpmyrhsrBbO0DPQ9Y7WTDULvvZBc/edit#gid=0)  
 * [FFXV Save Repository](https://steamcommunity.com/sharedfiles/filedetails/?id=2163938508)  
-<br/>
+&nbsp;
 </details>
 
 <details open>
@@ -16,7 +16,7 @@
 * [Flagrum Changelog](Flagrum-Changelog)  
 * [Updating Flagrum](Updating-Flagrum)  
 * [Using the Mod Manager](Mod-Manager)  
-<br/>
+&nbsp;
 </details>
 
 <details open>
@@ -25,7 +25,7 @@
 * [Importing Individual Models into Blender](Importing-Individual-Models-into-Blender)  
 * [Importing Environments into Blender](Environment-Exporter)  
 * [Importing Terrain into Blender](Terrain-Exporter)  
-<br/>
+&nbsp;
 </details>
 
 <details>
@@ -45,7 +45,7 @@
 &nbsp;&nbsp;&nbsp;**Documentation**
 * [Flagrum Material Catalogue](Material-Catalogue)  
 * [Vertex Weight Limitations](Vertex-Weight-Limitations)  
-<br/>
+&nbsp;
 </details>
 
 <details>
@@ -53,5 +53,5 @@
 
 * [Binary Templates](https://github.com/Kizari/FFXVTemplates)  
 * [Official Engine Documentation](Official-Documentation)  
-<br/>
+&nbsp;
 </details>
