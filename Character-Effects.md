@@ -121,7 +121,7 @@ Since the "Tops" mesh in this example is clothing, I have set this light up acco
 ![Area Light Setup](Images/CharacterEffects/area_light.jpg)
 <p><br/></p>
 
-Next, this light needs to be baked to a texture so it can be plugged into the red channel of the material. Back in the material, create a new Image Texture `Shift + A > Texture > Image Texture` and plug that into the `R` input on the `Combine RGB` node.
+Next, this light needs to be baked to a texture so it can be plugged into the the material. Back in the material, create a new Image Texture `Shift + A > Texture > Image Texture`.
 
 Now hit the `New` button on the `Image Texture` node to create a blank texture we can bake to.  
 These settings will work fine. Give it an appropriate name so you can identify it in the next step.
@@ -217,6 +217,8 @@ This one is much quicker and easier than the light bake. Make sure your material
 <p><br/></p>
 
 Your result should look similar to the `colorSet` image in the table at the start of this guide. You can view the result by changing the Viewport Shading colour to `Vertex` as shown in the image above.
+
+Now that the vertex colours have been baked to colorSet, this material is no longer needed. You may wish to keep it in-case you want to make any adjustments and rebake again later, but it is safe to delete it if you want to clean up the workspace. Alternatively, you may also want to reuse it for the other meshes, which you can do as well. You will just need to bake a new red channel and adjust the blue and green channels if required.
 <p><br/><p>
 
 ## Creating colorSet1
