@@ -28,6 +28,13 @@
 &nbsp;
 </details>
 
+<details open>
+    <summary><strong>Gameplay Mods</strong></summary><br/>
+
+* [Introduction to Script Editing](Script-Editing)  
+&nbsp;
+</details>
+
 <details>
     <summary><strong>Steam Workshop Mods</strong></summary><br/>
 
