@@ -33,6 +33,7 @@
     <summary><strong>Gameplay Mods</strong></summary><br/>
 
 * [Introduction to Script Editing](Script-Editing)  
+* [Introduction to Texture Injections](Texture-Injections)  
 &nbsp;
 </details>
 
