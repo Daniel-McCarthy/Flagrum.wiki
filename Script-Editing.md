@@ -1,3 +1,6 @@
+[このガイドの日本語版をご覧になりたい方は、こちらをクリックしてください。](exmlファイルの編集方法)  
+&nbsp;
+
 ## Table of Contents
 
 * [Requirements](#requirements)
