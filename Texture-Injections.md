@@ -22,13 +22,13 @@ This guide will make use of Flagrum's `Environment Exporter` to help you easily 
 
 ## Finding a Texture
 
-After opening up an environment within Blender: 
+After importing an environment into Blender: 
 
 1) Navigate the scene and select the object you want retextured.
 
 2) Enter the `Shading` tab from along the top of Blender. The orange nodes are the texture nodes. Find the the texture nodes you would like to edit and select the browse icon to show you where that texture is being saved on your computer. You can edit the photo with whichever editing software you prefer and reselect the edited image within blender to preview the result. 
 
-3) Lastly, we will need to reference the `Model URI` that is provided under `Item Properties` on the right side bar. The `Model URI` tells us where within the game files the model we have selected is. 
+3) Next, we will need to reference the `Model URI` that is provided under `Item Properties` on the right side bar. The `Model URI` tells us where within the game files the model we have selected is. 
 <p><br></p>
 
 ![Imgur](https://i.imgur.com/QXNlzQ8.jpg)
