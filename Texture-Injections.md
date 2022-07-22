@@ -48,19 +48,19 @@ After importing an environment into Blender:
 
 ## Applying Edits to Game
 
-5) Still in Flagrum, navigate to `Mod Manager` and select the `Create Mod` button at the top-right to open a New EARC Mod page. Select `Replace Asset` and navigate to the texture you want to replace. After selecting the texture with Flagrum you will asked to select the file you wish to replace the texture with. Select your edited image, verify the names and locations are correct in the list and you are ready to save the mod!
+5) Still in Flagrum, navigate to `Mod Manager` and select the `Create Mod` button at the top-right to open a New EARC Mod page. Select `Replace Asset` and navigate to the texture you want to replace. After selecting the texture with Flagrum you will be asked to select the file you wish to replace the texture with. Select your edited image, verify the names and locations are correct in the list and you are ready to save the mod!
 <p><br></p>
 
 ![Imgur](https://i.imgur.com/WUNi9rb.jpg)
 ## Caveats
 
 **Hi-Res Texture Packs**  
-Any mod that replaces a texture included in the optional Hi-Res Texture pack will only work on their installations that also use those files. 
+Any mod that replaces a texture included in the optional Hi-Res Texture pack will only be installable on systems that already have that pack enabled. 
 
 **Performance and LOD**  
-The game uses the lower resolution files (those without _$h) while the game boots up to increase loading speeds, it may take a few seconds for the higher resolution images to be used instead. Similarly, LOD will default to lower resolution images as well, causing modified images to pop in when approaching. To fix this, make a small file size version of any modified texture and replace those as well.  
+The game uses the lower resolution files (those without _$h) while the game boots up to increase loading speeds, it may take a few seconds for the higher resolution images to be used instead. Similarly, LOD will default to lower resolution images as well, causing modified images to pop in or out. To fix this, make a small file size version of any modified texture and replace those as well.  
 
 **Imprint or ghosting from original texture**  
-Depending the texture you are replacing, there may be other textures in the material that enhanced the original pattern on the diffuse texture you are replacing. Normal Maps and MRS textures may need to be edited as well.
+Depending the texture you are replacing, there may be other textures in the material that enhanced the original pattern on the diffuse texture you are replacing. Normal Maps and MRS textures may need to be edited as well to remove the residual shine, roughness, bumps etc....
 
 
