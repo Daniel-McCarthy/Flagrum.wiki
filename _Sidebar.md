@@ -62,5 +62,6 @@
 
 * [Binary Templates](https://github.com/Kizari/FFXVTemplates)  
 * [Official Engine Documentation](Official-Documentation)  
+* [Useful GitHub Repositories](Useful-GitHub-Repositories)
 &nbsp;
 </details>
