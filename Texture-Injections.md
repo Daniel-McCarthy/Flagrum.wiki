@@ -48,7 +48,7 @@ After importing an environment into Blender:
 
 ## Applying Edits to Game
 
-5) Still in Flagrum, navigate to `Mod Manager` and select the `Create Mod` button at the top-right to open a New EARC Mod page. Select `Replace Asset` and navigate to the texture you want to replace. After selecting the texture with Flagrum you will be asked to select the file you wish to replace the texture with. Repeat this for the lower resolution image as well. The lower resolution textures are always within the `Source Images` folder with the same name, but without the `_$h` suffix. Verify the names and locations are correct in the list, and you are ready to save the mod!
+5) Still in Flagrum, navigate to `Mod Manager` and select the `Create Mod` button at the top-right to open a New EARC Mod page. Select `Replace Asset` and navigate to the texture you want to replace. After selecting the texture with Flagrum you will be asked to select the file you wish to replace the texture with. If applicable, repeat this for the lower resolution image as well. The lower resolution textures are always within the `Source Images` folder with the same name, but without the `_$h` suffix. Verify the names and locations are correct in the list, and you are ready to save the mod!
 <p><br></p>
 
 ![Imgur](https://i.imgur.com/WUNi9rb.jpg)
