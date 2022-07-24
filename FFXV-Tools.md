@@ -27,7 +27,7 @@ A lot of them are freeware, but some require the purchase of a license or a subs
 **Dither Patch** https://github.com/drdaxxy/ffxvDitherPatch  
 <sub>Narrows the terrain dithering effect, see the link for screenshots.</sub>
 
-**XMB Tool** https://github.com/Xeeynamo/ffxv
+**XMB Tool** https://github.com/Xeeynamo/ffxv  
 <sub>Older tooling for working with aspects of the FFXV Demos</sub>
 <p><br/></p>
 
