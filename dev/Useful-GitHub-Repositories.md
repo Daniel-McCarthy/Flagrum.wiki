@@ -10,6 +10,12 @@ https://github.com/Kizari/FFXVTemplates
 Binary templates for FFXV formats. Extremely useful for making tools for any of the reversed formats.  
 &nbsp;
 
+## Luminaire
+https://github.com/youarebritish/Luminaire
+
+Luminaire is Sai's start at tooling for gameplay and level editing. It is currently not usable for any kind of modding, but has a whole host of extremely useful code. It could also be forked and continued by someone wanting to pick up where he left off.  
+&nbsp;
+
 ## Xeeynamo's FFXV Repository
 https://github.com/Xeeynamo/ffxv
 
