@@ -33,7 +33,7 @@ After importing an environment into Blender:
 
 ![Imgur](https://i.imgur.com/QXNlzQ8.jpg)
 
-**NOTE: Certain objects will will require editing the MRS and Normal Map textures in addition to the Diffuse**
+**NOTE: Certain objects will require editing the MRS and Normal Map textures in addition to the Diffuse**
 <p><br></p>
 
 ## In-Game Location
