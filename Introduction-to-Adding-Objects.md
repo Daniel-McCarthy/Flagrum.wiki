@@ -36,12 +36,12 @@ After deciding on what model you want to add to the game:
 
 ![Imgur](https://i.imgur.com/QXUU9DB.jpg)
 
-**NOTE: When a structure is collection of models instead of just one, you can reference the entire collection instead of each individual model**
+**NOTE: When a structure is a collection of models instead of just one, you can reference the entire collection instead of each individual model**
 <p><br></p>
 
 ## Calculating Location
 
-4) It is recommended when adding an object, to find an environment that already load objects in the same area. This will help ensure the models you are adding load when expected, as well as prevents the game from loading the models unnecessarily. It is suggested, but not required to also use the same script you are editing as the environment you import into Blender to save yourself some math. 
+4) It is recommended when adding an object, to find an environment that already loads objects into the same area. This will help ensure the models you are adding load when expected, as well as prevents the game from loading the models unnecessarily. It is suggested, but not required to also use the same script you are editing as the environment you import into Blender to save yourself some math. 
 
 5) In this example, we have exported `map_ld_gq_a_env`. By exporting and editing the same file, all transforms will be identical in game as they are in Blender. If we had exported either `area_leide` or `group_galdin` however, we would need to find any transforms applied between the exported script and the edited script. In this case, we would have to adjust position by `[-2842,0,2651]`.
 
@@ -63,7 +63,7 @@ After deciding on what model you want to add to the game:
 
 8)  Open back up the script you are adding to, in this example `map_ld_gq_a_env.ebex`, and transfer the `EntityPackageReference` we got from our source script. 
 
-9) We need an unused `objectIndex` number that our models can use. For us, the first free index is `objectIndex="98"`. As discussed in [Introduction to Script Editing](Script-Editing), we will also adjust the `ownerPath`, `path`, `ownerIndex`, and `owner` to align with the container that will reference our model. And we can leave `type`, `name` and `original_type` the same, though as long as `name` matches the reference name, that can also be changed if desired. In this example, we will add a reference to our model to `objectIndex="0"`. Since most of the models in this script do the same, we can refer to similar objects in the script to see how they are formatted if we are ever uncertain about declaring an object's attributes. 
+9) We need an unused `objectIndex` number that our models can use. For us, the first free index is `objectIndex="98"`. As discussed in [Introduction to Script Editing](Script-Editing), we will also adjust the `ownerPath`, `path`, `ownerIndex`, and `owner` to align with the container that will reference our model. And we can leave `type`, `name` and `original_type` the same, though as long as `name` matches the reference name, that can also be changed if desired. In this example, we will add a reference to our model in `objectIndex="0"`. Since most of the models in this script do the same, we can refer to similar objects in the script to see how they are formatted if we are ever uncertain about declaring an object's attributes. 
 
 Original
 ```
@@ -73,9 +73,9 @@ Adjusted
 ```
 <object objectIndex="98" ownerPath="entities_" checked="True" type="SQEX.Ebony.Framework.Entity.EntityPackageReference" path="entities_.d17_mgm" name="d17_mgm" ownerIndex="0" owner="" original_type="Black.Entity.Prefab.Prefab">
 ```
-10) Similarly, we will need to adjust the position of the model with the new position we found in blender. The position in the original file was `[55.87231,-281.8423,-65.15832,1]`. In Blender, the position was `X="-200"`, `Y="-457.76758"` and `Z="-40"`. As discussed in `Step 6`, the Blender coordinates when being used for the game will need to be written out as `<position_ type="float4">-200,-40,457.76758,1</position_>`, once again noting the Y and Z values are swapped, and the value of Y became positive.
+10) Similarly, we will need to adjust the position of the model with the new position we found in blender. The position in the original file was `[55.87231,-281.8423,-65.15832,1]`. In Blender, we wanted to change the position to `X="-200"`, `Y="-457.76758"` and `Z="-40"`. As discussed in `Step 6`, the Blender coordinates when being used for the game will need to be written out as `<position_ type="float4">-200,-40,457.76758,1</position_>`, once again noting the Y and Z values are swapped, and the value of Y became positive.
 
-11) The last edit we need is to add a new line back in `objectIndex="0"` referencing your new object's index number and path. Without this, our new object will be ignored by the game. Save your file and time to test it in game. 
+11) The last edit we need is to add a new line back in `objectIndex="0"` referencing your new object's index number and path. Without this, our new object will be ignored by the game. Save your file, and open up Flagrum. 
 ![Imgur](https://i.imgur.com/KDRMgEY.jpg)
 
 **Note: All objects need to be referenced in a container with the correct index numbers and paths.**
@@ -84,7 +84,7 @@ Adjusted
 
 ## Applying Edits to Game
 
-12) Finally, open Flagrum, navigate to `Mod Manager` and select the `Create Mod` button at the top-right to open a `New EARC Mod` page. Select `Replace Asset` and navigate to the environment script you edited. Select the new version, and you are ready to save the mod!
+12) Finally, open Flagrum and navigate to `Mod Manager`. Select the `Create Mod` button at the top-right to open a `New EARC Mod` page and select `Replace Asset`. Navigate to the environment script you edited, select the new version, and you are ready to save the mod! 
 <p><br></p>
 
 ![Imgur](https://i.imgur.com/iCzGbmm.png)
