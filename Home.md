@@ -43,5 +43,4 @@ If you get stuck, we are more than happy to provide assistance over at the <a hr
 ---
 <p>&nbsp;</p>
 
-<h3 align="center">Contributing to this Wiki</h3><br/>
-<p align="center">If you would like to contribute an article to this Wiki or issue a correction, please contact Kizari#0755 on Discord.</p>
+<p align="center"><strong>If you would like to contribute an article to this Wiki or issue a correction, please contact Kizari#0755 on Discord.</strong></p>
