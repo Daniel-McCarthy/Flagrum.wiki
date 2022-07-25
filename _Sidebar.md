@@ -34,6 +34,7 @@
 
 * [Introduction to Script Editing](Script-Editing)  
 * [Introduction to Texture Injections](Texture-Injections)  
+* [Introduction to Adding Objects](Introduction-to-Adding-Objects)
 &nbsp;
 </details>
 
