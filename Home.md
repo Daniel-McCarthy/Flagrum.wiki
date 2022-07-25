@@ -12,19 +12,19 @@ We regularly update this Wiki with more information, so please check back from t
 
 <table>
     <tr>
-        <td width="298" style="text-align:center">
+        <td width="298" align="center">
             <h3>Asset Management</h3>
             This covers exporting game assets from XV including models, textures, environments, terrains, and more.<br/><br/>
             <a href="https://github.com/Kizari/Flagrum/wiki/Importing-Individual-Models-into-Blender">Recommended beginner guide</a><br/>
             &nbsp;
         </td>
-        <td width="298" style="text-align:center">
+        <td width="298" align="center">
             <h3>Gameplay Mods</h3>
             Options here are currently limited, but these cover all manner of mods not covered by Steam Workshop mods.<br/><br/>
             <a href="https://github.com/Kizari/Flagrum/wiki/Script-Editing">Recommended beginner guide</a><br/>
             &nbsp;
         </td>
-        <td width="298" style="text-align:center">
+        <td width="298" align="center">
             <h3>Steam Workshop Mods</h3>
             These cover outfits, weapons, and some model replacements. These mods are the most beginner friendly.<br/><br/>
             <a href="https://github.com/Kizari/Flagrum/wiki/Creating-An-Outfit-Mod">Recommended beginner guide</a><br/>
@@ -33,9 +33,6 @@ We regularly update this Wiki with more information, so please check back from t
     </tr>
 </table>
 <p>&nbsp;</p>
-
-Above are some of the key functions of Flagrum. Make sure to check out the side bar as well for many more useful resources.  
-&nbsp;
 
 ---
 
