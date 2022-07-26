@@ -75,7 +75,11 @@ Adjusted
 ```
 10) Similarly, we will need to adjust the position of the model with the new position we found in blender. The position in the original file was `[55.87231,-281.8423,-65.15832,1]`. In Blender, we wanted to change the position to `X="-200"`, `Y="-457.76758"` and `Z="-40"`. As discussed in `Step 6`, the Blender coordinates when being used for the game will need to be written out as `<position_ type="float4">-200,-40,457.76758,1</position_>`, once again noting the Y and Z values are swapped, and the value of Y became positive.
 
-11) The last edit we need is to add a new line back in `objectIndex="0"` referencing your new object's index number and path. Without this, our new object will be ignored by the game. Save your file, and open up Flagrum. 
+11) The game frequently uses relative paths i.e(../../environment/) when referencing data outside of the script. Though in this case the relative path would still work for us, changing the path to its absolute path will ensure the game references the correct set of data. 
+```
+<sourcePath_ type="string">environment/dungeon/d17/prefab/d17_mgm.prefab</sourcePath_>
+```
+12) The last edit we need is to add a new line back in `objectIndex="0"` referencing your new object's index number and path. Without this, our new object will be ignored by the game. Save your file, and open up Flagrum. 
 ![Imgur](https://i.imgur.com/KDRMgEY.jpg)
 
 **Note: All objects need to be referenced in a container with the correct index numbers and paths.**
@@ -84,7 +88,7 @@ Adjusted
 
 ## Applying Edits to Game
 
-12) Finally, open Flagrum and navigate to `Mod Manager`. Select the `Create Mod` button at the top-right to open a `New EARC Mod` page and select `Replace Asset`. Navigate to the environment script you edited, select the new version, and you are ready to save the mod! 
+13) Finally, open Flagrum and navigate to `Mod Manager`. Select the `Create Mod` button at the top-right to open a `New EARC Mod` page and select `Replace Asset`. Navigate to the environment script you edited, select the new version, and you are ready to save the mod! 
 <p><br></p>
 
 ![Imgur](https://i.imgur.com/iCzGbmm.png)
