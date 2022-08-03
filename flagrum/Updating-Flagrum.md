@@ -1,3 +1,6 @@
+[日本語でご覧になる場合はこちらをクリックしてください。](Updating-Flagrum-JP)  
+&nbsp;
+
 ## Warning
 **It is recommended that you do not redownload the newer version, as installing a new copy of Flagrum will delete your existing files, and therefore your user data such as Mod Manager mods, file index, and settings.**
 <p><br/></p>
