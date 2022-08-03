@@ -11,5 +11,3 @@
 ### Changed
 * Displacement Only setting for cycles is now active by default on the experimental terrain shader
 </details>
-
-フラーグルムチェンジログ
