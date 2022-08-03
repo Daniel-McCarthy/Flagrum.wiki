@@ -13,10 +13,11 @@
 
 <details open>
     <summary><strong>Flagrum</strong></summary><br/>
-
-* [Flagrum Changelog](Flagrum-Changelog)  
+ 
 * [Updating Flagrum](Updating-Flagrum)  
-* [Using the Mod Manager](Mod-Manager)  
+* [Using the Mod Manager](Mod-Manager)
+* [Flagrum Changelog](Flagrum-Changelog)
+* [Flagrum Blender Addon Changelog](Flagrum-Blender-Addon-Changelog)  
 &nbsp;
 </details>
 
