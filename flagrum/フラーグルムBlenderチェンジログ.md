@@ -1,4 +1,4 @@
-[Click here to view in English](Flagrum-Blender-Changelog)
+[Click here to view in English](Flagrum-Blender-Addon-Changelog)
 
 <details open>
     <summary><h2>バージョン 1.2.3 (2022-08-03)</h2></summary>
