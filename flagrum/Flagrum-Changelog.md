@@ -1,8 +1,7 @@
-[日本語でご覧になる場合はこちらをクリックしてください。](Flagrum-Changelog-JP)  
-&nbsp;
+[日本語でご覧になる場合はこちらをクリックしてください。](Flagrum-Changelog-JP)
 
 <details open>
-    <summary><font size="5"><strong>&nbsp;Version 1.2.3 (2022-06-13)</strong></font></summary>
+    <summary><h2>Version 1.2.3 (2022-06-13)</h2></summary>
 
 ### Added
 * Additional information has been added to legacy mod installation errors to help understand why the mod will not install
