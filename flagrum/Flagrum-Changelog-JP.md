@@ -1,8 +1,7 @@
-[Click here to view in English](Flagrum-Changelog)  
-&nbsp;
+[Click here to view in English](Flagrum-Changelog)
 
 <details open>
-    <summary><font size="5"><strong>&nbsp;バージョン 1.2.3 (2022-06-13)</strong></font></summary>
+    <summary><h2>&nbsp;バージョン 1.2.3 (2022-06-13)</h2></summary>
 
 ### 追加されました
 * フラーグルム以外のMODのインストールエラーに、MODがインストールされない理由を理解するための追加情報を追加しました。
