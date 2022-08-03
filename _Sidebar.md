@@ -1,4 +1,4 @@
-### [EXINERIS Wiki](https://github.com/Kizari/Flagrum/wiki)
+### [EXINERIS Wiki](https://github.com/Kizari/Flagrum/wiki) ([日本語での表示](サイドバー))
 
 <details open>
     <summary><strong>Important Resources</strong></summary><br/>
@@ -13,7 +13,7 @@
 
 <details open>
     <summary><strong>Flagrum</strong></summary><br/>
- 
+
 * [Updating Flagrum](Updating-Flagrum)  
 * [Using the Mod Manager](Mod-Manager)
 * [Flagrum Changelog](Flagrum-Changelog)
