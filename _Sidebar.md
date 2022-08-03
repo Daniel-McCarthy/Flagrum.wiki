@@ -36,7 +36,7 @@
 * [Introduction to Script Editing](Script-Editing)
 
 &nbsp;&nbsp;&nbsp;**Preliminary Level Editing** 
-* [Creating New Game Objects from Existing Ones](Introduction-to-Adding-Objects)
+* [Creating Game Objects from Existing Ones](Introduction-to-Adding-Objects)
 * [Texture Replacements](Texture-Injections)  
 &nbsp;
 </details>
@@ -73,7 +73,7 @@
 <details>
     <summary><strong>Modding Blogs</strong></summary><br/>
 
-* [HAL's FFXV Blog](http://hal51.click/ff15)  
-* [Nsept's FFXV Blog](https://ff15nsept.blog.fc2.com/)  
+* [HAL's FFXV Blog (Japanese Only)](http://hal51.click/ff15)  
+* [Nsept's FFXV Blog (Japanese Only)](https://ff15nsept.blog.fc2.com/)  
 &nbsp;
 </details>
