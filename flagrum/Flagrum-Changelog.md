@@ -1,4 +1,8 @@
-## Version 1.2.3 (2022-06-13)
+[日本語でご覧になる場合はこちらをクリックしてください。](Flagrum-Changelog-JP)  
+&nbsp;
+
+<details open>
+    <summary><font size="5"><strong>&nbsp;Version 1.2.3 (2022-06-13)</strong></font></summary>
 
 ### Added
 * Additional information has been added to legacy mod installation errors to help understand why the mod will not install
@@ -13,3 +17,5 @@
 * Mods with "Remove" instructions can now be exported successfully
 * Installing legacy mods with multiple conflicts will no longer crash Flagrum
 * Warning text that appears when mods are enabled on the "Rebuild File Index" dialog is no longer truncated
+</details>
+
