@@ -68,6 +68,7 @@
 * [Binary Templates](https://github.com/Kizari/FFXVTemplates)  
 * [Official Engine Documentation](Official-Documentation)  
 * [Useful GitHub Repositories](Useful-GitHub-Repositories)  
+* [List of Known FixIDs](https://docs.google.com/spreadsheets/d/1ld6OhkpuSgV5XqIYW1EVKND9ZyvN4g5XW4_h4V_dmSU/edit?usp=sharing)  
 &nbsp;
 </details>
 
