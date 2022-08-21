@@ -15,7 +15,8 @@
     <summary><strong>Flagrum</strong></summary><br/>
 
 * [Updating Flagrum](Updating-Flagrum)  
-* [Using the Mod Manager](Mod-Manager)
+* [Using the Mod Manager](Using-the-Mod-Manager)
+* [Making Mods with the Mod Manager](Making-Mods-with-the-Mod-Manager)
 * [Flagrum Changelog](Flagrum-Changelog)
 * [Flagrum Blender Addon Changelog](Flagrum-Blender-Addon-Changelog)  
 &nbsp;
