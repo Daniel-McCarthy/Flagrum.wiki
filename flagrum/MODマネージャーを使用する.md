@@ -3,7 +3,7 @@
 
 <h3 align="center">警告</h3>
 <p align="center">
-<strong>本書の<a href="重要な準備">重要な準備</a>の項をよく読んで、MODが期待通りに動作することを確認してください。</strong>
+<strong>本書の<a href="#重要な準備">重要な準備</a>の項をよく読んで、MODが期待通りに動作することを確認してください。</strong>
 </p>  
 &nbsp;
 
