@@ -41,13 +41,13 @@
 &nbsp;
 1. フラーグルムに既にMODがインストールされている場合、まずそれらを無効にしなければ、ゲームファイルの検証後にフラーグルムが既にそれらが適用されていると判断してしまい、問題が発生します。MODマネージャーで「Active Mods」タブを選択し、表示されるMODカードのチェックを外すことで可能です。これが正しく行われると、「No active EARC mods to show」と表示されます。
 
-![Disable Mods](../Images/ModManager/no_active_earcs.jpg)
+![Disable Mods](Images/ModManager/no_active_earcs.jpg)
 
 2. Steamライブラリで「FINAL FANTASY XV WINDOWS EDITION」を右クリックし、「プロパテイ... 」をクリックします。
 
 3. 表示されたウィンドウで、「ローカルファイル」タブをクリックし、「ゲームファイルの整合性を検証」をクリックします。
 
-![FF15 Verify](../Images/ModManager/verify_files_jp.jpg)
+![FF15 Verify](Images/ModManager/verify_files_jp.jpg)
 
 この処理には数分かかり、低速のインターネット接続環境ではさらに時間がかかる場合があります。自動的に完了しますので、完了すれば、ファイルは元の状態に戻っています。
 
@@ -55,11 +55,11 @@
 
 1. 「Asset Explorer」を開き、歯車のアイコンをクリックします。
 
-![Asset Explorer](../Images/ModManager/cog_button.jpg)
+![Asset Explorer](Images/ModManager/cog_button.jpg)
 
 2. 「Regenerate Index」ボタンをクリックします。
 
-![Regnerate Index](../Images/ModManager/regenerate_index.jpg)
+![Regnerate Index](Images/ModManager/regenerate_index.jpg)
 
 3. 処理が完了するまで数分待ちます。しばらくしても処理が完了しない場合は、UIが正しく更新されていない可能性がありますので、左メニューの他のタブに切り替えてください。  
 &nbsp;

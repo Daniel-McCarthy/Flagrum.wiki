@@ -41,15 +41,15 @@ The easiest way to restore the original game files is to use Steam's "Verify Int
 &nbsp;
 1. If you already have any mods installed in Flagrum, you must first disable them or they will cause problems after verifying the game files as Flagrum will think they are already applied to the game. You can do this by going to the Mod Manager, selecting the "Active Mods" tab, and unchecking the checkbox on any mod cards that appear there. It will say "No active EARC mods to show" when this is done correctly.
 
-![Disable Mods](../Images/ModManager/no_active_earcs.jpg)
+![Disable Mods](Images/ModManager/no_active_earcs.jpg)
 
 2. Go to your Steam Library and right-click FINAL FANTASY XV WINDOWS EDITION—then click "Properties..."
 
-![FF15 Properties](../Images/ModManager/steam_properties.jpg)
+![FF15 Properties](Images/ModManager/steam_properties.jpg)
 
 3. From the window that appears, click the "Local Files" tab and then click "Verify Integrity of Game Files."
 
-![FF15 Verify](../Images/ModManager/verify_files.jpg)
+![FF15 Verify](Images/ModManager/verify_files.jpg)
 
 This process will take several minutes, and may take longer on slower internet connections. It will complete automatically, so once it is done, your files are back to their original state.
 
@@ -57,11 +57,11 @@ If you had already installed Flagrum before restoring your game files, you shoul
 
 1. Go to the "Asset Explorer" and click the Cog icon.
 
-![Asset Explorer](../Images/ModManager/cog_button.jpg)
+![Asset Explorer](Images/ModManager/cog_button.jpg)
 
 2. Click the "Regenerate Index" button.
 
-![Regnerate Index](../Images/ModManager/regenerate_index.jpg)
+![Regnerate Index](Images/ModManager/regenerate_index.jpg)
 
 3. Wait two minutes or so while the process completes. If the process has not completed after a while, switch to another tab on the left-menu as the UI may not have updated correctly.  
 &nbsp;
