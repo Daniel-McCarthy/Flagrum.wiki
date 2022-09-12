@@ -1,6 +1,18 @@
 [日本語でご覧になる場合はこちらをクリックしてください。](フラーグルムチェンジログ)
 
 <details open>
+    <summary><h2>Version 1.2.6 (2022-09-13)</h2></summary>
+
+### Added
+* 3D models can now be previewed in the asset explorer
+
+### Removed
+* The old gmdl.gfxbin preview information has been removed in favour of the 3D viewer
+
+&nbsp;
+</details>
+
+<details>
     <summary><h2>Version 1.2.5 (2022-09-10)</h2></summary>
 
 ### Added
