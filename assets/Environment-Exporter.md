@@ -66,7 +66,7 @@ Blender may really struggle with some of the larger environments, especially if 
 Unfortunately there is an issue with Blender 3.1 where some objects in an environment will have broken shading. If this is an issue for you, you will need to use Blender 3.0 instead.
 
 **Terrain**  
-While terrain features such as cliffs and rocks may appear in the environments, the terrain itself is not part of these files and is handled by a different system. See the tutorial for [importing terrain into Blender.](https://github.com/Kizari/Flagrum/wiki/Terrain-Exporter). 
+While terrain features such as cliffs and rocks may appear in the environments, the terrain itself is not part of these files and is handled by a different system. See the tutorial for [importing terrain into Blender](https://github.com/Kizari/Flagrum/wiki/Terrain-Exporter). 
 
 **Floating Entities**  
 You may find random objects floating around the scene. This is simply how those objects are positioned in the ebex files. One such reason this may occur is because certain entities are loaded off-screen and later moved into position by the game when required. You will need to either move these objects where you want them, or remove them if they are unwanted.
