@@ -1,5 +1,3 @@
-Huge thanks to **Impatient Traveler** for all the information contained within this guide.
-<p><br/></p>
 
 ---
 <p align="center">
@@ -12,7 +10,8 @@ If you have not yet got a model prepared, please refer to <a href="Creating-an-O
 <p><br/></p>
 
 **WARNING: There have been bugs noted with baking to vertex colours in Blender 3.2.  
-It is currently recommended to work in Blender 3.0 until such a time as these issues are resolved.**
+It is currently recommended to work in Blender 3.0 until such a time as these issues are resolved.  
+We are unsure if this has been resolved in Blender 3.3 at this stage.**
 <p><br/></p>
 
 ## Table of Contents
@@ -21,7 +20,7 @@ It is currently recommended to work in Blender 3.0 until such a time as these is
 * [Creating colorSet](#creating-colorset)
 * [Creating colorSet1](#creating-colorset1)
 * [Creating colorSet2](#creating-colorset2)
-* [Conclusion](#conclusion)
+* [Testing Character Effects](#testing-character-effects)
 <p><br/><p>
 
 ## Introduction
@@ -53,13 +52,17 @@ Vertex colours are RGB values associated with a particular vertex on a model. Th
         <tr>
             <td><img src="https://camo.githubusercontent.com/53a8dc81ae43d4a9fd9cb988d8971625dcc649cc0f6d654748e6af4585222dd1/68747470733a2f2f692e696d6775722e636f6d2f684e32653458552e6a7067"/></td>
             <td>
-                This layer controls normal map strength based on bone deformations. We do not currently know much about this layer and it doesn't appear to make much difference if it is excluded, so this is generally filled black for custom models.
+                This layer is responsible for blood and bruising. Each channel masks a separate texture,
+                and the textures are different for clothing than they are for skin.
+                This effect is very subtle.
             </td>
         </tr>
         <tr>
             <td><img src="https://camo.githubusercontent.com/b0a6edb32290ac35cf7a200e8df2383c2e4319a4744ad30b0ed21b04bae8956e/68747470733a2f2f692e696d6775722e636f6d2f70464b31354c332e6a7067"/></td>
             <td>
-                This layer contains baked Ambient Occlusion (AO) information. This information is in addition to the AO textures of the model and will only be present during certain times (such as snapshots) where it adds extra depth to the shading.
+                This layer contains baked Ambient Occlusion (AO) information for jackets. The reason this is
+                separate to the AO texture is so that the shadows can be removed when the jacket is removed.
+                However, Workshop mods do not support removable jackets, so this layer is not applicable.
             </td>
         </tr>
     </tbody>
@@ -223,7 +226,13 @@ Now that the vertex colours have been baked to colorSet, this material is no lon
 
 ## Creating colorSet1
 
-As noted in the colorSet table, not much is known about how the vertex colours for this layer are generated from the rigging information. Since there doesn't appear to be a discernable difference in-game if this layer is omitted, we simply fill it black so it is ignored. This layer must exist in your Blend file to preserve the order of the vertex colour layers, so do **not** skip this step unless you plan to also leave out colorSet2.
+As noted in the colorSet table, this layer is responsible for blood and bruising. Each channel (RGB) masks a different texture. This layer is especially strange, because it doesn't really behave how you would expect. Not only is the effect subtle, but only the texture that the red channel masks ever appears noticeably visible in-game under normal conditions.
+
+There are many ways to handle this layer. Filling the whole channel white produces a decent result, where damage will appear in various places all over the model when the character is hurt. A noise texture could also be used (much like the blue/dirt layer in colorSet) and plugged into the red channel to produce a more varied effect. You could also manually paint parts of the model red in Vertex Paint mode if you only want blood to appear in certain places.
+
+Whichever you choose, there is no need to be too pedantic with how you approach it as the effect is barely noticeable anyway.
+
+For this example, the layer will be filled white to add all damage types over the whole model.
 
 Switch to colorSet1 by selecting it in the `Object Data Properties` tab.
 <p><br/></p>
@@ -231,19 +240,35 @@ Switch to colorSet1 by selecting it in the `Object Data Properties` tab.
 ![Switch to colorSet1](Images/CharacterEffects/select_colorSet1.jpg)
 <p><br/></p>
 
-Switch to `Vertex Paint` mode and select a black brush with a strength of 1.
+Switch to `Vertex Paint` mode and select a white brush with a strength of 1.
 <p><br/></p>
 
 ![Vertex Paint](Images/CharacterEffects/vertex_paint.jpg)
 <p><br/></p>
 
-Hit `Shift + K` to fill this layer with black. This layer is now complete.
+Hit `Shift + K` to fill this layer with white. This layer is now complete.
 <p><br/></p>
 
 ![colorSet1 Result](Images/CharacterEffects/colorSet1_result.jpg)
 <p><br/><p>
 
 ## Creating colorSet2
+
+As noted in the colorSet table, this layer is pointless for Workshop mods as they don't support removable jackets.
+
+You have two options here:
+
+1. Omit this layer entirely—just delete it and Flagrum will automatically assume a white layer
+2. Fill the layer white—if you want this layer here in your Blend file, then you will need to fill it white. The process is exactly the same as demonstrated in [Creating colorSet1](#creating-colorset1).
+
+The reason this layer is filled white is to ensure no extra shadows are cast on the model by this feature. All shadows should be handled by the AO texture instead.  
+&nbsp;
+
+*The steps in the collapsed section below show how you can bake shadows to this layer. There is no purpose to doing this for Workshop mods, however, the steps are documented here for anyone who may want to use this with non-Workshop outfit mods.*
+
+<details>
+    <summary>Baking an AO vertex colour layer</summary>
+&nbsp;  
 
 This layer is simply an additional Ambient Occlusion (AO) bake. Thankfully, this is very simple.
 
@@ -263,8 +288,9 @@ Hit `Bake` and then this layer is done. It should mostly just look grey with som
 <p><br/></p>
 
 ![colorSet2 Result](Images/CharacterEffects/colorSet2_result.jpg)
+</details>
 <p><br/></p>
 
-## Conclusion
+## Testing Character Effects
 
-With the three vertex colour layers successfully created and present for each mesh in your model, the character effects are now ready to be exported with the rest of your model when it is complete.
+With the three vertex colour layers successfully created and present for each mesh in your model, the character effects are now ready to be exported with the rest of your model when it is complete. You will need to finish the mod and get it in-game before you can test the character effects. When you are ready to test, [this brilliant mod by Rinual](https://modworkshop.net/mod/39451) allows you to easily trigger character effects so you can see the results of your work. Simply follow the instructions in the mod listing. It does not include magic damage effects, as these can simply be triggered by throwing a magic spell somewhere that will hit the character you are testing.
