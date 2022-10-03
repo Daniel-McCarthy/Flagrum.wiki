@@ -95,10 +95,14 @@ Adjusted
 ## Caveats
 
 **Transforms**  
-Some models have transforms such as position, rotation and scale declared in multiple places. If you are referencing a .prefab for example, verify the prefab sets the position to `[0,0,0,1]`, or adjust your coordinates accordingly. Rotational transforms may also produce different results than intended, even if no additional transforms are declared. If that is the case, you may need to manually adjust rotations to get the desired angle. 
+Some models have transforms such as position, rotation and scale declared in multiple places. If you are referencing a .prefab for example, verify the prefab sets the position to `[0,0,0,1]`, or adjust your coordinates accordingly. Rotational transforms may occasionally produce different results than intended, even if no additional transforms are declared. If that is the case, you may need to manually adjust rotations to get the desired angle. 
+
+**Note: When comparing locations from a top-level environment like `area_duscae` to a environment that is transformed multiple times, it may be helpful to set up an excel sheet if you intend to be placing more than a couple objects in this manner. You can setup the excel sheet to both convert to and from game positions and blender positions. 
+
+![Imgur](https://i.imgur.com/LxbBH6t.png)
 
 **Static and Skeletal Model Entities**  
-Though the same principles can be used for most object types, this guide was designed for basic Static and Skeletal Model Entities, as well as environment scripts that reference them. You can extrapolate by observing how other object types are referenced and expand the scope to include those objects as well. 
+Though the same principles can be used for most object types, this guide was designed for basic Static and Skeletal Model Entities, as well as environment scripts that reference them. You can extrapolate by observing how other object types are referenced and expand the scope to include those objects as well. For example, item locations, enemy spawn boundaries, climate boxes, safe areas etc...   
 
 **Location Accuracy**  
 Blender will sometimes display rounded location values to the nearest centimeter, you can usually click within the location field within to expand and view the full location.
