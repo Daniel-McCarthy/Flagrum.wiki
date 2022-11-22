@@ -1,7 +1,7 @@
 [日本語でご覧になる場合はこちらをクリックしてください。](フラーグルムチェンジログ)
 
 <details open>
-    <summary><h2>Version 1.3.0 (2022-12-01)</h2></summary>
+    <summary><h2>Version 1.3.0 (2022-11-22)</h2></summary>
 
 ### Added
 * Added Chinese language support (huge thanks to Chisa for providing the translations)
