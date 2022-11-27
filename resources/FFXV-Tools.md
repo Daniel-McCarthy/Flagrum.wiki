@@ -15,7 +15,7 @@ A lot of them are freeware, but some require the purchase of a license or a subs
 **FFXV Ansel Block Remover:** http://www.skacikpl.pl/projects#FFXVABR  
 <sub>Allows NVIDIA Ansel to be activated in places it normally can't be.</sub>
 
-**Prompty Snapshot Extractor:**	http://www.skacikpl.pl/projects#PROMPTY  
+**Narod's FFXV Screenshot Grabber:**	https://github.com/NarodGaming/ffxv-screenshot-grabber  
 <sub>Used for pulling snapshots out of your save files so they can be used elsewhere.</sub>
 
 **AudioMog** https://github.com/Yoraiz0r/AudioMog/releases/latest  
