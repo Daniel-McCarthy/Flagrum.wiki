@@ -1,7 +1,8 @@
 The following list is an overview of useful applications for interacting with Final Fantasy XV.  
 A lot of them are freeware, but some require the purchase of a license or a subscription: 
 
-## Tools for FFXV
+<details open>
+<summary><h3>FFXV Specific Tools</h3></summary>
 
 **Flagrum:** https://github.com/Kizari/Flagrum/releases/latest  
 <sub>An all-in-one tool suite for FFXV. Includes incredibly specialised tools for importing/exporting assets, creating/managing mods, and much more.</sub>
@@ -15,7 +16,7 @@ A lot of them are freeware, but some require the purchase of a license or a subs
 **FFXV Ansel Block Remover:** http://www.skacikpl.pl/projects#FFXVABR  
 <sub>Allows NVIDIA Ansel to be activated in places it normally can't be.</sub>
 
-**Narod's FFXV Screenshot Grabber:**	https://github.com/NarodGaming/ffxv-screenshot-grabber  
+**Narod's FFXV Screenshot Grabber:** https://github.com/NarodGaming/ffxv-screenshot-grabber  
 <sub>Used for pulling snapshots out of your save files so they can be used elsewhere.</sub>
 
 **AudioMog** https://github.com/Yoraiz0r/AudioMog/releases/latest  
@@ -29,9 +30,11 @@ A lot of them are freeware, but some require the purchase of a license or a subs
 
 **XMB Tool** https://github.com/Xeeynamo/ffxv  
 <sub>Older tooling for working with aspects of the FFXV Demos</sub>
-<p><br/></p>
+</details>
 
-## Tools for 3D
+
+<details>
+<summary><h3>Tools for 3D</h3></summary>
 
 **Blender:** https://www.blender.org  
 <sub>Free software. 3.0+ required for Flagrum. This is our main 3D tool for modding purposes.</sub>
@@ -41,33 +44,41 @@ A lot of them are freeware, but some require the purchase of a license or a subs
 
 **Substance Painter:** https://www.adobe.com/products/substance3d-painter.html  
 <sub>Paid software. Industry standard for creating textures for 3D models.</sub>
-<p><br/></p>
+</details>
 
-## Tools for Graphic & Textures
+
+<details>
+<summary><h3>Tools for Graphics & Textures</h3></summary>
 
 **Adobe Photoshop:** https://www.adobe.com/products/photoshop.html  
 <sub>Paid software. Most of us use this for editing XV textures.</sub>
 
 **GIMP:** https://www.gimp.org/  
 <sub>Free software. Quite janky to use, but doesn't cost.</sub>
-<p><br/></p>
+</details>
 
-## Tools for Audio
+
+<details>
+<summary><h3>Tools for Audio</h3></summary>
 
 **Foobar2000:**	https://www.foobar2000.org/download  
 <sub>Used to play the audio files from the game. Requires the plugin below.</sub>
 
 **Foobar Plugin:** https://www.foobar2000.org/components/view/foo_gep  
 <sub>Enables Foobar2000 to play the SAB format the game uses.</sub>
-<p><br/></p>
+</details>
 
-## Tools for Video
+
+<details>
+<summary><h3>Tools for Video</h3></summary>
 
 **RAD Video Tools:** http://www.radgametools.com/binkhlp2.htm  
 <sub>Used to play the video files from the game.</sub>
-<p><br/></p>
+</details>
 
-## Tools for Developers
+
+<details>
+<summary><h3>Tools for Developers</h3></summary>
 
 **010 Editor:** https://www.sweetscape.com/010editor  
 <sub>Paid software. Hex editor with powerful templating capabilities. Required to use the FFXV binary templates.</sub>
@@ -80,9 +91,11 @@ A lot of them are freeware, but some require the purchase of a license or a subs
 
 **Notepad++:** https://notepad-plus-plus.org  
 <sub>Fantastic free powerful text editor for things such as XML editing, regex replacements, file comparisons, etc.</sub>
-<p><br/></p>
+</details>
 
-## Outdated Tools
+
+<details>
+<summary><h3>Outdated Tools</h3></summary>
 
 **EbexTool by Sai:** https://drive.google.com/file/d/1TJ0gwQ2rwMoAlABV_sy91vbGD0vz8zOa/view  
 <sub>Succeeded by Flagrum. Converts EXML (XMB2) files to XML by dropping them on the EXE. Useful for files that are not packed into the release game.</sub>
@@ -107,3 +120,7 @@ A lot of them are freeware, but some require the purchase of a license or a subs
 
 **Hammerhead EARC Archive:** https://forum.xentax.com/viewtopic.php?f=10&t=17795  
 <sub>Succeeded by Scout, and later Flagrum.</sub>
+
+**Prompty Snapshot Extractor:**	http://www.skacikpl.pl/projects#PROMPTY  
+<sub>Succeeded by Narod's FFXV Screenshot Grabber which offers more functionality.</sub>
+</details>
