@@ -1,7 +1,7 @@
 [日本語でご覧になる場合はこちらをクリックしてください。](フラーグルムチェンジログ)
 
 <details open>
-    <summary><h2>Version 1.3.1 (2022-12-02)</h2></summary>
+    <summary><h2>Version 1.3.1 and 1.3.2 (2022-12-02)</h2></summary>
 
 ### Added
 * Flagrum now supports mods that target 4K DLC files even if the user does not have this DLC installed
