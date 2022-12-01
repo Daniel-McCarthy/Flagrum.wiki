@@ -3,7 +3,19 @@
 <details open>
     <summary><h2>Version 1.3.1 (2022-12-02)</h2></summary>
 
-The changelog for 1.3.1 will be updated shortly. Please check back soon.
+### Added
+* Flagrum now supports mods that target 4K DLC files even if the user does not have this DLC installed
+
+### Changed
+* Flagrum now uses much less memory when converting images and building mods, this should make certain actions quicker and more stable
+
+### Fixed
+* Flagrum no longer crashes when exporting certain models with dependencies
+* The Mod README UI no longer deforms strangely when long lines of text are added
+* Flagrum no longer crashes occasionally when building Steam Workshop mods
+* Flagrum no longer crashes occasionally when using Batch Export in File System view
+
+&nbsp;
 </details>
 
 <details>
