@@ -1,6 +1,12 @@
 [日本語でご覧になる場合はこちらをクリックしてください。](フラーグルムチェンジログ)
 
 <details open>
+    <summary><h2>Version 1.3.1 (2022-12-02)</h2></summary>
+
+The changelog for 1.3.1 will be updated shortly. Please check back soon.
+</details>
+
+<details>
     <summary><h2>Version 1.3.0 (2022-11-26)</h2></summary>
 
 ### Added
