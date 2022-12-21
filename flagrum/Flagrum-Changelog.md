@@ -16,10 +16,12 @@
 
 ### Changed
 * Build order of reverting mods has been altered to prevent corruption in cases of rare crashes
+* Export Folder has been reworked to allow a much more versatile range of export options
 * Text is now selected when clicking on the address bar in Asset Explorer to make pasting URIs quicker
 * The popup Asset Explorer now stays visible while selecting a replacement file in the Mod Manager
 * Copyguard protection has been added to Workshop mods in hopes it may allow updating of old MO mods
 * Texture replacements now support DDS files once again
+* Flagrum's icon has been updated. Thanks to Luthus Nox Fleuret for creating the logo and associated graphics
 
 ### Fixed
 * Fixed a bug where non-Flagrum Workshop mods were being corrupted when altering the stats (see [#10](https://github.com/Kizari/Flagrum/issues/10))
