@@ -36,6 +36,8 @@
 
 &nbsp;&nbsp;&nbsp;**Script Editing** 
 * [Introduction to Script Editing](Script-Editing)
+* [Finding Keywords in all Scripts](Search-Scripts)  
+&nbsp;
 
 &nbsp;&nbsp;&nbsp;**Preliminary Level Editing** 
 * [Creating Game Objects from Existing Ones](Introduction-to-Adding-Objects)
