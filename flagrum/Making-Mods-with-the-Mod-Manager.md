@@ -1,3 +1,6 @@
+[日本語でご覧になる場合はこちらをクリックしてください。](MODマネージャーを使ったMODの作り方)  
+&nbsp;
+
 <h3 align="center">WARNING</h3>
 <p align="center">
 <strong>To ensure your mods work correctly, please ensure you have read <a href="Using-the-Mod-Manager">Using the Mod Manager</a> before getting started.</strong>
