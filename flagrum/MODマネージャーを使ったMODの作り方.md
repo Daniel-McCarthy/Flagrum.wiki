@@ -41,7 +41,7 @@ MODマネージャーは、SteamワークショップMOD以外のMODを作成す
 2. MODの詳細を記入してください。これらはいつでも変更可能ですので、この段階で正確に記入する必要はありません。
 3. 保存ボタンをクリックして、MODプロジェクトを作成します
 
-![新しいMOD](../Images/ModManager/jp_create_mod.jpg)
+![新しいMOD](Images/ModManager/jp_create_mod.jpg)
 &nbsp;
 
 これでMODが作成され、MODが有効なときにゲームに適用される指示をMODに追加することができます。
@@ -54,7 +54,7 @@ MODマネージャーは、SteamワークショップMOD以外のMODを作成す
 
 まず、「資産入替」ボタンをクリックすると、ゲームファイルの一覧が表示されます。
 
-![資産入替](../Images/ModManager/jp_replace_asset.jpg)
+![資産入替](Images/ModManager/jp_replace_asset.jpg)
 &nbsp;
 
 次に、置き換えたいファイルを選択します。これには2つの方法があります。
@@ -62,7 +62,7 @@ MODマネージャーは、SteamワークショップMOD以外のMODを作成す
 1. ファイルのURIを入力し、Enterキーを押す
 2. アセットブラウザでファイルに移動し、そこでファイルをクリックする
 
-![資産入替](../Images/ModManager/jp_replace_asset_2.jpg)
+![資産入替](Images/ModManager/jp_replace_asset_2.jpg)
 &nbsp;
 
 これが完了したら、置換ファイルを選択する必要があります。
@@ -70,12 +70,12 @@ MODマネージャーは、SteamワークショップMOD以外のMODを作成す
 1. 置換ファイルを選択します。この場合、exmlファイルを置き換えるのですが、Flagrumが自動的にexmlに変換してくれるため、xmlファイルを選択しても問題ありません。
 2. 「Open」をクリックして、選択を確定します。
 
-![資産入替](../Images/ModManager/jp_replace_asset_3.jpg)
+![資産入替](Images/ModManager/jp_replace_asset_3.jpg)
 &nbsp;
 
 この作業を何度でも繰り返して、より複雑なMODを作り上げることができます。MODの命令を追加し終えたら、保存ボタンをクリックしてMODを保存してください。自動的にゲームに適用されます。心配しないでください、いつでも無効にできます!
 
-![セーブMOD](../Images/ModManager/jp_save_mod.jpg)
+![セーブMOD](Images/ModManager/jp_save_mod.jpg)
 &nbsp;
 
 ## MODの編集
@@ -83,7 +83,7 @@ MODマネージャーは、SteamワークショップMOD以外のMODを作成す
 1. MOD情報またはサムネイルを編集するには、MODカードのペンアイコンをクリックします
 2. MODの機能を編集するには、MODカード自体をクリックして、MODの説明書の一覧に戻ります
 
-![MODの編集](../Images/ModManager/jp_mod_card.jpg)
+![MODの編集](Images/ModManager/jp_mod_card.jpg)
 &nbsp;
 
 1. earc内のファイルを変更する必要がある場合は、矢印をクリックしてEARCを展開します
@@ -92,7 +92,7 @@ MODマネージャーは、SteamワークショップMOD以外のMODを作成す
 4. 不要になったMOD命令は、ゴミ箱のアイコンをクリックして削除してください。
 5. 必要に応じて、削除ボタンや置換ボタンを使って、MODの説明書を追加してください。
 
-![MODの編集](../Images/ModManager/jp_edit_mod.jpg)
+![MODの編集](Images/ModManager/jp_edit_mod.jpg)
 &nbsp;
 
 変更したら、保存ボタンをクリックして、変更内容を保存します。MODは自動的に再構築され、ゲームに再適用されます。
@@ -103,7 +103,7 @@ MODマネージャーは、SteamワークショップMOD以外のMODを作成す
 ## MODを共有する
 MODの作成が完了したら、MODカードのエクスポートアイコンをクリックして、配布用のMODファイルを書き出すことができます。
 
-![エクスポートMOD](../Images/ModManager/jp_export_mod.jpg)
+![エクスポートMOD](Images/ModManager/jp_export_mod.jpg)
 &nbsp;
 
 出来上がったfmodファイルは、自由に配布することができます。[ModWorkshop.net](https://modworkshop.net/game/ffxv)にアップロードすることをお勧めします。Nexusのような他のプラットフォームと異なり、あなたの作品の所有権を主張することはありません。しかし、あなたの作品をどのように共有したいかは、完全にあなたの選択です。
