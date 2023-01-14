@@ -1,7 +1,24 @@
 [日本語でご覧になる場合はこちらをクリックしてください。](フラーグルムチェンジログ)
 
-<details open>
-    <summary><h2>Version 1.3.3 (2022-12-22)</h2></summary>
+<details>
+    <summary><h2>Version 1.3.5 (2023-15-01)</h2></summary>
+
+### Added
+* Added localisation for Asset Explorer Settings
+
+### Changed
+* Environment exporter is now a reasonable bit faster
+
+### Fixed
+* Fixed a bug where non-recursive folder export would not respect the file type filter
+* Fixed a bug where "unknown" file types where not exporting with their "true" extension
+* Fixed a bug where the Asset Explorer would always show loading message on fresh installs (See #38)
+* Fixed a bug where the 3D model preview would sit outside the Flagrum window on some devices (See #17)  
+&nbsp;
+</details>
+
+<details>
+    <summary><h2>Version 1.3.3 and 1.3.4 (2022-12-22)</h2></summary>
 
 ### Added
 * Address bar navigation is now available in the Mod Manager popup Asset Explorer
