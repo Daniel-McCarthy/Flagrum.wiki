@@ -1,6 +1,6 @@
 [日本語でご覧になる場合はこちらをクリックしてください。](フラーグルムチェンジログ)
 
-<details>
+<details open>
     <summary><h2>Version 1.3.5 (2023-15-01)</h2></summary>
 
 ### Added
@@ -12,8 +12,8 @@
 ### Fixed
 * Fixed a bug where non-recursive folder export would not respect the file type filter
 * Fixed a bug where "unknown" file types where not exporting with their "true" extension
-* Fixed a bug where the Asset Explorer would always show loading message on fresh installs (See #38)
-* Fixed a bug where the 3D model preview would sit outside the Flagrum window on some devices (See #17)  
+* Fixed a bug where the Asset Explorer would always show loading message on fresh installs (See [#38](https://github.com/Kizari/Flagrum/issues/38))
+* Fixed a bug where the 3D model preview would sit outside the Flagrum window on some devices (See [#17](https://github.com/Kizari/Flagrum/issues/17))  
 &nbsp;
 </details>
 
