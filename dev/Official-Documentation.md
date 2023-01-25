@@ -18,9 +18,10 @@
   * [Scale Rig Video 1](http://www.jp.square-enix.com/tech/library/mov/ScaleRig_WEB-01.mp4)
   * [Scale Rig Video 2](http://www.jp.square-enix.com/tech/library/mov/ScaleRig_WEB-02.mp4)
   * [Scale Rig Video 3](http://www.jp.square-enix.com/tech/library/mov/ScaleRig_WEB-03.mp4)
-* FINAL FANTASY XV Character Setup Workflow (Website—Japanese)
+* FINAL FANTASY XV Character Setup Workflow on Adobe Spark (Website—Japanese)
   * [Part 1](https://express.adobe.com/page/1zsaZLEiCfYtP/)
   * [Part 2](https://express.adobe.com/page/yolBlKiodzXEh/)
+  * [Part 3](https://express.adobe.com/page/qT5lDllZ9BwdL/)
 * [Official ZBrush Summit 2016 Presentation - Square Enix](https://www.youtube.com/watch?v=6EKxeM57T7g) (Video—Japanese and English)
 CEDEC 2015
 * Character AI Decision Making System for FINAL FANTASY XV -EPISODE DUSCAE
