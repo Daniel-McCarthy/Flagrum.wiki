@@ -22,6 +22,12 @@ https://github.com/Xeeynamo/ffxv
 Useful tooling and information around the FFXV Demos and more. Much of the knowledge here is outdated, so make sure you are up-to-date on the newer information on this Wiki as well.  
 &nbsp;
 
+## Witch
+https://github.com/yretenai/Witch
+
+Format information and code for Luminous Engine formats. While this has a particular focus on Forspoken, many of the formats are shared between FFXV and Forspoken.  
+&nbsp;
+
 ## AudioMog
 https://github.com/Yoraiz0r/AudioMog
 
