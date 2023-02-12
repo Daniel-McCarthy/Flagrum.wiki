@@ -1,6 +1,12 @@
 [日本語でご覧になる場合はこちらをクリックしてください。](フラーグルムチェンジログ)
 
 <details open>
+    <summary><h2>Version 1.4.0 (2023-02-13)</h2></summary>
+
+* Patch notes to be updated shortly
+</details>
+
+<details>
     <summary><h2>Version 1.3.5 (2023-15-01)</h2></summary>
 
 ### Added
