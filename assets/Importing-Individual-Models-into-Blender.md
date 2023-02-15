@@ -2,7 +2,7 @@
 
 This guide covers the process of exporting a model from the FFXV game files and importing it into Blender.
 
-You will need a full installation of Final Fantasy XV, Blender 2.93+, Flagrum, and the Flagrum Blender Add-on.  
+You will need a full installation of Final Fantasy XV, Blender 3.0+, Flagrum, and the Flagrum Blender Add-on.  
 &nbsp;
 
 ## Exporting the Model
