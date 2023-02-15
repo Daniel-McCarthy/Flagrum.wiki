@@ -8,6 +8,7 @@
 * [FFXV Game File List by Elisa](https://docs.google.com/spreadsheets/d/1V6658j_cD8xtDaJGpmyrhsrBbO0DPQ9Y7WTDULvvZBc/edit#gid=0)  
 * [FFXV Save Repository](https://steamcommunity.com/sharedfiles/filedetails/?id=2163938508)  
 * [FFXV Ultimate Map by Impatient Traveler](https://sta.sh/0i9yuw96yo4)  
+* [Forspoken model file list by Impatient Traveler](https://docs.google.com/spreadsheets/d/1ue2O-q1TQLUL-SqZyTKavl4N12fK3WXmqsIczxs7fKA/edit?usp=sharing)
 &nbsp;
 </details>
 
