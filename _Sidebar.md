@@ -3,7 +3,7 @@
 <details open>
     <summary><strong>Important Resources</strong></summary><br/>
 
-* [FFXV Mods and Mod Hosting](https://modworkshop.net/game/ffxv)  
+* [FFXV Recommended Mods](Recommended-Mods)  
 * [FFXV Tools](FFXV-Tools)  
 * [FFXV Game File List by Elisa](https://docs.google.com/spreadsheets/d/1V6658j_cD8xtDaJGpmyrhsrBbO0DPQ9Y7WTDULvvZBc/edit#gid=0)  
 * [FFXV Save Repository](https://steamcommunity.com/sharedfiles/filedetails/?id=2163938508)  
