@@ -1,9 +1,57 @@
-[日本語でご覧になる場合はこちらをクリックしてください。](フラーグルムチェンジログ)
-
 <details open>
+    <summary><h2>Version 1.4.3 (2023-02-28)</h2></summary>
+
+### Changed
+* Edit Profiles button is now hidden when Flagrum is waiting for paths to be set as it doesn't work from this state
+
+### Fixed
+* Fixed issue where altering existing Steam Workshop mods would crash Flagrum
+* Fixed issue where loading indicator would show indefinitely when uploading Steam Workshop mods
+* Fixed issue where Flagrum would crash when selecting a newly created Model Replacement preset
+* Fixed issue where sometimes incorrect instances of files sharing the same URI were being indexed  
+&nbsp;
+</details>
+
+<details>
+    <summary><h2>Version 1.4.2 (2023-02-15)</h2></summary>
+
+### Added
+* A popup now appears when a mod fails to disable instructing the user of potential corruption and providing an option to force disable the affected mod
+
+### Fixed
+* Fixed bug where the hash of an earc was being calculated too soon causing earcs to become corrupted
+* Fixed bug where Steam Workshop mods were not being built correctly  
+&nbsp;
+</details>
+
+<details>
+    <summary><h2>Version 1.4.1 (2023-02-13)</h2></summary>
+
+### Fixed
+* Fixed a bug that would cause some users to crash on startup
+* Fixed a bug where migration to the profiles system could be corrupted due to concurrency issues  
+&nbsp;
+</details>
+
+<details>
     <summary><h2>Version 1.4.0 (2023-02-13)</h2></summary>
 
-* Patch notes to be updated shortly
+### Added
+* Support for Forspoken
+* New profiles system that allows multiple copies of Luminous games to be managed at once
+* Support for previewing and exporting texture arrays
+* Download Mods button added to Mod Manager
+* Patreon integration and early access features
+
+### Changed
+* Updated archive packer API to be nicer to work with
+* Reworked mod builder API to be less cumbersome and support polymorphism
+* "Support Me" menu item changed back to "About"
+
+### Fixed
+* Fixed issue where Flagrum could get stuck indexing game files indefinitely for some users (see [#39](https://github.com/Kizari/Flagrum/issues/39))
+* Fixed issues with the Model Replacements section under Steam Workshop mods (see [#41](https://github.com/Kizari/Flagrum/issues/41))  
+&nbsp;
 </details>
 
 <details>
