@@ -1,4 +1,15 @@
 <details open>
+    <summary><h2>Version 1.4.4 (2023-03-12)</h2></summary>
+
+### Added
+* Support for Moogle Chocobo Carnival added
+
+### Changed
+* Early Access restrictions removed from Forspoken functionality  
+&nbsp;
+</details>
+
+<details>
     <summary><h2>Version 1.4.3 (2023-02-28)</h2></summary>
 
 ### Changed
