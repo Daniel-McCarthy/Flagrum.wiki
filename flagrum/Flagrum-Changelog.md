@@ -1,4 +1,19 @@
 <details open>
+    <summary><h2>Version 1.4.5 (2023-03-14)</h2></summary>
+
+### Added
+* Moogle Chocobo Carnival icon added so the popup can be shown again if desired
+* More text has been localised
+
+### Fixed
+* Fixed issue where mods targeting the 4K pack would crash if not present (see [#43](https://github.com/Kizari/Flagrum/issues/43))
+* Fixed an edge case crash in the environment exporter (see [#44](https://github.com/Kizari/Flagrum/issues/44))
+* Fixed issue where some old Steam Workshop mods could take out the mod list (see [#45](https://github.com/Kizari/Flagrum/issues/45))
+* Fixed a rare crash that could sometimes happen on startup  
+&nbsp;
+</details>
+
+<details>
     <summary><h2>Version 1.4.4 (2023-03-12)</h2></summary>
 
 ### Added
