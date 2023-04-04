@@ -1,4 +1,26 @@
 <details open>
+<summary><h2>Version 1.4.6 (2023-04-05)</h2></summary>
+
+### Added
+* 3D viewer can now preview LODs of models that have them
+* Paths in Mod Manager now have a copy button next to them and won't copy with a line break or space
+* Empty folders are now deleted when reverting applied mods
+
+### Changed
+* Mod card editor no longer loads the whole mod into memory, so editing details for larger mods is much quicker
+
+### Fixed
+* Fixed bug where models without UV maps were crashing the 3D viewer
+* Fixed bug where some file names were showing incorrectly due to the extension name being in the file name
+* Fixed bug where mods could enter a bad state when editing conflicting mods (see [#49](https://github.com/Kizari/Flagrum/issues/49))
+* Fixed issue where thumbnails would rarely go missing (see [#50](https://github.com/Kizari/Flagrum/issues/50))
+* Fixed issue where individual prefabs would export incorrectly (see [#51](https://github.com/Kizari/Flagrum/issues/51))
+* Fixed bug where mods could not be deleted if one or more FFG files are missing (see [#46](https://github.com/Kizari/Flagrum/issues/46))
+* Fixed issue where Workshop mod thumbnails were not being updated after saving until restart  
+&nbsp;
+</details>
+
+<details>
     <summary><h2>Version 1.4.5 (2023-03-14)</h2></summary>
 
 ### Added
