@@ -4,7 +4,7 @@
 ### Added
 * 3D viewer can now preview LODs of models that have them
 * Paths in Mod Manager now have a copy button next to them and won't copy with a line break or space
-* Flagrum can now preview PS4 BTEX files and therefore also textured models
+* Flagrum can now preview and export PS4 BTEX files and therefore also textured models
 * Empty folders are now deleted when reverting applied mods
 
 ### Changed
