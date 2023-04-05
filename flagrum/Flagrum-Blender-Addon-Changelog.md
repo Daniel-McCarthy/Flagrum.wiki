@@ -1,4 +1,12 @@
 <details open>
+<summary><h2>Version 1.3.3 (2023-04-06)</h2></summary>
+
+### Fixed
+* Fixed issue where FMD exporter wasn't correctly ignoring hidden objects  
+&nbsp;
+</details>
+
+<details open>
 <summary><h2>Version 1.3.2 (2023-04-05)</h2></summary>
 
 ### Added
