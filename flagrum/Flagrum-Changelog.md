@@ -1,4 +1,21 @@
 <details open>
+<summary><h2>Version 1.4.7 (2023-04-17)</h2></summary>
+
+### Added
+* [Early Access] Ability to create new EARC files
+* [Early Access] Ability to reference other EARCs and files from a mod
+* [Early Access] Ability to add new files to the game
+* [Early Access] Ability to add new loose files to the game (such as music tracks)
+* Episode Duscae & Platinum Demo models can now be viewed in the Asset Explorer
+
+### Fixed
+* Fixed bug where textures weren't showing in 3D viewer on new profiles (see [#54](https://github.com/Kizari/Flagrum/issues/54))
+* Fixed unknown bug leading to file corruption (see [#57](https://github.com/Kizari/Flagrum/issues/57))
+* Fixed bug where some model replacement mods would crash Flagrum when opened (see [#59](https://github.com/Kizari/Flagrum/issues/59))
+&nbsp;
+</details>
+
+<details>
 <summary><h2>Version 1.4.6 (2023-04-05)</h2></summary>
 
 ### Added
