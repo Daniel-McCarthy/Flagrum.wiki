@@ -23,6 +23,7 @@
 
 ### Changed
 * Reverted "Glass Material" back to an older version as the new one was always showing white in-game
+* C# console application part of the add-on has been migrated to .NET 7
 
 ### Fixed
 * Fixed bug where some models were failing to import (see [#52](https://github.com/Kizari/Flagrum/issues/52))
