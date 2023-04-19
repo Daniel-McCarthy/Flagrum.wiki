@@ -1,4 +1,12 @@
 <details open>
+<summary><h2>Version 1.4.8 (2023-04-20)</h2></summary>
+
+### Fixed
+* Fixed a critical bug that was causing Steam Workshop mods to fail when building from FMD (see [#61](https://github.com/Kizari/Flagrum/issues/61))
+&nbsp;
+</details>
+
+<details open>
 <summary><h2>Version 1.4.7 (2023-04-17)</h2></summary>
 
 ### Added
