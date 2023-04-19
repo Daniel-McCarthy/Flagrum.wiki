@@ -8,10 +8,13 @@
 * [Early Access] Ability to add new loose files to the game (such as music tracks)
 * Episode Duscae & Platinum Demo models can now be viewed in the Asset Explorer
 
+### Changed
+* All projects migrated to .NET 7
+
 ### Fixed
 * Fixed bug where textures weren't showing in 3D viewer on new profiles (see [#54](https://github.com/Kizari/Flagrum/issues/54))
 * Fixed unknown bug leading to file corruption (see [#57](https://github.com/Kizari/Flagrum/issues/57))
-* Fixed bug where some model replacement mods would crash Flagrum when opened (see [#59](https://github.com/Kizari/Flagrum/issues/59))
+* Fixed bug where some model replacement mods would crash Flagrum when opened (see [#59](https://github.com/Kizari/Flagrum/issues/59))  
 &nbsp;
 </details>
 
