@@ -21,7 +21,7 @@
 <p>The first step in this process is to locate and prepare the files you are wanting to add to the game and the scripts that will access them. In this example, we will be adding two new background songs to the game.</p>
 <p>The songs we will be adding will play on the title screen. We will be changing the path away from <b>bgm_title.max</b> and <b>bgm_title_noct.max</b> without removing or replacing the original music files. If we already knew which script we wanted to add our files to, we can begin our mod. Otherwise, we can do a simple search for the files, which returned the following script:</p>
 
-![Imgur](https://i.imgur.com/KMu9diD.png)
+![Imgur](https://i.imgur.com/SE7cRQZ.png)
 
 <p>After exporting the file, open it in an editor and find where the file sets the background music or add your own <code>SequenceActionSetBgmset</code> or similar music node to your file.</p>
 
@@ -45,11 +45,11 @@
 <p>Start your mod by replacing or adding the script you edited in the prior steps.</p>
 <p>Next, since we are using music that is outside of an Earc, we will be using the "Add Loose File" button and selecting the music files we have prepared.</p>
 
-![Imgur](https://i.imgur.com/T5TOC6B.png)
+![Imgur](https://i.imgur.com/KqcCtJO.png)
 
 <p>After selecting your music, you will be prompted to choose where you would like to save the files while the mod is active. We will be using the same folder as the other background music files. </p>
 
-![Imgur](https://i.imgur.com/JdmYqZ8.png)
+![Imgur](https://i.imgur.com/cdLWHsm.png)
 
 <p>Repeat this process for any additional files you are adding.</p>
 
@@ -57,14 +57,14 @@
 <p>Now we will add a reference to our loose music files inside the Earc that has our script edits in it. This will allow the game to know where to load the music files from.</p>
 <p>Start by finding the Earcs in the Mod Manager that contain your edited files with the new paths, then click on the "Add Reference" button. </p>
 
-![Imgur](https://i.imgur.com/ptt30Oy.png)
+![Imgur](https://i.imgur.com/9KGGgUo.png)
 
 
 <p>You will be prompted to  enter the URI of the file you are referencing. The URI should start with <code>data://</code> followed by the file path you entered into the scripts. In our example, the URI would be <code>data://sound/resources/20001Music2/jp/piano_prelude.max</code>.</p>
 
 <p>Repeat this process for any additional files you are referencing. </p>
 
-![Imgur](https://i.imgur.com/4KR0Ljp.png)
+![Imgur](https://i.imgur.com/PnBkbaF.png)
 
 
 <p>Note: When adding files within an Earc instead, the process is similar to adding a reference. You will be prompted to enter a path before selecting your file. If you are referencing existing files in other Earcs, use the "Reference Archive" option and find the file you are accessing from the  Asset Explorer window.</p>
