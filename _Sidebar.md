@@ -38,7 +38,8 @@
 
 &nbsp;&nbsp;&nbsp;**Script Editing** 
 * [Introduction to Script Editing](Script-Editing)
-* [Finding Keywords in all Scripts](Search-Scripts)  
+* [Finding Keywords in all Scripts](Search-Scripts)
+* [Adding Loose Files and References](Adding-Loose-Files-and-References) 
 &nbsp;
 
 &nbsp;&nbsp;&nbsp;**Preliminary Level Editing** 
