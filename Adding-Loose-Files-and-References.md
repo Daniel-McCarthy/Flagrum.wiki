@@ -64,15 +64,15 @@
 
 <p>Repeat this process for any additional files you are referencing. </p>
 
-![Imgur](https://i.imgur.com/CVlRYwK.png)
+![Imgur](https://i.imgur.com/4KR0Ljp.png)
 
 
-<p>Note: If you are adding files within an Earc instead, you will be prompted very similarly as you were for the reference to enter a path prior to selecting your file. When referencing existing files in other Earcs, use "Reference Archive" option and find the file you are accessing from the asset explorer window.</p>
+<p>Note: When adding files within an Earc instead, the process is similar to adding a reference. You will be prompted to enter a path before selecting your file. If you are referencing existing files in other Earcs, use the "Reference Archive" option and find the file you are accessing from the  Asset Explorer window.</p>
 
 
 
 <h2>Wrapping Up</h2>
 
-<p>Congratulations, you have successfully added new music to Final Fantasy XV using Flagrum's Mod Manager! You should now be able to hear your custom music playing in the title screen of the game.</p>
+<p>Congratulations on successfully adding new music to Final Fantasy XV using Flagrum's Mod Manager! You should now be able to hear your custom music playing in the title screen of the game.</p>
 
-<p>While this example was a simple overview of the new features Flagrum 1.4.7, adding only loose files and references to Earcs. The same techniques can be used for adding and referencing all other file types, such as textures, models or scripts. Good luck adding and accessing your new files for your mods!</p>
+<p>While this example was a simple overview of the new features Flagrum 1.4.7, adding only loose files and references to Earcs. The same techniques can be used for adding and referencing all other file types, such as textures, models, or scripts. By utilizing these new features of Flagrum's Mod Manager, you can create more unique and personalized game experiences. Good luck adding and accessing your new files for your mods!</p>
