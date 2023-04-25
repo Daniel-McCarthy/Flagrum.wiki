@@ -55,9 +55,9 @@ This process will take several minutes, and may take longer on slower internet c
 
 If you had already installed Flagrum before restoring your game files, you should also re-index your game files to ensure Flagrum has a correct map of the original game files.
 
-1. Go to the "Asset Explorer" and click the Cog icon.
+1. Go to the "Settings" tab and click the "Regenerate File Index" button.
 
-![Asset Explorer](Images/ModManager/cog_button.jpg)
+![Settings Tab](https://user-images.githubusercontent.com/25322543/234147861-c67219a0-d175-44bd-ad0a-060e774ca7c3.png)
 
 2. Click the "Regenerate Index" button.
 
