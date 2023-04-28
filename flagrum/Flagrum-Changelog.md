@@ -1,4 +1,23 @@
 <details open>
+<summary><h2>Version 1.4.9 (2023-04-28)</h2></summary>
+
+### Added
+* The user is now warned and prevented from deleting active mods while the game is running
+* Residual data is now cleared from the game data directory when force disabling a mod (see [#67](https://github.com/Kizari/Flagrum/issues/67))
+* A popup has been added for early access users to show important information about the Moogle Chocobo Carnival
+
+### Changed
+* The Moogle Chocobo Carnival popup has been altered for the official mod release
+
+### Fixed
+* Fixed a bug where mods were not updating correctly on save for some users under certain conditions (see [#63](https://github.com/Kizari/Flagrum/issues/63))
+* Fixed a bug where Flagrum would crash when deleting loose file instructions (see [#66](https://github.com/Kizari/Flagrum/issues/66))
+* Fixed a bug where Flagrum would sometimes crash when renaming profiles (see [#68](https://github.com/Kizari/Flagrum/issues/68))
+* An attempt has been made to fix a bug that happens with enabling/disabling mods for some users (see [#60](https://github.com/Kizari/Flagrum/issues/60))  
+&nbsp;
+</details>
+
+<details>
 <summary><h2>Version 1.4.8 (2023-04-20)</h2></summary>
 
 ### Fixed
@@ -6,7 +25,7 @@
 &nbsp;
 </details>
 
-<details open>
+<details>
 <summary><h2>Version 1.4.7 (2023-04-17)</h2></summary>
 
 ### Added
