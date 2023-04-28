@@ -34,5 +34,9 @@ The issue should now be entirely resolved. You can follow the steps in the next 
 
 ## How do I confirm that the bug has been resolved?
 
-Follow the steps outlined in the [How do I check if the bug has affected me?](#how-do-i-check-if-the-bug-has-affected-me) section again. If the bug is resolved, you will no longer receive the red error bar.
+Follow the steps outlined in the [How do I check if the bug has affected me?](#how-do-i-check-if-the-bug-has-affected-me) section again. If the bug is resolved, you will no longer receive the red error bar.  
+&nbsp;
 
+## How do I prevent it from happening again?
+
+Delete the Moogle Chocobo Carnival Early Access mod. The official release is now available, so you should download and install that one instead once you have followed the above sections and verified that the bug is gone. The official release does not have this issue, so you will not need to worry about the issue recurring.
