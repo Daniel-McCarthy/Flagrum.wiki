@@ -1,6 +1,10 @@
 ## Introduction
 
-Unfortunately, despite the the Early Access build of the Moogle Chocobo Carnival working almost flawlessly, a bug was discovered recently that caused it to corrupt the game files when disabling the mod. This page will serve as a guide to fixing the problems that this bug has caused.  
+Unfortunately, despite the the Early Access build of the Moogle Chocobo Carnival working almost flawlessly, a bug was discovered recently that caused it to corrupt the game files when disabling the mod.
+
+**The official release of this mod is now available and does not have this bug anymore.**
+
+This page will serve as a guide to fixing the problems that this bug has caused.  
 &nbsp;
 
 ## How do I check if the bug has affected me?
