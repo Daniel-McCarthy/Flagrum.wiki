@@ -17,14 +17,14 @@ With our capabilities improving, this was becoming a real hindrance, as some of 
 While ModWorkshop worked well enough, it was designed with PayDay2 in mind, and that was beginning to affect us negatively. The categories and tags that were available to FFXV simply didn't work for us at all, and unfortunately ModWorkshop weren't interested in changing this. Further to that, there is currently no API support for integrating better functionality into Flagrum directly. While they have basic API support planned for a future version of the site, it is still very limited and won't allow us to achieve what we want.  
 &nbsp;
 
-### 3. Longevity
+### 4. Longevity
 
 CurseForge is a larger platform with a much bigger financial backing than ModWorkshop, as it is the main place for Minecraft mods and WoW addons. On the other hand, ModWorkshop is run by a very small group and relies on ads and donations to keep alive, and unfortunately they have been struggling. This was beginning to become a real concern as we have no idea how long the site will continue, while we want our mods to be readily available for many years to come.  
 &nbsp;
 
-### 4. Exposure
+### 5. Exposure
 
-With CurseForge being a much more well known site, it is also more likely for the mods and the modding community to be seen there than on ModWorkshop. With the XV modding scene being as small as it is, this is a very important factor for us as well.  
+With CurseForge being a much more well known site, it is also more likely for the mods and the modding community to be seen there than on ModWorkshop. With the XV modding scene being as small as it is, this is a very important factor for us.  
 &nbsp;
 
 We apologise for any inconvenience this causes, but we look forward to the vast array of improvements this will provide our modding community as we progress into the future.
