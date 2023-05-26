@@ -42,7 +42,9 @@ The mods in this section add large amounts of content to the game, similar to a 
 
 | Name | Link | Why? |
 | --- | --- | --- |
+| Moogle Chocobo Carnival | https://www.curseforge.com/final-fantasy-xv/mods/moogle-chocobo-carnival | A special event that happens for a limited time in Final Fantasy only on consoles. Restored by Kizari
 | Wiz Christmas Post 2022 | https://www.curseforge.com/final-fantasy-xv/mods/wiz-christmas-post | Adds a Christmas themed event to Wiz Christmas Post |
+| Final Fantasy XV: Before the Storm | https://www.curseforge.com/final-fantasy-xv/mods/before-the-storm | Allows players to experience the game almost exactly as it was on launch with no DLC bonuses|
 
 &nbsp;
 
