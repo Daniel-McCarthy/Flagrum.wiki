@@ -18,9 +18,9 @@ The mods in this section enhance the game experience without changing how it fee
 
 | Name | Link | Why? |
 | --- | --- | --- |
-| Remove Photo Contest from Galdin Quay | https://modworkshop.net/mod/37335 | The photo contest ended many years ago and breaks immersion |
-| Intro Skip | https://modworkshop.net/mod/37957 | Quicker to get in game, also great for modders |
-| Longer Chocobo Rentals | https://modworkshop.net/mod/37707 | 7 day limit is over too quickly |
+| Remove Photo Contest from Galdin Quay | https://www.curseforge.com/final-fantasy-xv/mods/photo-contest-removal | The photo contest ended many years ago and breaks immersion |
+| Quick Boot Suite | https://www.curseforge.com/final-fantasy-xv/mods/quick-boot | Quicker to get in game, also great for modders |
+| Longer Chocobo Rentals | https://www.curseforge.com/final-fantasy-xv/mods/chocorental | 7 day limit is over too quickly |
 
 &nbsp;
 
@@ -30,13 +30,9 @@ The mods in this section fix bugs or graphical issues that still weren't resolve
 
 | Name | Link | Why? |
 | --- | --- | --- |
-| Galdin Quay Lighting Fix | https://modworkshop.net/mod/39346 | The building has too much shadow and produces glitchy lighting |
-| 4K Invisible Leide Rocks Fix | https://modworkshop.net/mod/40215 | The rocks shouldn't be invisible when the 4K pack is enabled |
-| Noctis Neck Seam Fix | https://modworkshop.net/mod/37687 | Fixes an obvious graphical issue with some Noctis outfits |
-| Ignis Eyebrows & Neck Seam Fix | https://modworkshop.net/mod/37694 | Fixes graphical issues with Ignis |
-| Prompto Shoulder Seam Fix | https://modworkshop.net/mod/41360 | Skin shouldn't have seams |
-| Prompto Hair AO Fix for Jacketless Outfits | https://modworkshop.net/mod/41357 | The jacket AO should not have been baked into the hair |
-| Ignis Crownsguard Fatigues 4K Texture Fix | https://modworkshop.net/mod/37901 | The 4K textures are applied incorrectly on the official build |
+| Galdin Quay Lighting Fix | https://www.curseforge.com/final-fantasy-xv/mods/galdin-quay-lighting-fix | The building has too much shadow and produces glitchy lighting |
+| Community Texture Patch | https://www.curseforge.com/final-fantasy-xv/mods/community-texture-patch | A collection of community texture fixes |
+
 
 &nbsp;
 
@@ -46,7 +42,7 @@ The mods in this section add large amounts of content to the game, similar to a 
 
 | Name | Link | Why? |
 | --- | --- | --- |
-| Wiz Christmas Post 2022 | https://modworkshop.net/mod/40427 | Adds a Christmas themed event to Wiz Christmas Post |
+| Wiz Christmas Post 2022 | https://www.curseforge.com/final-fantasy-xv/mods/wiz-christmas-post | Adds a Christmas themed event to Wiz Christmas Post |
 
 &nbsp;
 
@@ -67,7 +63,7 @@ The mods in this section provide useful utility to people who are creating/testi
 
 | Name | Link | Why? |
 | --- | --- | --- |
-| Intro Skip | https://modworkshop.net/mod/37957 | Reduces time between tests |
-| Flying Noctis | https://modworkshop.net/mod/38575 | Makes getting around extremely easy |
-| Vertex Colour Triggers | https://modworkshop.net/mod/39451 | Easy way to test character effects on outfit mods |
-| Unlocked Guest Characters | https://modworkshop.net/mod/38079 | Useful for testing mods that affect guest characters |
+| Quick Boot Suite | https://www.curseforge.com/final-fantasy-xv/mods/quick-boot | Reduces time between tests |
+| Flying Noctis | https://www.curseforge.com/final-fantasy-xv/mods/god-mode-flying | Makes getting around extremely easy |
+| Vertex Colour Triggers | https://www.curseforge.com/final-fantasy-xv/mods/vertex-color-triggers | Easy way to test character effects on outfit mods |
+| Unlocked Guest Characters | https://www.curseforge.com/final-fantasy-xv/mods/guest-characters | Useful for testing mods that affect guest characters |
