@@ -8,7 +8,7 @@ Thanks to all the wonderful members of the FFXV modding community for creating t
 
 All mods listed on this page require [Flagrum](https://github.com/Kizari/Flagrum/releases/latest) to install.
 
-There are many mods for FFXV that are not listed on this page. Feel free to [browse these](https://modworkshop.net/game/ffxv) for any others you may also enjoy.
+There are many mods for FFXV that are not listed on this page. Feel free to [browse these](https://www.curseforge.com/final-fantasy-xv) for any others you may also enjoy.
 
 &nbsp;
 
