@@ -78,7 +78,7 @@ For other mods like outfits and weapons, you can subscribe to those through Stea
 
 ## Installing Mods
 
-Mods come in `zip` files and can be installed via Flagrum to allow for ease-of-installation, and the ability to turn each mod on/off at will. If your mod comes in a different archive format such as `rar` or `7z`, you will need to extract it and repack it as a `zip`. If your mod is not an archive format, please refer to the original author's instructions for installation, but be aware that Flagrum will not recognise the mod and may conflict with it.
+Mods come in `.fmod` and `.zip` files and can be installed via Flagrum to allow for ease-of-installation, and the ability to turn each mod on/off at will. If your mod comes in a different archive format such as `rar` or `7z`, you will need to extract it and repack it as a `zip` and use the legacy. If your mod is not an archive format, please refer to the original author's instructions for installation, but be aware that Flagrum will not recognize the mod and may conflict with it.
 
 ![Installing](https://i.imgur.com/yCO8ypJ.jpg)
 
@@ -105,7 +105,7 @@ If you no longer have a need to keep the mod on your system, simply click on the
 
 ## Installing Incompatible Legacy Mods
 
-Some mods that were not created with Flagrum may give an incompatibility error when attempting to install. This is because it's not possible for Flagrum to consider every possible thing that a modder may have put inside a zip file. If there is an incompatible mod that you really want to install, please defer to the author's original instructions. However, keep in mind that this may cause unpredictable behaviour if the mod was built in an unexpected way. If you choose to do this and your game ends up broken later, simply refer to the [Fixing a Broken Game](#fixing-a-broken-game) section for guidance on how to fix it.
+Some mods that were not created with Flagrum may give an incompatibility error when attempting to install. This is because it's not possible for Flagrum to consider every possible thing that a modder may have put inside a zip file. If there is an incompatible mod that you really want to install, please defer to the author's original instructions. However, keep in mind that this may cause unpredictable behavior if the mod was built in an unexpected way. If you choose to do this and your game ends up broken later, simply refer to the [Fixing a Broken Game](#fixing-a-broken-game) section for guidance on how to fix it.
 <p><br/></p>
 
 ## Fixing a Broken Game
