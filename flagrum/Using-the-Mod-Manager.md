@@ -71,7 +71,7 @@ You are now all ready to start using the Mod Manager!
 
 ## Getting Mods
 
-We upload our mods to [ModWorkshop.net](https://curseforge.com/final-fantasy-xv) as it is a great platform that respects the creative integrity of modders and does not claim ownership over their work like many other platforms. You may download our mods from there. Keep in mind that anyone can upload to this and other public websites, so use any mods at your own risk. There are FFXV mods on other platforms as well, so feel free to browse.
+We upload our mods to [curseforge.com](https://curseforge.com/final-fantasy-xv) as it is a great platform that respects the creative integrity of modders and does not claim ownership over their work like many other platforms. You may download our mods from there. Keep in mind that anyone can upload to this and other public websites, so use any mods at your own risk. There are FFXV mods on other platforms as well, so feel free to browse.
 
 For other mods like outfits and weapons, you can subscribe to those through Steam Workshop.
 <p><br/></p>
