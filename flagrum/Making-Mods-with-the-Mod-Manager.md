@@ -48,6 +48,6 @@ When you have finished authoring your mod, you can click the `Export Icon` on th
 
 ![Export](https://i.imgur.com/6hfOcTO.jpg)
 
-You can then distribute the resulting `zip` file however you see fit. We recommend [ModWorkshop.net](https://modworkshop.net/game/ffxv) for sharing your mods publicly, as they do not claim ownership over your work in their Terms of Service like other platforms such as Nexus do. However, it is entirely your choice how you share your work.
+You can then distribute the resulting `.fmod` file however you see fit. We recommend [curseforge.com](https://curseforge.com/ffxv) for sharing your mods publicly, as they do not claim ownership over your work in their Terms of Service like other platforms such as Nexus do. However, it is entirely your choice how you share your work.
 
-These Flagrum zips only pack the essential files and the information Flagrum requires to rebuild the mod, so anyone installing your mod will require Flagrum to do so. The benefit of this is that the creation of the mod packs are automatic, the files are potentially **much** smaller, there are fewer conflicts between mods, and the installation is automatic for the people that download your mod.
+These Flagrum .fmods only pack the essential files and the information Flagrum requires to rebuild the mod, so anyone installing your mod will require Flagrum to do so. The benefit of this is that the creation of the mod packs are automatic, the files are potentially **much** smaller, there are fewer conflicts between mods, and the installation is automatic for the people that download your mod.
