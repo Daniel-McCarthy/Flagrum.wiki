@@ -44,11 +44,11 @@
 
 &nbsp;&nbsp;&nbsp;**Preliminary Level Editing** 
 * [Creating Game Objects from Existing Ones](Introduction-to-Adding-Objects)
-* [Texture Replacements](Texture-Injections)  
+* [Texture Replacements](Texture-Injections)
 &nbsp;
 
-&nbsp;&nbsp;&nbsp;**Miscellaneous** 
-* [Importing custom music](null)
+&nbsp;&nbsp;&nbsp;**Miscellaneous**
+* [Importing custom music](Importing-Music)
 &nbsp;
 </details>
 
