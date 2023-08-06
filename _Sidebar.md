@@ -46,6 +46,10 @@
 * [Creating Game Objects from Existing Ones](Introduction-to-Adding-Objects)
 * [Texture Replacements](Texture-Injections)  
 &nbsp;
+
+&nbsp;&nbsp;&nbsp;**Miscellaneous** 
+* [Importing custom music](null)
+&nbsp;
 </details>
 
 <details>
