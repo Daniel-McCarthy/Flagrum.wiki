@@ -38,7 +38,7 @@ This guide will walk you through the steps required for importing your own custo
 6. Change the Time toolbar to display samples. 
 ![img_2](https://github.com/Kizari/Flagrum/assets/43111452/9ee8d36d-326f-43d5-9304-daa9562f9bbb)
 
-<br>7. You can now start testing out loop points with the audio file. to get an idea on how this process works with audacity, I will give a short explanation on some of the UI elements required for this process. you can skip this if you are already familiar with using audacity.
+<br>7. You can now start testing out loop points with the audio file. to get an idea on how this process works with audacity, I will give a short explanation on some of the UI components required for this process. you can skip this and go to Step 8 if you are already familiar with using audacity.
 
 * If you click on the Play button, you will see the Seek bar that would move as the music is being played. this would indicate the area or part of the music that is being played and if you click on the Stop button, this bar disappears. also notice how the Time toolbar displays and updates the samples constantly as the music is playing. it resets to zero if we click on the Stop button.
 <br>Playback preview:
@@ -66,14 +66,14 @@ This guide will walk you through the steps required for importing your own custo
 4. Click on the _**Tools**_ option and select _**Loop**_. then select the _**Properties**_ option and this should open the Loop properties window.
 ![img_5](https://github.com/Kizari/Flagrum/assets/43111452/78368c02-d5dd-4de4-b548-62db2a8c6712)
 
-5. In the Properties window and inside the Start sample box, type in the sample value that you made a note of from audacity in the previous step. once you are done typing, click on the OK button to close the properties window and then press the `Ctrl` and `S` keys together on your keyboard, to save the loop point inside your custom music file.
+5. In the Properties window and inside the Start sample box, type in the sample value that you made a note of from audacity. once you are done typing, click on the OK button to close the properties window and then press the `Ctrl` and `S` keys together on your keyboard, to save the loop point inside your custom music file.
 
-6. Remember the `bgm_gs1.win_000` filename that you took note off from the **bgm_gs1.win_Project** folder ? you will now need to rename your custom music file to be the same name as that file. rename your file with this filename and copy it inside the **bgm_gs1.win_Project** folder. you will be prompted by windows whether to replace the file or not as both the original file and your custom music file share the same name. so allow the original file to be replaced by your custom music file.
+6. Remember the `bgm_gs1.win_000` filename that you took note off from the **bgm_gs1.win_Project** folder ? <br>You will now need to rename your custom music file to be the same name as that file. rename your file with this filename and copy it inside the **bgm_gs1.win_Project** folder. you will be prompted by windows whether to replace the file or not as both the original file and your custom music file share the same name. so allow the original file to be replaced by your custom music file.
 
-7. We are almost done. now come to folder where the _**AudioMog.exe**_ file is present and in the location bar, type in cmd. press the Enter key when you are done typing and a command prompt window should open up.
+7. We are almost done. now come back to the folder where the _**AudioMog.exe**_ file is present and in the location bar, type in cmd. press the Enter key after typing and a command prompt should open up.
 ![Screenshot 2023-08-08 211304](https://github.com/Kizari/Flagrum/assets/43111452/1b049103-f29a-4603-bb3e-17adb8a58f21)
 
-8. In the Command Prompt window, type in ``AudioMog.exe "bgm_gs1.win_Project\RebuildSettings.json"``. basically we are running the AudioMog tool with the RebuildSettings.json file that is present inside the folder where you had copied in the custom music file.
+8. In Command Prompt, type in ``AudioMog.exe "bgm_gs1.win_Project\RebuildSettings.json"``. basically we are running the AudioMog tool with the RebuildSettings.json file that is present inside the folder where you had copied in the custom music file.
 <br>It should look like something like this once you have finished typing:
 ![Screenshot 2023-08-08 211858](https://github.com/Kizari/Flagrum/assets/43111452/43ec1629-718c-45cb-b7ad-4ba66787c64d)
 
