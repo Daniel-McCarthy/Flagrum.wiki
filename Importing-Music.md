@@ -1,7 +1,7 @@
 ## Table of Contents
 * [Prerequisites](#prerequisites)
-* [Locating an existing track](#locating-an-existing-track)
-* [Looping your custom track](#looping-your-custom-track)
+* [Locating an existing music file](#locating-an-existing-music-file)
+* [Looping your custom music file](#looping-your-custom-music-file)
 * [Finishing steps](#finishing-steps)
 * [Optional Section](#optional-section)
 
@@ -14,7 +14,7 @@ This guide will walk you through the steps required for importing your own custo
 * [Wavosaur](https://www.wavosaur.com/download.php)
 * [010 Hex editor](https://www.sweetscape.com/010editor/) - Optional
 
-## Locating an existing track
+## Locating an existing music file
 1. Extract the file that you would have downloaded from the AudioMog tool's releases page. as of writing this guide, the file should be called _**Release.zip**_ and you can extract this file using 7zip or WinRar software. 
 
 2. You will need to get an existing track which we have to use as the base, to add in our custom track into the game. for this example, we will use the music file "_**bgm_gs1.win.mab**_" located in the following directory inside your game's root folder:
@@ -24,7 +24,7 @@ This guide will walk you through the steps required for importing your own custo
 
 4. Inside this extracted folder, you should find two `.wav` files. the first file is the one that you need to replace and so take note of the filename which would be `bgm_gs1.win_000`.
 
-## Looping your custom track
+## Looping your custom music file
 1. Install audacity if you haven't already and open the app after its done installing. then in the app's top left corner, click on _**File**_ option, then _**Import**_ and then select the _**Audio...**_ option. this should open a small window in which you have to locate your custom music file.
 
 2. Once you have located and opened the file inside audacity, click on the same _**File**_ option as before and this time select the _**Export**_ option. then select the _**Export as WAV option**_ and this should bring in a small window in which you have to specify the path where you want to store the WAV file. 
