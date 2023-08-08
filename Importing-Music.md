@@ -3,6 +3,7 @@
 * [Locating an existing track](#locating-an-existing-track)
 * [Looping your custom track](#looping-your-custom-track)
 * [Finishing steps](#finishing-steps)
+* [Optional Section](#optional-section)
 
 ## Prerequisites
 This guide will walk you through the steps required for importing your own custom music (.mab file) along with proper looping into Final Fantasy XV Windows Edition. before proceeding to the next section, make sure to download and install the tools that are listed under the _**Required tools**_ sub section.
@@ -11,7 +12,7 @@ This guide will walk you through the steps required for importing your own custo
 * [AudioMog](https://github.com/Yoraiz0r/AudioMog/releases) - download the latest version's _**Release**_.zip file from this page
 * [Audacity](https://www.audacityteam.org/download/)
 * [Wavosaur](https://www.wavosaur.com/download.php)
-* [010 Hex editor](https://www.sweetscape.com/010editor/)
+* [010 Hex editor](https://www.sweetscape.com/010editor/) - Optional
 
 ## Locating an existing track
 1. Extract the file that you would have downloaded from the AudioMog tool's releases page. as of writing this guide, the file should be called _**Release.zip**_ and you can extract this file using 7zip or WinRar software. 
@@ -26,7 +27,7 @@ This guide will walk you through the steps required for importing your own custo
 ## Looping your custom track
 1. Install audacity if you haven't already and open the app after its done installing. then in the app's top left corner, click on _**File**_ option, then _**Import**_ and then select the _**Audio...**_ option. this should open a small window in which you have to locate your custom music file.
 
-2. Once audacity has loaded in your file, click on the same _**File**_ option as before and this time select the _**Export**_ option. then select the _**Export as WAV option**_ and this should bring in a small window in which you have to specify the path where you want to store the WAV file. 
+2. Once you have located and opened the file inside audacity, click on the same _**File**_ option as before and this time select the _**Export**_ option. then select the _**Export as WAV option**_ and this should bring in a small window in which you have to specify the path where you want to store the WAV file. 
 
 3. In the bottom of this small window, ensure that the Encoding is set to _Signed 16-bit PCM_ and after you are done selecting a path and name for your WAV file, click on the Save button to save the file.
 
@@ -51,11 +52,34 @@ This guide will walk you through the steps required for importing your own custo
 <br>Timeline preview:
 ![img_4](https://github.com/Kizari/Flagrum/assets/43111452/2c99c843-619d-44db-88bf-718c92c925d7)
 
+8. Once you are familiar with audacity, we shall now proceed to setting up a loop point. play your music file in audacity and try to identify an part or area where the music can start from after it has finished playing. once you have located it, click on the waveform of that area for the start position cursor to appear and then stop playing the music. 
 
-(data yet to be added)
+9. The sample value of the music at that particular area should appear in the Time toolbar and this sample value would be our loop point. 
 
 ## Finishing steps
+1. Now that you have a loop point, you would now need to use Wavosaur to mark the loop point on your custom music file. make sure to extract the zip file that you would have gotten from the Wavosaur download page and open the application.
 
+2. Click on the File option and select Open.... . this should open a small window in which you have to locate your custom music file.
 
-(data yet to be added)
+3. Once you have located and opened the file inside Wavosaur, press the L key on your keyboard and this should mark in two loop points for your track. 
+
+4. Click on the Tools option and select Loop. then select the Properties option and this should open the Loop properties window.
+![img_5](https://github.com/Kizari/Flagrum/assets/43111452/78368c02-d5dd-4de4-b548-62db2a8c6712)
+
+5. In the Properties window and inside the Start sample box, type in the sample value that you made a note of from audacity in the previous step. once you are done typing, click on the OK button to close the properties window and then press the Ctrl and S keys together on your keyboard, to save the loop point inside your custom music file.
+
+6. Remember the `bgm_gs1.win_000` filename that you took note off from the **bgm_gs1.win_Project** folder? you will now need to rename your custom music file to be the same name as that file. rename your file with this filename and copy it inside the **bgm_gs1.win_Project** folder. you will be prompted by windows whether to replace the file or not and so allow the replace of the file.
+
+7. We are almost done. now come to folder where the AudioMog.exe file is present and in the location bar, type in cmd and press the Enter key.
+![Screenshot 2023-08-08 211304](https://github.com/Kizari/Flagrum/assets/43111452/1b049103-f29a-4603-bb3e-17adb8a58f21)
+
+8. In the Command Prompt window, type in ``AudioMog.exe "bgm_gs1.win_Project\RebuildSettings.json"``. basically we are running the AudioMog tool with the RebuildSettings.json file, that was present inside the folder where you had copied in the custom music file. 
+<br>It should look like something like this once you have finished typing:
+![Screenshot 2023-08-08 211858](https://github.com/Kizari/Flagrum/assets/43111452/43ec1629-718c-45cb-b7ad-4ba66787c64d)
+
+9. Press the Enter key and AudioMog should begin the repacking process. once its done repacking, close the command prompt window and go into the **bgm_gs1.win_Project** folder. here you will notice a new "_**bgm_gs1.win.mab**_" file. 
+
+10. And that's it!. this will be your custom music file which you can now copy this file inside the `datas\sound\resources\20001music2\jp\` directory that can be accessed from your game's root folder.
+
+# Optional Section
 
