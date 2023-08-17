@@ -1,4 +1,4 @@
-### [EXINERIS Wiki](https://github.com/Kizari/Flagrum/wiki) ([日本語での表示](サイドバー))
+### [Flagrum Wiki](https://github.com/Kizari/Flagrum/wiki) ([日本語での表示](サイドバー))
 
 <details open>
     <summary><strong>Important Resources</strong></summary><br/>
