@@ -1,7 +1,3 @@
-![Exineris Banner](https://cdn.discordapp.com/attachments/923694563812581406/924995907328548874/ExinerisBanner03.png)
-
-<p align="center">This Wiki is written and maintained by the <a href="https://discord.gg/7cNNwwJKsJ">EXINERIS Discord</a> community.<br><br></p>
-
 ---
 
 <p align="center">The goal of this Wiki is to provide a central knowledgebase for FFXV modding.<br>
@@ -34,13 +30,5 @@ We regularly update this Wiki with more information, so please check back from t
 </table>
 <p>&nbsp;</p>
 
----
 
-<p align="center">
-If you get stuck, we are more than happy to provide assistance over at the <a href="https://discord.gg/7cNNwwJKsJ">EXINERIS Discord</a>.<br/>Please respect our time by making sure you have read through the guides in this Wiki and given it your best shot first.
-</p>
-
----
-<p>&nbsp;</p>
-
-<p align="center"><strong>If you would like to contribute an article to this Wiki or issue a correction, please contact Kizari#0755 on Discord.</strong></p>
+<p align="center"><strong>If you would like to contribute an article to this Wiki or issue a correction, please <a href="https://github.com/Kizari/Flagrum/issues">open an issue</a> with the "documentation" tag.</strong></p>
