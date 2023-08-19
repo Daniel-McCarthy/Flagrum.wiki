@@ -34,3 +34,4 @@ We regularly update this Wiki with more information, so please check back from t
 
 
 <p align="center"><strong>If you'd like to contribute an article to this Wiki or issue a correction, please <a href="https://github.com/Kizari/Flagrum/issues">open an issue</a> with the "documentation" tag.</strong></p>
+
